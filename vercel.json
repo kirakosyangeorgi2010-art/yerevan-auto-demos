@@ -2,5 +2,9 @@
   "version": 2,
   "outputDirectory": "sites",
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/", "destination": "/sites/index.html" },
+    { "source": "/:slug/:path*", "destination": "/sites/:slug/:path*" }
+  ]
 }
