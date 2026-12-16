@@ -1,0 +1,146 @@
+:root{--bg:#07080d;--panel:#10131c;--text:#eef3fa;--dim:#98a6bd;--line:#252b3a;--pad:20px}
+body{--neon:#22e4ff}
+body.red{--neon:#ff3355}
+body.volt{--neon:#c6ff2e}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.55 "Noto Sans","Noto Sans Armenian","Segoe UI",sans-serif;padding-bottom:67px;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--neon);outline-offset:4px}
+h1,h2,.big{font-stretch:62.5%;font-weight:900;line-height:.98;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2rem,8.4vw,5.2rem);overflow-wrap:anywhere}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.notice{position:relative;z-index:3;background:#000;color:var(--dim);font-size:13px;line-height:1.4;padding:8px var(--pad);text-align:center;border-bottom:1px solid var(--line)}
+.notice b{color:var(--neon)}
+/* скошенный угол: общая форма кнопок, ценников и панелей */
+.call,.plate,.light,.bar a{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+
+/* первый экран: гараж */
+.hero{position:relative;overflow:hidden;min-height:calc(100svh - 140px);display:flex;flex-direction:column;
+  background:radial-gradient(90% 40% at 60% 82%,color-mix(in srgb,var(--neon) 16%,transparent),transparent),linear-gradient(#0d111c 0,#090b12 70%,#030406 70.2%,#0b0e16 100%)}
+.hex{position:absolute;top:0;left:0;width:100%;height:300px;opacity:.55;-webkit-mask:linear-gradient(#000 35%,transparent);mask:linear-gradient(#000 35%,transparent);animation:on 1.4s both}
+.hero.high .hex{opacity:1}
+.top,.say{position:relative;z-index:2;width:100%}
+.say{padding-top:60px;padding-bottom:58vw;pointer-events:none}
+.say a{pointer-events:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px}
+.name,.lang{background:#07080de6;padding:4px 10px}
+.name{font-weight:800;line-height:1.25}
+.lang{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:5px;white-space:nowrap}
+h1{font-size:min(var(--fit),8.4rem);text-shadow:0 0 34px #000}
+.lead{margin-top:16px;max-width:30em;font-size:1.1rem;line-height:1.5;color:#c3cede}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:22px}
+.call{display:inline-block;padding:12px 26px 15px;background:var(--neon);color:#05060a;text-decoration:none}
+.call span{display:block;font-weight:700;line-height:1.35}
+.call .big{font-size:clamp(2.1rem,9.5vw,3.1rem);white-space:nowrap}
+.call:hover{filter:brightness(1.12)}
+.state{font-weight:700}
+.state::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:9px;background:#66728a}
+.state.on::before{background:#4ade80;box-shadow:0 0 12px #4ade80}
+.ride{position:absolute;z-index:1;left:50%;bottom:2.5vw;width:min(680px,108vw);transform:translateX(-50%);-webkit-tap-highlight-color:transparent}
+.car{display:block;width:100%;overflow:visible}
+.lamps,.glow{animation:on 1.5s .4s both}
+.roof,.flame{opacity:0}
+.high .roof,.high .flame{opacity:1}
+.high .flame{transform-origin:70px 244px;animation:flame .12s infinite alternate}
+.high .body{animation:shake .09s infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center}
+.high .spin{animation:spin .35s linear infinite}
+@keyframes on{0%,18%,26%,44%{opacity:0}19%,25%{opacity:.8}45%{opacity:1}52%{opacity:.3}60%,100%{}}
+@keyframes flame{to{transform:scaleX(1.45)}}
+@keyframes shake{to{transform:translateY(2.5px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* приборная панель */
+.dash{padding:70px 0 76px;border-top:2px solid var(--neon)}
+.dash p.sub{margin-top:12px;font-size:1.1rem;color:var(--dim);max-width:34em}
+.cluster{margin-top:28px;background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:18px}
+.dials{display:none}
+.gauge{display:block;width:100%}
+.needle{transform-origin:100px 100px;transform:rotate(var(--a));transition:transform .9s cubic-bezier(.3,1.5,.5,1)}
+.screen{min-height:228px;padding:14px 8px 10px}
+.screen h3{font-stretch:75%;font-weight:800;font-size:1.9rem;line-height:1.1;color:var(--tone)}
+.screen p{margin-top:10px;font-size:1.06rem;max-width:30em}
+.screen a{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;color:var(--neon);text-underline-offset:5px}
+.lights{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.light{aspect-ratio:1.15;display:grid;place-items:center;color:#55627a;background:#080a11}
+.light svg{width:min(56px,60%);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.light:hover{color:#97a6c0}
+.light[aria-pressed=true]{color:var(--tone);background:color-mix(in srgb,var(--tone) 18%,#080a11)}
+.light[aria-pressed=true] svg{filter:drop-shadow(0 0 8px var(--tone))}
+
+/* услуги и цены */
+.services{padding:40px 0 76px}
+.services ul{list-style:none;padding:0;margin-top:28px}
+.services li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;padding:22px 0;border-top:1px solid var(--line);transition:border-color .2s}
+.services li:hover{border-color:var(--neon)}
+.services strong{display:block;font-stretch:65%;font-weight:800;text-transform:uppercase;font-size:clamp(1.7rem,6.6vw,3.1rem);line-height:1.06}
+.services li p{margin-top:6px;color:var(--dim)}
+.services li>div{flex:1 1 320px}
+.plate{display:inline-flex;text-decoration:none;white-space:nowrap;background:var(--panel);color:var(--neon)}
+.plate .big{font-size:1.9rem;padding:10px 20px 12px;text-transform:none}
+
+/* отзывы */
+.praise{background:var(--panel);padding:70px 0}
+.praise .cols{display:grid;gap:30px;margin-top:28px}
+.praise ul{list-style:none;padding:0;display:grid;gap:22px}
+.praise li{font-stretch:75%;font-weight:700;font-size:clamp(1.5rem,5.6vw,2.4rem);line-height:1.15;border-left:4px solid var(--neon);padding-left:16px}
+.rate{max-width:310px;text-align:center;color:var(--dim)}
+.rate .needle{transition:none}
+.photos{display:grid;gap:18px;margin-top:26px}
+.photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photos figcaption{font-size:14px;margin-top:6px}
+.shots{background:var(--panel);padding:0 0 72px}
+
+/* контакты */
+.contact{padding:80px 0 72px;border-bottom:1px solid var(--line);background:radial-gradient(70% 60% at 30% 40%,color-mix(in srgb,var(--neon) 13%,transparent),transparent)}
+.contact .plate{margin-top:26px;background:var(--neon);color:#05060a;max-width:100%}
+.contact .plate .big{font-size:clamp(2.2rem,11vw,7.4rem);padding:14px clamp(14px,3vw,38px) 18px;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:16px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.1rem;text-underline-offset:5px}
+.contact .cols{display:grid;gap:30px;margin-top:36px}
+.contact h3{font-size:1rem;font-weight:600;color:var(--dim)}
+.contact .cols p,.contact table{font-size:1.25rem}
+.contact table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+.contact td{padding:2px 24px 2px 0}
+footer{color:var(--dim);font-size:14px;padding:20px 0}
+
+.bar{position:fixed;z-index:5;inset:auto 0 0;display:flex;background:#000;padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:8px}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:51px;font-weight:700;text-decoration:none;background:#1a1f2b}
+.bar a:first-child{flex:1.6;background:var(--neon);color:#05060a}
+
+@media(min-width:900px){
+  :root{--pad:40px}
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hero{min-height:max(660px,min(calc(100svh - 34px),960px))}
+  .hex{height:380px}
+  .top{padding-top:20px}
+  .say{padding-top:clamp(50px,9vh,110px);padding-bottom:110px}
+  h1{font-size:min(var(--fit),8.4rem,9vw);max-width:58vw}
+  .lead{font-size:1.2rem;max-width:min(30em,42vw)}
+  .ride{left:auto;right:max(16px,calc(50vw - 660px));bottom:5%;width:min(52vw,760px);transform:none}
+  .dash,.praise{padding-top:110px;padding-bottom:110px}
+  .services{padding:60px 0 110px}
+  .contact{padding-top:120px;padding-bottom:120px}
+  .cluster{border-radius:60px;padding:34px 44px 38px;margin-top:40px}
+  .dials{display:contents}
+  .face{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:34px;align-items:center}
+  .screen{min-height:270px;padding:10px 0}
+  .screen h3{font-size:2.5rem}
+  .lights{grid-template-columns:repeat(6,1fr);gap:14px;margin-top:18px}
+  .light{aspect-ratio:1.7}
+  .services li{flex-wrap:nowrap}
+  .plate .big{font-size:2.3rem}
+  .praise .cols{grid-template-columns:310px 1fr;gap:80px;align-items:center}
+  .contact .cols{grid-template-columns:repeat(2,minmax(0,360px));gap:60px}
+  .photos{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hex,.lamps,.glow,.high .body,.high .flame,.high .spin{animation:none}.needle{transition:none}}
+/* узкое окно и низкие экраны: машина должна помещаться на первом экране */
+@media(max-width:899px){
+  h1{font-size:min(var(--fit),8.4rem,9svh)}
+  .say{padding-top:clamp(16px,4svh,60px);padding-bottom:min(48vw,30svh)}
+  .ride{width:min(108vw,64svh,680px);bottom:1svh}
+}

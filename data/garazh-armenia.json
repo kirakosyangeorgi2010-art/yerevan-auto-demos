@@ -1,0 +1,76 @@
+{
+  "name": {
+    "hy": "Garage Armenia",
+    "ru": "Гараж Армения"
+  },
+  "headline": {
+    "hy": "Ավտոէլեկտրիկ Անդրանիկի փողոցում",
+    "ru": "Автоэлектрик на Андраника"
+  },
+  "lead": {
+    "hy": "Ավտոէլեկտրիկայի վերանորոգում Զորավար Անդրանիկի փողոցում։",
+    "ru": "Ремонт автоэлектрики на улице Зоравара Андраника."
+  },
+  "phone": "+374 77 143374",
+  "address": {
+    "hy": "Երևան, Զորավար Անդրանիկի փողոց, 75/3",
+    "ru": "Ереван, улица Зоравара Андраника, 75/3"
+  },
+  "map_url": "https://yandex.com/maps/org/garazh_armenia/71828613168/",
+  "hours": {
+    "mon": [
+      "10:00",
+      "22:00"
+    ],
+    "tue": [
+      "10:00",
+      "22:00"
+    ],
+    "wed": [
+      "10:00",
+      "22:00"
+    ],
+    "thu": [
+      "10:00",
+      "22:00"
+    ],
+    "fri": [
+      "10:00",
+      "22:00"
+    ],
+    "sat": null,
+    "sun": null
+  },
+  "services": [],
+  "praise": [
+    {
+      "hy": "Գրագետ և բանիմաց ավտոէլեկտրիկ",
+      "ru": "Грамотный и знающий автоэлектрик"
+    },
+    {
+      "hy": "Ամեն ինչ մանրամասն բացատրում է և ճիշտ է գտնում խնդիրը",
+      "ru": "Подробно всё объясняет и верно находит неисправность"
+    },
+    {
+      "hy": "Աշխատանքը կատարվում է ուշադիր և որակով",
+      "ru": "Работа выполняется внимательно и качественно"
+    }
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 20,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/garazh_armenia/71828613168/"
+  },
+  "photos": [],
+  "theme": "ice",
+  "car": "#5b2a86",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/garazh_armenia/71828613168/",
+    "hours": "https://yandex.com/maps/org/garazh_armenia/71828613168/",
+    "services": "https://yandex.com/maps/org/garazh_armenia/71828613168/",
+    "praise": "https://yandex.com/maps/org/garazh_armenia/71828613168/",
+    "rating": "https://yandex.com/maps/org/garazh_armenia/71828613168/"
+  }
+}

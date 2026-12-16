@@ -1,0 +1,744 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 6,
+ "analyticsId": "31",
+ "title": "TurboX",
+ "description": "ул. Адонца, 18/1",
+ "address": "ул. Адонца, 18/1",
+ "coordinates": [
+  44.520677,
+  40.215147
+ ],
+ "displayCoordinates": [
+  44.520677,
+  40.215147
+ ],
+ "bounds": [
+  [
+   44.516445,
+   40.212072
+  ],
+  [
+   44.524656,
+   40.218367
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=218735359245",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MjE4NzM1MzU5MjQ1",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "218735359245",
+ "metro": [
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "3,5 км",
+   "distanceValue": 3486.46,
+   "coordinates": [
+    44.493225908,
+    40.198183744
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190495",
+   "name": "Маршал Баграмян",
+   "distance": "3,9 км",
+   "distanceValue": 3924.66,
+   "coordinates": [
+    44.505840423,
+    40.191853632
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568160432",
+   "name": "Еритасардакан",
+   "distance": "4,1 км",
+   "distanceValue": 4147.9,
+   "coordinates": [
+    44.521394153,
+    40.187315348
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "4045314578",
+   "name": "Улица Капанцяна",
+   "distance": "19 м",
+   "distanceValue": 19.772,
+   "coordinates": [
+    44.520739033,
+    40.215320594
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3472115755",
+   "name": "Улица Мамиконянц / Улица Тиграняна",
+   "distance": "780 м",
+   "distanceValue": 779.092,
+   "coordinates": [
+    44.5201,
+    40.209134
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3472114475",
+   "name": "Улица Ширванзаде / Улица Мамиконянц",
+   "distance": "920 м",
+   "distanceValue": 920.546,
+   "coordinates": [
+    44.525423676,
+    40.209257285
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4068558455",
+   "name": "Колледж информатики",
+   "distance": "1,14 км",
+   "distanceValue": 1144.77,
+   "coordinates": [
+    44.513052634,
+    40.20965728
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 8,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14683384/2a000001969b4f04331de0e820f88cbcc064/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14683384/2a000001969b4f04331de0e820f88cbcc064/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16105135/2a00000199356297c0152df9a72f97b677e4/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14793643/2a000001969b52d75d794a2d95395c72b0f0/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16418365/2a000001993563a9eafa1ff8cf1b4ce913f0/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15539509/2a000001969b596179ab9d4b6d18f52c44d1/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15381861/2a000001969b57fd800eef2d028aa250089f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16749408/2a00000199355db5b5c2a20dd7a8542260ec/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.52069678,
+    40.2151455
+   ],
+   "azimuth": 92.64254445460321,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgnDnSwxpkJGQBHXMEPjiRtEQA,,"
+ },
+ "panorama": {
+  "id": "1339318787_812792974_23_1713098315",
+  "direction": [
+   -106.2,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.520808,
+    40.215176
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339318787_812792974_23_1713098315&size=500%2C240&azimuth=-106.2&tilt=10&api_key=maps&signature=tHmWbKGTQfgnRy4wAImdcUJIFJCf_r37ouVzZZO5nsk="
+ },
+ "shortTitle": "TurboX",
+ "fullAddress": "Ереван, улица Адонца, 18/1",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 10,
+  "ratingValue": 5,
+  "reviewCount": 4
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 94 009188",
+   "type": "phone",
+   "value": "+37494009188"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "auto_parts_repair",
+     "name": "ремонт автодеталей"
+    },
+    {
+     "id": "repair_ball_bearings",
+     "name": "ремонт шаровых опор"
+    },
+    {
+     "id": "steering_gear_repair",
+     "name": "ремонт рулевого редуктора"
+    },
+    {
+     "id": "cooling_system_repair",
+     "name": "ремонт системы охлаждения"
+    },
+    {
+     "id": "power_steering_repair",
+     "name": "ремонт гидроусилителя руля"
+    },
+    {
+     "id": "groove_of_the_brake_discs",
+     "name": "проточка тормозных дисков"
+    },
+    {
+     "id": "repair_of_catalyst",
+     "name": "ремонт катализаторов"
+    },
+    {
+     "id": "turbocharger_repair",
+     "name": "ремонт турбокомпрессора"
+    },
+    {
+     "id": "airbags_repair",
+     "name": "подушек безопасности"
+    },
+    {
+     "id": "repair_of_autonomous_heaters",
+     "name": "ремонт автономных отопителей"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "headlights_repair",
+     "name": "ремонт фар"
+    },
+    {
+     "id": "installing_additional_equipment",
+     "name": "установка дополнительного оборудования"
+    },
+    {
+     "id": "repair of cylinder head",
+     "name": "ремонт ГБЦ"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "shock_absorber_repair_",
+     "name": "ремонт амортизаторов"
+    },
+    {
+     "id": "carburetor repair",
+     "name": "ремонт карбюраторов"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "steering_racks_repairs",
+     "name": "ремонт рулевых реек"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "repair_of_drive_shafts",
+     "name": "ремонт карданных валов"
+    },
+    {
+     "id": "car_bridge_repair",
+     "name": "ремонт моста"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "noise_insulation",
+     "name": "шумоизоляция"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    },
+    {
+     "id": "polishing_car",
+     "name": "полировка"
+    },
+    {
+     "id": "car_hatches_repair",
+     "name": "ремонт автомобильных люков"
+    },
+    {
+     "id": "restoration_of_levers",
+     "name": "восстановление рычагов"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "repair of car radiators",
+     "name": "ремонт авторадиаторов"
+    },
+    {
+     "id": "removal_of_catalysts",
+     "name": "удаление катализаторов"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "turbox",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Адонца",
+  "house": "18/1"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 10:00–20:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "references": [
+  {
+   "id": "6644847798",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 20:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 20:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 20:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcwVgTEAHQFpqfX5wdH5hZA==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/turbox/218735359245/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Супер хороший сервис, не могли найти дефект моей машины в 4-х сервисах, приехал сюда, за 5 минут нашли проблему."
+  },
+  {
+   "rating": 5,
+   "text": "Отличный Автосервис, лучшие специалисти"
+  },
+  {
+   "rating": 5,
+   "text": "Շատ լավ սերվիս ա։\nԲանիմաց ու խելացի արհեստավորներով։ "
+  },
+  {
+   "rating": 5,
+   "text": "👍👍👍👍 krasavchiki"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Ադոնցի փողոց, 18/1",
+  "title": "TurboX"
+ }
+}

@@ -1,0 +1,1137 @@
+{
+ "type": "business",
+ "requestId": "1797251241833890-1940224067-addrs-upper-yp-136",
+ "index": 3,
+ "analyticsId": "3",
+ "title": "Astronic",
+ "description": "Ереван, административный район Эребуни",
+ "address": "Ереван, административный район Эребуни",
+ "coordinates": [
+  44.515808,
+  40.1092
+ ],
+ "displayCoordinates": [
+  44.515808,
+  40.1092
+ ],
+ "bounds": [
+  [
+   44.505135,
+   40.100134
+  ],
+  [
+   44.621045,
+   40.1749
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=94544006020",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9OTQ1NDQwMDYwMjA=",
+ "requestSerpId": "1797251241833890-1940224067-addrs-upper-yp-136",
+ "id": "94544006020",
+ "metro": [
+  {
+   "id": "1568162342",
+   "name": "Горцаранаин",
+   "distance": "4,4 км",
+   "distanceValue": 4396.08,
+   "coordinates": [
+    44.498003468,
+    40.140349987
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "4049061338",
+   "name": "Училище",
+   "distance": "1,64 км",
+   "distanceValue": 1642.57,
+   "coordinates": [
+    44.503363091,
+    40.11614783
+   ],
+   "type": "common"
+  },
+  {
+   "id": "5442926617",
+   "name": "Харберд",
+   "distance": "2,36 км",
+   "distanceValue": 2361.52,
+   "coordinates": [
+    44.525495768,
+    40.102477675
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4950261866",
+   "name": "Улица Кентронакан Харберда",
+   "distance": "3,7 км",
+   "distanceValue": 3727.5,
+   "coordinates": [
+    44.513386401,
+    40.099309344
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 12,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15586709/2a00000199879d8ab737041a380bb38cd6ab/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15586709/2a00000199879d8ab737041a380bb38cd6ab/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16264361/2a00000199879c4dece643a57a40a2ab3be4/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16378552/2a00000199879c4288bfe633bad6d72544be/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16483787/2a00000199879c48af0211701cfd001e9d11/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10829645/2a0000018af20bc114a68ecf270fa151347b/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19539707/2a0000019d09dbfc1be751119ef2b2cc8279/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15683978/2a00000199879c492ec3a5cb50cfe2ea4397/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19707167/2a0000019d09dc1ccc13f694dfccbb768ca6/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14907426/2a00000199879c498754f6c1d8c524cce793/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19662431/2a0000019d09dc0f59dfa75eb013d05f927d/%s"
+   }
+  ]
+ },
+ "shortTitle": "Astronic",
+ "fullAddress": "Ереван, административный район Эребуни",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 16,
+  "ratingValue": 4.599999904632568,
+  "reviewCount": 4
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "121206744112",
+   "name": "ремонт автоэлектрики",
+   "class": "auto",
+   "seoname": "auto_electrics_repair",
+   "pluralName": "Ремонт автоэлектрики"
+  },
+  {
+   "id": "184105256",
+   "name": "Ремонт АКПП",
+   "class": "auto",
+   "seoname": "automatic_transmission_repair",
+   "pluralName": "Ремонт АКПП"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 77 519445",
+   "type": "phone",
+   "value": "+37477519445"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "repair_rkpp",
+     "name": "ремонт РКПП"
+    },
+    {
+     "id": "automatic_transmission_parts_repair",
+     "name": "ремонт деталей АКПП"
+    },
+    {
+     "id": "repair_of_autonomous_heaters",
+     "name": "ремонт автономных отопителей"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "car_bridge_repair",
+     "name": "ремонт моста"
+    },
+    {
+     "id": "restoration_of_levers",
+     "name": "восстановление рычагов"
+    },
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "removal_of_catalysts",
+     "name": "удаление катализаторов"
+    },
+    {
+     "id": "repair_of_drive_shafts",
+     "name": "ремонт карданных валов"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "car_transmission_repair",
+     "name": "ремонт КПП"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_automatic_transmission",
+     "name": "ремонт АКПП"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "body_repair",
+   "value": true,
+   "name": "кузовной ремонт",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "special_cars",
+     "name": "спецтехника"
+    },
+    {
+     "id": "european_cars",
+     "name": "европейские"
+    },
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    },
+    {
+     "id": "trucks",
+     "name": "грузовые"
+    },
+    {
+     "id": "jac",
+     "name": "Jac"
+    },
+    {
+     "id": "man",
+     "name": "MAN"
+    },
+    {
+     "id": "isuzu",
+     "name": "Isuzu"
+    },
+    {
+     "id": "daf",
+     "name": "DAF"
+    },
+    {
+     "id": "faw",
+     "name": "FAW"
+    },
+    {
+     "id": "volvo",
+     "name": "Volvo"
+    },
+    {
+     "id": "iveco",
+     "name": "Iveco"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "toilet",
+   "value": true,
+   "name": "туалет",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "petfriendly",
+   "value": [
+    {
+     "id": "allowed_with_all_animals",
+     "name": "разрешено со всеми животными"
+    }
+   ],
+   "name": "посещение с животными",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "toilet_for_disabled",
+   "value": true,
+   "name": "туалет для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "freight_car_service",
+   "value": true,
+   "name": "грузовой сервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "oil_change_in",
+   "value": [
+    {
+     "id": "oil_change_in_trucks",
+     "name": "грузовых авто"
+    }
+   ],
+   "name": "замена масла в",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "authorized_service",
+   "value": true,
+   "name": "официальный автосервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "chip_tuning",
+   "value": true,
+   "name": "чип-тюнинг",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_access",
+   "value": [
+    {
+     "id": "unavailable",
+     "name": "недоступно"
+    }
+   ],
+   "name": "доступность входа на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "trailer_repair",
+   "value": true,
+   "name": "ремонт прицепов",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "payment_method",
+   "value": [
+    {
+     "id": "online_payment",
+     "name": "онлайн"
+    },
+    {
+     "id": "wire_transfer",
+     "name": "банковским переводом"
+    },
+    {
+     "id": "cash",
+     "name": "наличными"
+    },
+    {
+     "id": "payment_card",
+     "name": "оплата картой"
+    }
+   ],
+   "name": "способ оплаты",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "car_park",
+   "value": true,
+   "name": "парковка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "installing_the_towbar",
+   "value": true,
+   "name": "установка фаркопа",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "commercial_vehicles_repair",
+   "value": true,
+   "name": "ремонт коммерческого транспорта",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "promotions",
+   "value": [
+    {
+     "id": "special_offers",
+     "name": "спецпредложения"
+    },
+    {
+     "id": "discounts",
+     "name": "скидки"
+    },
+    {
+     "id": "gifts",
+     "name": "подарки"
+    },
+    {
+     "id": "bonuses",
+     "name": "бонусы"
+    },
+    {
+     "id": "promotions",
+     "name": "акции"
+    }
+   ],
+   "name": "акции",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "field_service",
+   "value": true,
+   "name": "выездной сервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "onsite_diagnostics_cars",
+   "value": true,
+   "name": "выездная диагностика автомобиля",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "welding_works",
+   "value": true,
+   "name": "сварочные работы",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "guarantee",
+   "value": true,
+   "name": "гарантия",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "diesel_service",
+   "value": true,
+   "name": "дизельный автосервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessible_vocabulary",
+   "value": [
+    {
+     "id": "wheelchair_accessible_a",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность помещения на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "car_wash",
+   "value": true,
+   "name": "мойка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "labor_time",
+   "value": "10–20 ₽",
+   "name": "нормочас",
+   "type": "text",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "wheelchair_access",
+    "toilet_for_disabled",
+    "wheelchair_accessible_vocabulary"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "astronik",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.6",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 10:00–21:00, перерыв 13:00–14:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 21:00",
+  "shortText": "До 21:00",
+  "tag": []
+ },
+ "references": [
+  {
+   "id": "5266436436",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 21:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 21:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 21:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.2",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.2"
+    },
+    {
+     "key": "value_5",
+     "value": "4.6"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 104298248,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.016760563380281687,
+   0.02492957746478873,
+   0.020563380281690143,
+   0,
+   0.01732394366197183,
+   0.021267605633802818,
+   0.019683098591549295,
+   0.014295774647887324,
+   0.009964788732394366,
+   0.009014084507042254,
+   0.0058098591549295775,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.017253521126760565,
+   0.02390845070422535,
+   0.01947183098591549,
+   0,
+   0.01852112676056338,
+   0.02112676056338028,
+   0.01887323943661972,
+   0.01721830985915493,
+   0.012112676056338027,
+   0.009119718309859155,
+   0.005528169014084507,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.017323943661971833,
+   0.026091549295774653,
+   0.022500000000000003,
+   0,
+   0.020352112676056338,
+   0.024612676056338028,
+   0.020563380281690143,
+   0.01517605633802817,
+   0.010176056338028169,
+   0.00778169014084507,
+   0.005633802816901409,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.015528169014084508,
+   0.018591549295774647,
+   0.017323943661971833,
+   0,
+   0.01714788732394366,
+   0.020316901408450702,
+   0.01788732394366197,
+   0.013028169014084507,
+   0.009859154929577466,
+   0.008204225352112675,
+   0.005845070422535211,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.019014084507042256,
+   0.02496478873239437,
+   0.02112676056338028,
+   0,
+   0.017429577464788733,
+   0.01947183098591549,
+   0.017359154929577465,
+   0.014577464788732394,
+   0.01084507042253521,
+   0.008309859154929577,
+   0.00573943661971831,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.012605633802816901,
+   0.019718309859154928,
+   0.015985915492957744,
+   0,
+   0.01426056338028169,
+   0.015316901408450705,
+   0.012077464788732395,
+   0.009718309859154929,
+   0.008556338028169014,
+   0.006161971830985915,
+   0.0031338028169014083,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/astronik/94544006020/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Однозначно 5 звезд ! Самый лучший сервис где работают профессионалы своего дела ! Менял сцепление на мерседесе актора все сделали за один день напоили кофе и покормили ! Расточили маховик сделали коли бровку ! Также организовали эвакуатор! Всем рекомендую "
+  },
+  {
+   "rating": 5,
+   "text": "Хороший сервис видно мастерство\nРебята относятся к своей работе очень серьёзно и очень ответственно особенно бросилась в глаза чистота рабочего места и собираемых деталей"
+  },
+  {
+   "rating": 5,
+   "text": "Делал АКПП даф 106 , ребята на высоте, быстро и качественно сделали, сам с РБ, отношение супер. "
+  },
+  {
+   "rating": 5,
+   "text": "Только плюсы "
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, էրեբունի վարչական շրջան",
+  "title": "Աստրոնիկ"
+ }
+}

@@ -1,0 +1,840 @@
+{
+ "type": "business",
+ "requestId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "index": 17,
+ "analyticsId": "17",
+ "title": "Jeep Service Диагностика,автоэлектрик",
+ "description": "пер. 12-й улицы Норагавита, 16",
+ "address": "пер. 12-й улицы Норагавита, 16",
+ "coordinates": [
+  44.475208,
+  40.114485
+ ],
+ "displayCoordinates": [
+  44.475208,
+  40.114485
+ ],
+ "bounds": [
+  [
+   44.471035,
+   40.111329
+  ],
+  [
+   44.479246,
+   40.117633
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=133196121747",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTMzMTk2MTIxNzQ3",
+ "requestSerpId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "id": "133196121747",
+ "metro": [
+  {
+   "id": "1568162912",
+   "name": "Чарбах",
+   "distance": "4,1 км",
+   "distanceValue": 4112.95,
+   "coordinates": [
+    44.470689046,
+    40.140819986
+   ],
+   "type": "metro",
+   "color": "#0070bf"
+  },
+  {
+   "id": "1568162342",
+   "name": "Горцаранаин",
+   "distance": "4,2 км",
+   "distanceValue": 4239.49,
+   "coordinates": [
+    44.497719994,
+    40.140565525
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568162482",
+   "name": "Шенгавит",
+   "distance": "4,3 км",
+   "distanceValue": 4281.19,
+   "coordinates": [
+    44.484641305,
+    40.145233907
+   ],
+   "type": "metro",
+   "color": "#0070bf"
+  }
+ ],
+ "stops": [
+  {
+   "id": "4048737438",
+   "name": "Арташатское шоссе / 12-я улица Норагавита",
+   "distance": "370 м",
+   "distanceValue": 372.77,
+   "coordinates": [
+    44.477443701,
+    40.114972566
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3471162955",
+   "name": "1-я / 12-я улица Норагавита",
+   "distance": "420 м",
+   "distanceValue": 417.311,
+   "coordinates": [
+    44.472207337,
+    40.116155868
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 9,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5102477/2a0000018b7f33a428330b1455ee3b88fd03/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5102477/2a0000018b7f33a428330b1455ee3b88fd03/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10767865/2a0000018b8bbe90c0238b6141ab557ecce3/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10703420/2a0000018b8bbf4093372ea2682e83ee2ee8/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/897342/2a0000018b7f35ae5f51949a393de7c9ac9e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/18098886/2a0000019e5b86c101245698e259f7ddfebd/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10648814/2a0000018b8bbfc5bf43e2978d7de84c3f3d/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9686455/2a0000018b7f343213fc9d38be385d21562d/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15434262/2a00000197303ce7e8300d66a391e060123b/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/18111423/2a0000019e5b86c9c6a4edcaa0a7f3bf973d/%s"
+   }
+  ]
+ },
+ "shortTitle": "Jeep Service Диагностика,автоэлектрик",
+ "fullAddress": "Ереван, переулок 12-й улицы Норагавита, 16",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 61,
+  "ratingValue": 5,
+  "reviewCount": 15
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 93 702723",
+   "type": "phone",
+   "value": "+37493702723"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "jeep_service_diagnostika_avtoelektrik_jeep_service",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "переулок 12-й улицы Норагавита",
+  "house": "16"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 09:00–18:00, перерыв 13:00–14:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 13,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 14,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 18:00",
+  "shortText": "До 18:00",
+  "tag": []
+ },
+ "urls": [
+  "https://www.list.am/ru/item/23620135?ld_src=2"
+ ],
+ "references": [
+  {
+   "id": "1716703190",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 18:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 18:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 18:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 105829590,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.014805675508945095,
+   0.018476249228871068,
+   0.020604565083281925,
+   0.017951881554595928,
+   0,
+   0.018229487970388647,
+   0.02131400370141888,
+   0.021283158544108574,
+   0.01659469463294263,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01727328809376928,
+   0.017550894509561998,
+   0.01974090067859346,
+   0.016903146206045654,
+   0,
+   0.016440468846391117,
+   0.021098087600246763,
+   0.022424429364589757,
+   0.01810610734114744,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.015299198025909932,
+   0.0175200493522517,
+   0.018692165330043184,
+   0.016656384947563233,
+   0,
+   0.017797655768044415,
+   0.02051202961135102,
+   0.020481184454040714,
+   0.01662553979025293,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.015175817396668723,
+   0.017242442936458977,
+   0.019802590993214065,
+   0.017921036397285626,
+   0,
+   0.017766810610734114,
+   0.02057371992597162,
+   0.02193090684762492,
+   0.019833436150524367,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01514497223935842,
+   0.01853793954349167,
+   0.01958667489204195,
+   0.014743985194324492,
+   0,
+   0.01727328809376928,
+   0.022455274521900062,
+   0.02319555829734732,
+   0.01687230104873535,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01579272054287477,
+   0.017643429981492906,
+   0.020727945712523135,
+   0.018568784700801973,
+   0,
+   0.0189389265885256,
+   0.023689080814312154,
+   0.021961752004935227,
+   0.017921036397285626,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcgBlSEEGQFpqfX1wdXhrZQ==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Отличный сервис. Быстро всё починили. За приемлемые деньги. Спасибо мастерам. "
+  },
+  {
+   "rating": 5,
+   "text": "Много хороших специалистов. Клиентоориентированные. "
+  },
+  {
+   "rating": 5,
+   "text": "Отличный мастер, лучший электрик по джипам."
+  },
+  {
+   "rating": 5,
+   "text": "МАСТЕРА СВОЕГО ДЕЛА  !!!"
+  },
+  {
+   "rating": 5,
+   "text": "Хороший специалист.👍"
+  },
+  {
+   "rating": 5,
+   "text": "хорошый электрик дядь Армен"
+  },
+  {
+   "rating": 5,
+   "text": "отлиные ребята, лучший сервис"
+  },
+  {
+   "rating": 5,
+   "text": "Лучшие мастера города!"
+  },
+  {
+   "rating": 5,
+   "text": "Отлично "
+  },
+  {
+   "rating": 5,
+   "text": "Երևանի լավագույն վարպետներից մեկը"
+  },
+  {
+   "rating": 5,
+   "text": "Շատ լավ սպասարկում է\nՇնորհակալ եմ շատ"
+  },
+  {
+   "rating": 5,
+   "text": "Լավագույն սպասարկում"
+  },
+  {
+   "rating": 5,
+   "text": "Good"
+  },
+  {
+   "rating": 5,
+   "text": "Recomended ! 🤝"
+  },
+  {
+   "rating": 5,
+   "text": "Հինալաի սպասարկում, նամանավանդ Վանիկի մոտեցումը))"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Նորագավիթի 12-րդ փողոցի նրբանցք, 16",
+  "title": "Jeep Service Դիագնոստիկա, ավտոէլեկտրիկ Jeep Service"
+ }
+}

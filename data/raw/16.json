@@ -1,0 +1,692 @@
+{
+ "type": "business",
+ "requestId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "index": 17,
+ "analyticsId": "67",
+ "title": "Гараж Армения",
+ "description": "ул. Зоравара Андраника, 75/3",
+ "address": "ул. Зоравара Андраника, 75/3",
+ "coordinates": [
+  44.446935,
+  40.173574
+ ],
+ "displayCoordinates": [
+  44.446935,
+  40.173574
+ ],
+ "bounds": [
+  [
+   44.442891,
+   40.170359
+  ],
+  [
+   44.451102,
+   40.176657
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=71828613168",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9NzE4Mjg2MTMxNjg=",
+ "requestSerpId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "id": "71828613168",
+ "metro": [
+  {
+   "id": "1543190748",
+   "name": "Площадь Гарегина Нжде",
+   "distance": "4,5 км",
+   "distanceValue": 4496.87,
+   "coordinates": [
+    44.482243976,
+    40.151541697
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "1543191068",
+   "name": "Улица Раффи / Улица Зоравара Андраника",
+   "distance": "97 м",
+   "distanceValue": 97.0409,
+   "coordinates": [
+    44.44694793,
+    40.174000407
+   ],
+   "type": "common"
+  },
+  {
+   "id": "5163307616",
+   "name": "Улица Зоравара Андраника, 52",
+   "distance": "175 м",
+   "distanceValue": 175.567,
+   "coordinates": [
+    44.445757142,
+    40.173162108
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 4,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12813249/2a0000019207980e6ac41e0fab8ed48d73dc/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12813249/2a0000019207980e6ac41e0fab8ed48d73dc/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13917922/2a00000192076e4ef56c33a85c6486d802de/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/22000884/2a000001a108dd195bf20ba2e8edce13c860/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.44638448,
+    40.17357592
+   ],
+   "azimuth": 20.555628396048405,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEglfhWsgIzlGQBH14lm8NxZEQA,,"
+ },
+ "panorama": {
+  "id": "1338881148_813119384_23_1713776803",
+  "direction": [
+   -47.2,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.447443,
+    40.173214
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1338881148_813119384_23_1713776803&size=500%2C240&azimuth=-47.2&tilt=10&api_key=maps&signature=0qe2mRj8EgE2TFxev1q0tB6nak-RI0SCWknNUASopTs="
+ },
+ "shortTitle": "Гараж Армения",
+ "fullAddress": "Ереван, улица Зоравара Андраника, 75/3",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 20,
+  "ratingValue": 4.900000095367432,
+  "reviewCount": 4
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "121206744112",
+   "name": "ремонт автоэлектрики",
+   "class": "auto",
+   "seoname": "auto_electrics_repair",
+   "pluralName": "Ремонт автоэлектрики"
+  },
+  {
+   "id": "184107575",
+   "name": "гаражный кооператив",
+   "class": "auto",
+   "seoname": "garage_cooperative",
+   "pluralName": "Гаражные кооперативы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 77 143374",
+   "type": "phone",
+   "value": "+37477143374"
+  },
+  {
+   "number": "+374 55 143374",
+   "type": "phone",
+   "value": "+37455143374"
+  }
+ ],
+ "features": [
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "garazh_armenia",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Зоравара Андраника",
+  "house": "75/3"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.9",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-пт 10:00–22:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 22,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 22,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 22,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 22,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 22,
+     "minutes": 0
+    }
+   }
+  ],
+  null
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 22:00",
+  "shortText": "До 22:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/770532442971145",
+   "readableHref": "www.facebook.com/770532442971145"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/garage.electric/",
+   "readableHref": "www.facebook.com/garage.electric"
+  }
+ ],
+ "references": [
+  {
+   "id": "5886813627",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 22:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 22:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 22:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.8",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.8"
+    },
+    {
+     "key": "value_5",
+     "value": "4.9"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.007395357017235315,
+   0.011150193457615195,
+   0.014570875835385156,
+   0.01681322546605698,
+   0.016839606049947237,
+   0.017604642982764686,
+   0.019266619767850865,
+   0.02215089693985227,
+   0.021201195919803024,
+   0.018712627506155467,
+   0.016294407316215266,
+   0.010604994723883222,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.0073777699613084766,
+   0.010930355258529723,
+   0.013330988392543089,
+   0.01633837495603236,
+   0.01806190643686247,
+   0.01855434400281393,
+   0.019627154414351037,
+   0.022766443897291593,
+   0.02263454097784031,
+   0.020981357720717554,
+   0.017041857193105876,
+   0.010903974674639466,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.00670066830812522,
+   0.010824832922968694,
+   0.014808301090397467,
+   0.01642631023566655,
+   0.017543088287020753,
+   0.018818149841716498,
+   0.01984699261343651,
+   0.02154414351037636,
+   0.02179915582131551,
+   0.019794231445655997,
+   0.016479071403447062,
+   0.010358775940907491,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.007632782272247626,
+   0.011589869855786143,
+   0.014096025325360534,
+   0.01559971860710517,
+   0.01741118536756947,
+   0.019319380935631375,
+   0.0199349278930707,
+   0.0215617305663032,
+   0.02230038691523039,
+   0.020313049595497713,
+   0.0163119943721421,
+   0.010015828350334153,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.007043615898698558,
+   0.010657755891663736,
+   0.013682729511079846,
+   0.015872317973971158,
+   0.017736545902215968,
+   0.019152303904326415,
+   0.02074393246570524,
+   0.022924727400633137,
+   0.022335561027084068,
+   0.019565599718607107,
+   0.016813225466056982,
+   0.010895181146676047,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcgNmQEwBQFpqfX12cnljbA==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/garazh_armenia/71828613168/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Շատ գոհ եմ սպասարկումից և մասնագետի աշխատանքից։ Առաջին հերթին ուզում եմ նշել շատ լավ ու պրոֆեսիոնալ վերաբերմունքը․ ամեն ինչ մանրամասն բացատրվում է, խնդիրը ճիշտ է հայտնաբերվում և աշխատանքը կատարվում է մեծ պատասխանատվությամբ։ Մասնագետը շատ ուշադիր է, բարեհամբույր և իր գործը իսկապես լավ է տիրապետում։ Աշխատանքը կատարվեց արագ, մաքուր և որակով։ Շատ հաճելի է, երբ մեքենադ վստահում ես մասնագետի, և վերջում ստանում ես հենց այն արդյունքը, ինչ ակնկալում էիր։ Շնորհակալություն լավ սպասարկման և պրոֆեսիոնալ աշխատանքի համար։ Անպայման խորհուրդ կտամ բոլորին, ովքեր փնտրում են վստահելի և լավ ավտոէլեկտրիկ։ Հաջողություն եմ մաղթում և շատ գոհ հաճախորդներ եմ ցանկանում ձեր թիմին:"
+  },
+  {
+   "rating": 5,
+   "text": "Գրագետ մասնագետ, լավագույն էլեկտրիկը տարածաշրջանում"
+  },
+  {
+   "rating": 5,
+   "text": "Շատ~շատ բանիմաց ու գրագետ մասնագետ, միանշանակ խորհուրդ կտամ բոլորին\n"
+  },
+  {
+   "rating": 5,
+   "text": "One of the smartest auto electrician out there.\n"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Զորավար Անդրանիկի փողոց, 75/3",
+  "title": "Գառաժ Արմենիա"
+ }
+}

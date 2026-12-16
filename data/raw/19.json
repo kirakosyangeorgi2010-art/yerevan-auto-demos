@@ -1,0 +1,1138 @@
+{
+ "type": "business",
+ "requestId": "1797251255542780-827694934-addrs-upper-yp-17",
+ "index": 4,
+ "analyticsId": "4",
+ "title": "GTM Моторс",
+ "description": "ул. Грачья Кочара, 228",
+ "address": "ул. Грачья Кочара, 228",
+ "coordinates": [
+  44.50764,
+  40.203577
+ ],
+ "displayCoordinates": [
+  44.50764,
+  40.203577
+ ],
+ "bounds": [
+  [
+   44.506609,
+   40.202802
+  ],
+  [
+   44.508657,
+   40.204372
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=171905952115",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTcxOTA1OTUyMTE1",
+ "requestSerpId": "1797251255542780-827694934-addrs-upper-yp-17",
+ "id": "171905952115",
+ "metro": [
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "1,38 км",
+   "distanceValue": 1383.64,
+   "coordinates": [
+    44.493663148,
+    40.197880645
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190495",
+   "name": "Маршал Баграмян",
+   "distance": "1,82 км",
+   "distanceValue": 1815.52,
+   "coordinates": [
+    44.505840423,
+    40.191853632
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568160432",
+   "name": "Еритасардакан",
+   "distance": "2,6 км",
+   "distanceValue": 2600.09,
+   "coordinates": [
+    44.521394153,
+    40.187315348
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "6523637002",
+   "name": "Улица Наири Зарьяна",
+   "distance": "182 м",
+   "distanceValue": 182.202,
+   "coordinates": [
+    44.508333476,
+    40.204177514
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4604972803",
+   "name": "17-я улица Арабкира",
+   "distance": "278 м",
+   "distanceValue": 278.073,
+   "coordinates": [
+    44.509359055,
+    40.203177753
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1543190496",
+   "name": "Проспект Комитаса / Улица Риги",
+   "distance": "380 м",
+   "distanceValue": 380.896,
+   "coordinates": [
+    44.505991118,
+    40.205636283
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4045783828",
+   "name": "Армяно-Российский университет",
+   "distance": "770 м",
+   "distanceValue": 765.236,
+   "coordinates": [
+    44.504447728,
+    40.207783785
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 43,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4365916/2a0000017abf68c8e718a6b51acbdc6d05fb/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4365916/2a0000017abf68c8e718a6b51acbdc6d05fb/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4737312/2a0000017abf853bb3b1d001574282ac3a26/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4547379/2a0000017abf6398dad00bb08dfe11f48c44/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4456415/2a0000017abf6200d7b59210f31b8974be6a/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4285172/2a0000017abf64109d2aa76b8f64df2004b3/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4552098/2a0000017abf846723f0b79e41c2f8c31516/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4562252/2a0000017abf6945b409befb47f63103805f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4538345/2a0000017abf68920e50e946ca333ccbe9ad/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4633583/2a0000017abf632c59f290f0b2e72dc86a30/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4618902/2a0000017abf84ee6cba363f8abaf9a9e774/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/3511135/2a0000017abf62415bf6fdef6ec8ea94c1a1/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.50763226,
+    40.2035851
+   ],
+   "azimuth": 333.1160539893092,
+   "tilt": 0
+  },
+  {
+   "coordinates": [
+    44.507488025649906,
+    40.20367526157828
+   ],
+   "azimuth": 333.11605169745,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgkbjAkY-kBGQBH4OZkTDxpEQAoUChIJlKMcXvVARkAR0r3tBxIaREA,"
+ },
+ "panorama": {
+  "id": "1339238119_812882982_23_1476624380",
+  "direction": [
+   117.6,
+   4.986407
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.507285,
+    40.203608
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339238119_812882982_23_1476624380&size=500%2C240&azimuth=117.6&tilt=4.986407&api_key=maps&signature=ujAu_NPoKAvTnJfjPbapGJY0orjzkAtJO-Mq7z2DPjo="
+ },
+ "shortTitle": "GTM Моторс",
+ "fullAddress": "Ереван, улица Грачья Кочара, 228",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 71,
+  "ratingValue": 4.699999809265137,
+  "reviewCount": 20
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105320",
+   "name": "Магазин автозапчастей и автотоваров",
+   "class": "auto",
+   "seoname": "auto_parts_and_auto_goods_store",
+   "pluralName": "Автомагазины"
+  },
+  {
+   "id": "184105246",
+   "name": "автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "176717353603",
+   "name": "экспресс-пункт замены масла",
+   "class": "auto",
+   "seoname": "express_oil_change",
+   "pluralName": "Экспресс-пункты замены масла"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 43 997733",
+   "type": "phone",
+   "value": "+37443997733"
+  },
+  {
+   "number": "+374 95 997733",
+   "type": "phone",
+   "value": "+37495997733"
+  },
+  {
+   "number": "+374 98 772211",
+   "type": "phone",
+   "value": "+37498772211"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_a_c",
+     "name": "заправка и ремонт автокондиционера"
+    },
+    {
+     "id": "car_aerography",
+     "name": "аэрография"
+    },
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_automatic_transmission",
+     "name": "ремонт АКПП"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "car_glass_tinting",
+     "name": "тонировка стекол"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_transmission_repair",
+     "name": "ремонт КПП"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "tire_fitting",
+   "value": true,
+   "name": "шиномонтаж",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "chinese_cars",
+     "name": "китайские"
+    },
+    {
+     "id": "special_cars",
+     "name": "спецтехника"
+    },
+    {
+     "id": "korean_cars",
+     "name": "корейские"
+    },
+    {
+     "id": "japanese_cars",
+     "name": "японские"
+    },
+    {
+     "id": "chevrolet",
+     "name": "Chevrolet"
+    },
+    {
+     "id": "ford",
+     "name": "Ford"
+    },
+    {
+     "id": "lexus",
+     "name": "Lexus"
+    },
+    {
+     "id": "european_cars",
+     "name": "европейские"
+    },
+    {
+     "id": "all_cars",
+     "name": "легковые"
+    },
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    },
+    {
+     "id": "bmw",
+     "name": "BMW"
+    },
+    {
+     "id": "audi",
+     "name": "Audi"
+    },
+    {
+     "id": "citroen",
+     "name": "Citroen"
+    },
+    {
+     "id": "daewoo",
+     "name": "Daewoo"
+    },
+    {
+     "id": "honda",
+     "name": "Honda"
+    },
+    {
+     "id": "kia",
+     "name": "Kia"
+    },
+    {
+     "id": "hyundai",
+     "name": "Hyundai"
+    },
+    {
+     "id": "renault",
+     "name": "Renault"
+    },
+    {
+     "id": "mazda",
+     "name": "Mazda"
+    },
+    {
+     "id": "mercedes",
+     "name": "Mercedes-Benz"
+    },
+    {
+     "id": "mitsubishi",
+     "name": "Mitsubishi"
+    },
+    {
+     "id": "nissan",
+     "name": "Nissan"
+    },
+    {
+     "id": "opel",
+     "name": "Opel"
+    },
+    {
+     "id": "peugeot",
+     "name": "Peugeot"
+    },
+    {
+     "id": "skoda",
+     "name": "ŠKODA"
+    },
+    {
+     "id": "ssangyong",
+     "name": "SsangYong"
+    },
+    {
+     "id": "subaru",
+     "name": "Subaru"
+    },
+    {
+     "id": "suzuki",
+     "name": "Suzuki"
+    },
+    {
+     "id": "toyota",
+     "name": "Toyota"
+    },
+    {
+     "id": "volkswagen",
+     "name": "Volkswagen"
+    },
+    {
+     "id": "volvo",
+     "name": "Volvo"
+    },
+    {
+     "id": "commercial_car",
+     "name": "коммерческие"
+    },
+    {
+     "id": "genesis_auto",
+     "name": "Genesis"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#60A8F0",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#428FDB"
+ },
+ "seoname": "ji_ti_yem_motors",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Грачья Кочара",
+  "house": "228"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.7",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 20:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 20:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "ALL_CATEGORIES",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "LOGO",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": false,
+  "showEta": false,
+  "showGeoproductOffer": false,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 09:00–20:00; вс 09:00–19:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/100883764818507",
+   "readableHref": "www.facebook.com/100883764818507"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/gtmmotorsarmenia/?ref=pages_you_manage",
+   "readableHref": "www.facebook.com/gtmmotorsarmenia"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/gtmmotorsarmenia/photos/a.114517666788450/231519855088230",
+   "readableHref": "www.facebook.com/231519855088230"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/pages/category/Automotive--Aircraft---Boat/SVL_Motors-Armenia-863571817036228",
+   "readableHref": "www.facebook.com/SVL_Motors-Armenia-863571817036228"
+  }
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4336337/2a0000017abf59869c23b349626b5846ae7e/%s",
+   "id": "PnLLzt5x7IMVsDA0vlntHAVLVZJ9c_"
+  }
+ },
+ "references": [
+  {
+   "id": "5361751956",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "rating",
+   "text": "9.4",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.4"
+    },
+    {
+     "key": "value_5",
+     "value": "4.7"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 83108251,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010884943940202882,
+   0.01361452215696743,
+   0.013127335824879873,
+   0.013828083288841431,
+   0.013908168713294181,
+   0.014155098772023492,
+   0.013747997864388682,
+   0.013834757074212493,
+   0.0148291510945008,
+   0.015016017084890549,
+   0.010424452749599572,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.00449145755472504,
+   0.00644020288307528,
+   0.007341163908168713,
+   0.008829418045915643,
+   0.009743726641751202,
+   0.009603577148958889,
+   0.009042979177789642,
+   0.008482381206620395,
+   0.008182060864922583,
+   0.0062466631073144685,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010838227442605446,
+   0.013781366791243994,
+   0.013801388147357182,
+   0.01444874532835024,
+   0.014321943406300053,
+   0.014208489054991991,
+   0.015056059797116925,
+   0.014555525894287241,
+   0.015269620928990923,
+   0.015196209289909236,
+   0.010371062466631073,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010144153764014948,
+   0.013347570742124932,
+   0.012953817405232246,
+   0.012900427122263747,
+   0.012947143619861184,
+   0.014168446342765616,
+   0.01583021890016017,
+   0.017084890549919914,
+   0.01831286705819541,
+   0.01617725573945542,
+   0.010778163374265883,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009790443139348638,
+   0.013360918312867058,
+   0.014495461825947678,
+   0.015036038441003739,
+   0.015216230646022424,
+   0.014335290977042177,
+   0.014275226908702617,
+   0.015563267485317672,
+   0.017278430325680726,
+   0.01783235451147891,
+   0.011872664175120128,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009583555792845703,
+   0.011972770955686066,
+   0.01198611852642819,
+   0.012920448478376936,
+   0.013988254137746929,
+   0.01412840363053924,
+   0.01496262680192205,
+   0.01602375867592098,
+   0.017318473037907102,
+   0.01667111585691404,
+   0.010858248798718634,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.006713828083288841,
+   0.01036438868126001,
+   0.01201281366791244,
+   0.013621195942338495,
+   0.014275226908702615,
+   0.014428723972237052,
+   0.013727976508275494,
+   0.01298718633208756,
+   0.011392151628403631,
+   0.010157501334757076,
+   0.007661505605979712,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "eventsPreviews": {
+  "count": 1,
+  "uri": "tycoon_events/1.x",
+  "items": []
+ },
+ "hasStories": false,
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105320",
+    "name": "Магазин автозапчастей и автотоваров",
+    "class": "auto",
+    "seoname": "auto_parts_and_auto_goods_store",
+    "pluralName": "Автомагазины"
+   },
+   "name": "Автомагазины",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/auto_parts_and_auto_goods_store/184105320/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/ji_ti_yem_motors/171905952115/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Минусов не было. Поменяли масло двигателя и фильтр, а также задние тормозные колодки на GLC. Идеальное соотношение цены и качества, уровень сервиса высочайший. Невзначай, без афиширования получил скидку от первоначально заявленной цены. Весь коллектив знатоки своего дела, настрой деловито-доброжелательный. Хозяева судя по всему два брата, оба на позитиве и большие спецы своего дела.\nЛучшее СТО в Ереване! "
+  },
+  {
+   "rating": 5,
+   "text": "Хороший опыт посещения места. Подъехал без записи. Поменяли масло и фильтр оперативно. Долили оригинальную жидкость ГУР Toyota. Цены на работы адекватные. Кузовного ремонта нет."
+  },
+  {
+   "rating": 5,
+   "text": "Приехал поменять масло\nЦены удобные сделали быстро и четко \nСпасибо большое "
+  },
+  {
+   "rating": 5,
+   "text": "Совет для иностранцев лучший Сервиз даже в  России таких Сервизов нет  ни одной ошибки, всем советую есть место где можно посмотреть как ремонтируют машину и отдохнуть😁"
+  },
+  {
+   "rating": 5,
+   "text": "вышей уровень обслуживания \nмного запчастей 📦\n"
+  },
+  {
+   "rating": 1,
+   "text": "После 5 минут общения с владельцем магазина, а именно он осуществлял консультацию, тот на меня обиделся и в грубом тоне спросил, есть ли у меня машина и, что не собрался ли я открывать свой авто магазин. Его взбесило, когда я начал спрашивать цены. Ведь по классике в магазине ни единого ценника. Ну чтож, если владельцу не нужны клиенты, то их и не будет."
+  },
+  {
+   "rating": 1,
+   "text": "Мой совет для русских,  лучше  в этот сервис не приезжать, обманывают по полной , цену объявляют одну , по факту платишь другую , на всё доводы , что цена была изначально другой вообще не реагируют , типа по русски не понимаем "
+  },
+  {
+   "rating": 5,
+   "text": "Поменяли шины за 20минут без записи спасибо GTM Motors"
+  },
+  {
+   "rating": 1,
+   "text": "Хотел купить литр масла. Предложили под видом новой бутылки mobil, царапанную этикетку, с подтёками масла на пластике, но зато чистой новенькой крышкой. В целом ситуация с продажей пале́ного масла не уникальная."
+  },
+  {
+   "rating": 1,
+   "text": "Не советую посетить в шиномонтаж этой компании, за замену шин брали 15000 драмов, "
+  },
+  {
+   "rating": 5,
+   "text": "очегь много запчастей не мог наитый нигде нашел у них всем советую 👍🏻👍🏻"
+  },
+  {
+   "rating": 5,
+   "text": "Супер обслуживание"
+  },
+  {
+   "rating": 5,
+   "text": "Лучший сервис"
+  },
+  {
+   "rating": 5,
+   "text": "It is bit more pricy but worth to pay more for service quality and knowlage they have. And using good quality spare parts and original. You can do almost everything there. They are also working with companies by bank transfer. "
+  },
+  {
+   "rating": 5,
+   "text": "For tourist this is the best auto servize.\nThey help me with everythink \nManager speak Emglish 👍"
+  },
+  {
+   "rating": 5,
+   "text": "բարձրակարգ սպասարկում 👍🏻😊"
+  },
+  {
+   "rating": 1,
+   "text": "Անպատասխանատու սպասարկում"
+  },
+  {
+   "rating": 2,
+   "text": "food was not good"
+  },
+  {
+   "rating": 5,
+   "text": "Guys are really trying to do their best to be helpful. Highly recommended."
+  },
+  {
+   "rating": 5,
+   "text": "Great job, great people "
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Հրաչյա Քոչարի փողոց, 228",
+  "title": "Ջի Թի Եմ Մոթորս"
+ }
+}

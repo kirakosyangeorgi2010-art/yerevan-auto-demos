@@ -1,0 +1,82 @@
+{
+  "name": {
+    "hy": "Ջիփերի սերվիս",
+    "ru": "Джипери сервис"
+  },
+  "headline": {
+    "hy": "Ավտոէլեկտրիկ Երևանում",
+    "ru": "Автоэлектрик в Ереване"
+  },
+  "lead": {
+    "hy": "Ավտոսերվիս և ավտոէլեկտրիկայի վերանորոգում Այասի փողոցում։",
+    "ru": "Автосервис и ремонт автоэлектрики на улице Айаса."
+  },
+  "phone": "+374 93 414188",
+  "address": {
+    "hy": "Երևան, Այասի փողոց, 72/7",
+    "ru": "Ереван, улица Айаса, 72/7"
+  },
+  "map_url": "https://yandex.com/maps/org/jiperi_servis/123936591106/",
+  "hours": {
+    "mon": [
+      "10:00",
+      "18:00"
+    ],
+    "tue": [
+      "10:00",
+      "18:00"
+    ],
+    "wed": [
+      "10:00",
+      "18:00"
+    ],
+    "thu": [
+      "10:00",
+      "18:00"
+    ],
+    "fri": [
+      "10:00",
+      "18:00"
+    ],
+    "sat": [
+      "10:00",
+      "18:00"
+    ],
+    "sun": [
+      "10:00",
+      "18:00"
+    ]
+  },
+  "services": [],
+  "praise": [
+    {
+      "hy": "Էլեկտրիկայի և գեներատորների վերանորոգում",
+      "ru": "Ремонт электрики и генераторов"
+    },
+    {
+      "hy": "Ըմբռնումով են վերաբերվում հաճախորդներին",
+      "ru": "С пониманием относятся к клиентам"
+    },
+    {
+      "hy": "Գիտակ վարպետներ",
+      "ru": "Грамотные мастера"
+    }
+  ],
+  "rating": {
+    "value": 5,
+    "count": 33,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/jiperi_servis/123936591106/"
+  },
+  "photos": [],
+  "theme": "red",
+  "car": "#1f4f8f",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/jiperi_servis/123936591106/",
+    "hours": "https://yandex.com/maps/org/jiperi_servis/123936591106/",
+    "services": "https://yandex.com/maps/org/jiperi_servis/123936591106/",
+    "praise": "https://yandex.com/maps/org/jiperi_servis/123936591106/",
+    "rating": "https://yandex.com/maps/org/jiperi_servis/123936591106/"
+  }
+}

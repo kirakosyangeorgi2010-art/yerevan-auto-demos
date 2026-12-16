@@ -1,0 +1,559 @@
+{
+ "type": "business",
+ "requestId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "index": 13,
+ "analyticsId": "13",
+ "title": "Автоэлектрик-диагност",
+ "description": "ул. Хахах Дони, 1/20",
+ "address": "ул. Хахах Дони, 1/20",
+ "coordinates": [
+  44.527301,
+  40.128262
+ ],
+ "displayCoordinates": [
+  44.527301,
+  40.128262
+ ],
+ "bounds": [
+  [
+   44.523039,
+   40.125102
+  ],
+  [
+   44.531249,
+   40.131404
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=150748118327",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTUwNzQ4MTE4MzI3",
+ "requestSerpId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "id": "150748118327",
+ "metro": [
+  {
+   "id": "1543190466",
+   "name": "Сасунци Давид",
+   "distance": "4,3 км",
+   "distanceValue": 4256.73,
+   "coordinates": [
+    44.508648677,
+    40.155118813
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568162342",
+   "name": "Горцаранаин",
+   "distance": "4,7 км",
+   "distanceValue": 4670.72,
+   "coordinates": [
+    44.498003468,
+    40.140349987
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "3841022740",
+   "name": "Хахах Дони / Титоградян",
+   "distance": "95 м",
+   "distanceValue": 95.7838,
+   "coordinates": [
+    44.526405279,
+    40.128444938
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788120056",
+   "name": "Медицинский центр Эребуни",
+   "distance": "340 м",
+   "distanceValue": 340.204,
+   "coordinates": [
+    44.524624889,
+    40.12961235
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3865942180",
+   "name": "Школа № 160",
+   "distance": "380 м",
+   "distanceValue": 376.743,
+   "coordinates": [
+    44.529183937,
+    40.129748806
+   ],
+   "type": "common"
+  },
+  {
+   "id": "5374545216",
+   "name": "Улица Арин Берда, 11",
+   "distance": "1,49 км",
+   "distanceValue": 1485.1,
+   "coordinates": [
+    44.519638508,
+    40.12337708
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 17,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6322664/2a00000182afc9d6e978a403711dea837085/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6322664/2a00000182afc9d6e978a403711dea837085/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5534173/2a00000183da78d9361f48265ae81eee9ba3/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5598654/2a00000180d047187c3c5a664f037aee5a2d/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6334827/2a00000182afc9a7098d5374d17e0061edb2/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6222916/2a00000180d8c72892bd3449050b7f4c43e2/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/1526642/2a00000184c6d2c2bbd5fcf0ab69b6c4d81f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5098556/2a00000182afcb83a93b54a886b17690551f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6264381/2a00000182afcaca9734236906b77470dbb3/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5298780/2a00000182afc969a8d66a5ad1011c00192c/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6310045/2a00000182afcb17d9de8451730e3de594e1/%s"
+   }
+  ]
+ },
+ "panorama": {
+  "id": "1339357472_813468105_23_1714039138",
+  "direction": [
+   176.2,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.527293,
+    40.128355
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339357472_813468105_23_1714039138&size=500%2C240&azimuth=176.2&tilt=10&api_key=maps&signature=XWSGTOT1ex8Hf-EYe49tszwgqnT1bK32b8QLqJPKJu4="
+ },
+ "shortTitle": "Автоэлектрик-диагност",
+ "fullAddress": "Ереван, улица Хахах Дони, 1/20",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 8,
+  "ratingValue": 4.5,
+  "reviewCount": 0
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 95 060422",
+   "type": "phone",
+   "value": "+37495060422"
+  }
+ ],
+ "features": [],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "avtoelektriki_diagnostika",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Хахах Дони",
+  "house": "1/20"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 09:00–19:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 19:00",
+  "shortText": "До 19:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "viber",
+   "href": "https://viber.click/380970061344",
+   "readableHref": "viber.click/380970061344"
+  }
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5235091/2a00000182afd01cd8f158506786b6b1b134/%s",
+   "tag": [
+    "owner_photo"
+   ],
+   "id": "2a00000182afd01cd8f158506786b6b1b134"
+  }
+ },
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 19:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 19:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 19:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9",
+   "property": [
+    {
+     "key": "value",
+     "value": "9"
+    },
+    {
+     "key": "value_5",
+     "value": "4.5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 94988137,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": false,
+ "seoPessimizedSublandings": [
+  "reviews"
+ ],
+ "houseEncodedCoordinates": "YE0YcwVnSEEDQFpqfX1zeX5mZw==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/",
+ "_reviews": [],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Խաղաղ Դոնի փողոց, 1/20 ",
+  "title": "Ավտոէլեկտրիկի դիագնոստիկա"
+ }
+}

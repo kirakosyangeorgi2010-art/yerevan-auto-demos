@@ -1,0 +1,82 @@
+{
+  "name": {
+    "hy": "Ավտոէլեկտրիկ-ախտորոշող",
+    "ru": "Автоэлектрик-диагност"
+  },
+  "headline": {
+    "hy": "Ավտոէլեկտրիկ Երևանում",
+    "ru": "Автоэлектрик в Ереване"
+  },
+  "lead": {
+    "hy": "Ավտոէլեկտրիկներ և ախտորոշման մասնագետներ Խաղաղ Դոնի փողոցում։",
+    "ru": "Автоэлектрики и диагносты на улице Хахах Дони."
+  },
+  "phone": "+374 95 060422",
+  "address": {
+    "hy": "Երևան, Խաղաղ Դոնի փողոց, 1/20 ",
+    "ru": "Ереван, улица Хахах Дони, 1/20"
+  },
+  "map_url": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/",
+  "hours": {
+    "mon": [
+      "09:00",
+      "19:00"
+    ],
+    "tue": [
+      "09:00",
+      "19:00"
+    ],
+    "wed": [
+      "09:00",
+      "19:00"
+    ],
+    "thu": [
+      "09:00",
+      "19:00"
+    ],
+    "fri": [
+      "09:00",
+      "19:00"
+    ],
+    "sat": [
+      "09:00",
+      "19:00"
+    ],
+    "sun": [
+      "09:00",
+      "19:00"
+    ]
+  },
+  "services": [
+    {
+      "name": {
+        "hy": "Համակարգչային ախտորոշում",
+        "ru": "Компьютерная диагностика"
+      }
+    },
+    {
+      "name": {
+        "hy": "Ավտոէլեկտրիկայի վերանորոգում",
+        "ru": "Ремонт автоэлектрики"
+      }
+    }
+  ],
+  "praise": [],
+  "rating": {
+    "value": 4.5,
+    "count": 8,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/"
+  },
+  "photos": [],
+  "theme": "volt",
+  "car": "#2b3448",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/",
+    "hours": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/",
+    "services": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/",
+    "praise": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/",
+    "rating": "https://yandex.com/maps/org/avtoelektriki_diagnostika/150748118327/"
+  }
+}

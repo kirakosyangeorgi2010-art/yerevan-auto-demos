@@ -1,0 +1,807 @@
+{
+ "type": "business",
+ "requestId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "index": 10,
+ "analyticsId": "60",
+ "title": "Hovo Elektrik",
+ "description": "Ереван, административный район Нор Норк, 2-й жилой массив",
+ "address": "Ереван, административный район Нор Норк, 2-й жилой массив",
+ "coordinates": [
+  44.571823,
+  40.202051
+ ],
+ "displayCoordinates": [
+  44.571823,
+  40.202051
+ ],
+ "bounds": [
+  [
+   44.562565,
+   40.194853
+  ],
+  [
+   44.585445,
+   40.210137
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=197001388052",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTk3MDAxMzg4MDUy",
+ "requestSerpId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "id": "197001388052",
+ "metro": [],
+ "stops": [
+  {
+   "id": "5598949287",
+   "name": "Улица Нелсона Степаняна",
+   "distance": "271 м",
+   "distanceValue": 271.217,
+   "coordinates": [
+    44.571687158,
+    40.200572207
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3470939365",
+   "name": "Улица Молдовакан",
+   "distance": "360 м",
+   "distanceValue": 357.995,
+   "coordinates": [
+    44.573627859,
+    40.203642077
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1543189943",
+   "name": "Мега Молл",
+   "distance": "720 м",
+   "distanceValue": 720.336,
+   "coordinates": [
+    44.56741333,
+    40.198011409
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1543189958",
+   "name": "Гай",
+   "distance": "730 м",
+   "distanceValue": 729.483,
+   "coordinates": [
+    44.566206423,
+    40.20039762
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1543189969",
+   "name": "Айк Наапет",
+   "distance": "810 м",
+   "distanceValue": 806.501,
+   "coordinates": [
+    44.564949896,
+    40.203439342
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 2,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16138055/2a0000019d53d813019c4d2732c5ddc14363/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16138055/2a0000019d53d813019c4d2732c5ddc14363/%s"
+   }
+  ]
+ },
+ "panorama": {
+  "id": "1339621684_812891629_23_1713702475",
+  "direction": [
+   157.8,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.571585,
+    40.202496
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339621684_812891629_23_1713702475&size=500%2C240&azimuth=157.8&tilt=10&api_key=maps&signature=iRhTTiqY8aR8Ci8PDQ6ZLg5Il0okqLj0-nr0LQRoPl8="
+ },
+ "shortTitle": "Hovo Elektrik",
+ "fullAddress": "Ереван, административный район Нор Норк, 2-й жилой массив",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 22,
+  "ratingValue": 4.900000095367432,
+  "reviewCount": 2
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184106708",
+   "name": "Автосервисное и гаражное оборудование",
+   "class": "fallback services",
+   "seoname": "car_service_and_garage_equipment",
+   "pluralName": "Автосервисное оборудование"
+  },
+  {
+   "id": "184105246",
+   "name": "автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "184107693",
+   "name": "клеящие вещества и материалы",
+   "class": "hypermarket",
+   "seoname": "adhesives",
+   "pluralName": "Клеи"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 41 640564",
+   "type": "phone",
+   "value": "+37441640564"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "interior_repairs",
+     "name": "ремонт салона"
+    },
+    {
+     "id": "camshaft_repair",
+     "name": "ремонт распредвала"
+    },
+    {
+     "id": "cooling_system_repair",
+     "name": "ремонт системы охлаждения"
+    },
+    {
+     "id": "power_steering_repair",
+     "name": "ремонт гидроусилителя руля"
+    },
+    {
+     "id": "decoking",
+     "name": "раскоксовка"
+    },
+    {
+     "id": "engine_endoscopy",
+     "name": "эндоскопия двигателя"
+    },
+    {
+     "id": "car_automatic_transmission",
+     "name": "ремонт АКПП"
+    },
+    {
+     "id": "installing_additional_equipment",
+     "name": "установка дополнительного оборудования"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "airbags_repair",
+     "name": "подушек безопасности"
+    },
+    {
+     "id": "repair_of_autonomous_heaters",
+     "name": "ремонт автономных отопителей"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "dsg_repair",
+     "name": "ремонт DSG"
+    },
+    {
+     "id": "webasto_repair",
+     "name": "ремонт вебасто"
+    },
+    {
+     "id": "headlights_repair",
+     "name": "ремонт фар"
+    },
+    {
+     "id": "shock_absorber_repair_",
+     "name": "ремонт амортизаторов"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_bridge_repair",
+     "name": "ремонт моста"
+    },
+    {
+     "id": "steering_gear_repair",
+     "name": "ремонт рулевого редуктора"
+    },
+    {
+     "id": "car_a_c",
+     "name": "заправка и ремонт автокондиционера"
+    },
+    {
+     "id": "glass_services_car",
+     "name": "бронирование стёкол"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "auto_parts_repair",
+     "name": "ремонт автодеталей"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "oil_change_in",
+   "value": [
+    {
+     "id": "oil_change_in_motor_vehicles",
+     "name": "мототехнике"
+    },
+    {
+     "id": "oil_change_in_trucks",
+     "name": "грузовых авто"
+    },
+    {
+     "id": "oil_change_in_passenger_cars",
+     "name": "легковых авто"
+    }
+   ],
+   "name": "замена масла в",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "self_car_service",
+   "value": true,
+   "name": "автосервис самообслуживания",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "tire_fitting",
+   "value": true,
+   "name": "шиномонтаж",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "car_wash",
+   "value": true,
+   "name": "мойка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "petfriendly",
+   "value": [
+    {
+     "id": "allowed_with_all_animals",
+     "name": "разрешено со всеми животными"
+    }
+   ],
+   "name": "посещение с животными",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "wheel_alignment",
+   "value": true,
+   "name": "развал-схождение",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "payment_method",
+   "value": [
+    {
+     "id": "cash",
+     "name": "наличными"
+    },
+    {
+     "id": "payment_card",
+     "name": "оплата картой"
+    }
+   ],
+   "name": "способ оплаты",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "toilet",
+   "value": true,
+   "name": "туалет",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "body_repair",
+   "value": true,
+   "name": "кузовной ремонт",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "electric car charging station",
+   "value": true,
+   "name": "станция зарядки электромобилей",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "car_park",
+   "value": true,
+   "name": "парковка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "repair_dsg",
+   "value": true,
+   "name": "ремонт DSG",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "onsite_diagnostics_cars",
+   "value": true,
+   "name": "выездная диагностика автомобиля",
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ]
+ },
+ "seoname": "hovo_elektrik",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.9",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервисное и гаражное оборудование",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "LONG_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "LOGO",
+  "showWorkHours": false,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": false,
+  "showEta": false,
+  "showGeoproductOffer": false,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "вт-вс 10:00–20:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": false,
+  "text": "Закрыто до завтра",
+  "shortText": "Закрыто до завтра",
+  "tag": []
+ },
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19555618/2a0000019d5a1a1488064781dc4d872f19d6/%s",
+   "tag": [
+    "owner_photo"
+   ],
+   "id": "2a0000019d5a1a1488064781dc4d872f19d6"
+  }
+ },
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "Закрыто до завтра",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "0"
+    },
+    {
+     "key": "short_text",
+     "value": "Закрыто до завтра"
+    },
+    {
+     "key": "text",
+     "value": "Закрыто до завтра"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.8",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.8"
+    },
+    {
+     "key": "value_5",
+     "value": "4.9"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 108394925,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": false,
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184106708",
+    "name": "Автосервисное и гаражное оборудование",
+    "class": "fallback services",
+    "seoname": "car_service_and_garage_equipment",
+    "pluralName": "Автосервисное оборудование"
+   },
+   "name": "Автосервисное оборудование",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_and_garage_equipment/184106708/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/hovo_elektrik/197001388052/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Лучший сервис, хорошее отношение, решили проблему быстро"
+  },
+  {
+   "rating": 5,
+   "text": "👍👍👍"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Նոր Նորք վարչական շրջան, 2-րդ բնակելի զանգված",
+  "title": "Հովո Էլեկտրիկ"
+ }
+}

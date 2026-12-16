@@ -1,0 +1,590 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 19,
+ "analyticsId": "44",
+ "title": "Vardan Mercedes",
+ "description": "1-я ул. Джрашена, 118",
+ "address": "1-я ул. Джрашена, 118",
+ "coordinates": [
+  44.558865,
+  40.140895
+ ],
+ "displayCoordinates": [
+  44.558865,
+  40.140895
+ ],
+ "bounds": [
+  [
+   44.554749,
+   40.137741
+  ],
+  [
+   44.56296,
+   40.144042
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=243163310263",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MjQzMTYzMzEwMjYz",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "243163310263",
+ "metro": [],
+ "stops": [
+  {
+   "id": "1733751561",
+   "name": "Школа № 107",
+   "distance": "500 м",
+   "distanceValue": 495.964,
+   "coordinates": [
+    44.563105424,
+    40.138694896
+   ],
+   "type": "common"
+  },
+  {
+   "id": "7103190109",
+   "name": "1-я улица Джрашена",
+   "distance": "570 м",
+   "distanceValue": 571.706,
+   "coordinates": [
+    44.555559218,
+    40.144517346
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4050191978",
+   "name": "Гургена Маари / 6-я улица Вардашена",
+   "distance": "1,87 км",
+   "distanceValue": 1867.48,
+   "coordinates": [
+    44.540788561,
+    40.142771735
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733752241",
+   "name": "Улица Хачика Даштенца",
+   "distance": "3 км",
+   "distanceValue": 3010.91,
+   "coordinates": [
+    44.537583649,
+    40.137611631
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 2,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14272474/2a0000019407c132389c337c3c352525e5e7/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14272474/2a0000019407c132389c337c3c352525e5e7/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12548008/2a0000018f581c379c578234c78a6b58ab9c/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.558953,
+    40.140637
+   ],
+   "azimuth": 342.4506567213862,
+   "tilt": 0
+  },
+  {
+   "coordinates": [
+    44.558827,
+    40.141004
+   ],
+   "azimuth": 302.3382181402276,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgkkgJvFi0dGQBHEzalkABJEQAoUChIJl4-kpIdHRkARd01IawwSREA,"
+ },
+ "shortTitle": "Vardan Mercedes",
+ "fullAddress": "Ереван, 1-я улица Джрашена, 118",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 10,
+  "ratingValue": 4.5,
+  "reviewCount": 2
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "121206744112",
+   "name": "Ремонт автоэлектрики",
+   "class": "auto",
+   "seoname": "auto_electrics_repair",
+   "pluralName": "Ремонт автоэлектрики"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 96 228666",
+   "type": "phone",
+   "value": "+37496228666"
+  },
+  {
+   "number": "+374 93 228666",
+   "type": "phone",
+   "value": "+37493228666"
+  }
+ ],
+ "features": [
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "mercedes",
+     "name": "Mercedes-Benz"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "car_park",
+   "value": true,
+   "name": "парковка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "preliminary_registration",
+   "value": true,
+   "name": "предварительная запись",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "service_maintenance",
+   "value": true,
+   "name": "сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessability",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "guarantee",
+   "value": true,
+   "name": "гарантия",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "parking_disabled",
+   "value": true,
+   "name": "парковка для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_access",
+   "value": [
+    {
+     "id": "full_access",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность входа на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "wheelchair_accessability",
+    "elevator_wheelchair_accessible",
+    "wheelchair_access",
+    "parking_disabled"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "sensitive": true
+ },
+ "seoname": "vardan_mercedes",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "1-я улица Джрашена",
+  "house": "118"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Ремонт автоэлектрики",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "ALL_CATEGORIES",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "SINGLE_PHOTO",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": false,
+  "showEta": false,
+  "showGeoproductOffer": false,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-пт 11:00–21:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 11,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 11,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 11,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 11,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 11,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  null
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 21:00",
+  "shortText": "До 21:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "whatsapp",
+   "href": "https://wa.me/+37493228666",
+   "readableHref": "++37493228666"
+  },
+  {
+   "type": "viber",
+   "href": "https://viber.click/+37496228666",
+   "readableHref": "viber.click/+37496228666"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 21:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 21:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 21:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9",
+   "property": [
+    {
+     "key": "value",
+     "value": "9"
+    },
+    {
+     "key": "value_5",
+     "value": "4.5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 99537286,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcwJoQUACQFpqfX11cXRqZg==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "121206744112",
+    "name": "Ремонт автоэлектрики",
+    "class": "auto",
+    "seoname": "auto_electrics_repair",
+    "pluralName": "Ремонт автоэлектрики"
+   },
+   "name": "Ремонт автоэлектрики",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/auto_electrics_repair/121206744112/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/vardan_mercedes/243163310263/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "The best Mercedes master ever"
+  },
+  {
+   "rating": 5,
+   "text": "Կարգին վարպետ,չափավոր գներ"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Ջրաշենի 1-ին փողոց, 118",
+  "title": "Vardan Mercedes"
+ }
+}

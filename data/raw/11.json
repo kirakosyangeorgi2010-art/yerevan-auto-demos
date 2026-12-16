@@ -1,0 +1,769 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 16,
+ "analyticsId": "41",
+ "title": "Grant service",
+ "description": "ул. Бурназяна, 116/5",
+ "address": "ул. Бурназяна, 116/5",
+ "coordinates": [
+  44.513838,
+  40.150569
+ ],
+ "displayCoordinates": [
+  44.513838,
+  40.150569
+ ],
+ "bounds": [
+  [
+   44.509564,
+   40.147344
+  ],
+  [
+   44.517775,
+   40.153645
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=144991327053",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTQ0OTkxMzI3MDUz",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "144991327053",
+ "metro": [
+  {
+   "id": "1543190466",
+   "name": "Сасунци Давид",
+   "distance": "960 м",
+   "distanceValue": 964.188,
+   "coordinates": [
+    44.508648677,
+    40.155118813
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190748",
+   "name": "Площадь Гарегина Нжде",
+   "distance": "2,61 км",
+   "distanceValue": 2605.38,
+   "coordinates": [
+    44.48417859,
+    40.150731276
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568161582",
+   "name": "Зоравар Андраник",
+   "distance": "2,67 км",
+   "distanceValue": 2665.92,
+   "coordinates": [
+    44.512636708,
+    40.171442653
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "2029769076",
+   "name": "Ростовян / Мурацана",
+   "distance": "218 м",
+   "distanceValue": 218.232,
+   "coordinates": [
+    44.516059325,
+    40.150678389
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788105006",
+   "name": "Перекрёсток Встречи",
+   "distance": "390 м",
+   "distanceValue": 386.877,
+   "coordinates": [
+    44.510274824,
+    40.150948293
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733353551",
+   "name": "Белинский / Ростовян",
+   "distance": "460 м",
+   "distanceValue": 460.346,
+   "coordinates": [
+    44.518620247,
+    40.15081351
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788017546",
+   "name": "Сасунци Давид / Бурназян",
+   "distance": "510 м",
+   "distanceValue": 514.085,
+   "coordinates": [
+    44.514647052,
+    40.154789115
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733326031",
+   "name": "Проспект Арцаха, 14",
+   "distance": "630 м",
+   "distanceValue": 625.839,
+   "coordinates": [
+    44.509909111,
+    40.147814421
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 10,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16323929/2a00000198fc350f15feac7e88c215b023d6/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16323929/2a00000198fc350f15feac7e88c215b023d6/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13237301/2a00000191e68403ffb842f3d95140620822/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16329823/2a00000198fc475eafbff2ee6c2e9dbff360/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12594216/2a00000191e683de1348c53d3f8f72711a25/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10373230/2a000001913047f311b2fe1f4a27e0c792a7/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12814440/2a00000191e683ed221353d49799a8ef896c/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13287730/2a000001912fd856f32eab5bfcd33c513bdd/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15438512/2a00000198fc50a0aa2c033e147ce0a3ef43/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15251677/2a00000198fc3d6b4683c6374f691ba65bce/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.51384174,
+    40.15058915
+   ],
+   "azimuth": 5.561316998847303,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEglTT-6QxUFGQBH0MFmBRhNEQA,,"
+ },
+ "panorama": {
+  "id": "1339278343_813294827_23_1713265232",
+  "direction": [
+   -118.8,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.514028,
+    40.150649
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339278343_813294827_23_1713265232&size=500%2C240&azimuth=-118.8&tilt=10&api_key=maps&signature=2JKBrqQ7ujegWFv--Eh9G2-k3I7F68a_ud4kiXZ62W4="
+ },
+ "shortTitle": "Grant service",
+ "fullAddress": "Ереван, улица Бурназяна, 116/5",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 17,
+  "ratingValue": 4.5,
+  "reviewCount": 2
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "121206744112",
+   "name": "ремонт автоэлектрики",
+   "class": "auto",
+   "seoname": "auto_electrics_repair",
+   "pluralName": "Ремонт автоэлектрики"
+  },
+  {
+   "id": "176717353603",
+   "name": "экспресс-пункт замены масла",
+   "class": "auto",
+   "seoname": "express_oil_change",
+   "pluralName": "Экспресс-пункты замены масла"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 94 300306",
+   "type": "phone",
+   "value": "+37494300306"
+  },
+  {
+   "number": "+374 94 300307",
+   "type": "phone",
+   "value": "+37494300307"
+  }
+ ],
+ "features": [
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "grant_service",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Бурназяна",
+  "house": "116/5"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 10:00–20:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "references": [
+  {
+   "id": "6631687318",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 20:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 20:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 20:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9",
+   "property": [
+    {
+     "key": "value",
+     "value": "9"
+    },
+    {
+     "key": "value_5",
+     "value": "4.5"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.011709074532762891,
+   0.013420400810628237,
+   0.015041657284395406,
+   0.016707948660211663,
+   0.018554379644224274,
+   0.017698716505291603,
+   0.0165728439540644,
+   0.014906552578248142,
+   0.012564737671695563,
+   0.010358027471290249,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.007475793740148616,
+   0.009142085115964873,
+   0.009006980409817608,
+   0.008781805899572169,
+   0.009997748254897545,
+   0.011664039630713802,
+   0.010808376491781131,
+   0.008871875703670344,
+   0.0068903400135104705,
+   0.0048187345192524204,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.015492006304886285,
+   0.018013960819635216,
+   0.019500112587255123,
+   0.020625985138482322,
+   0.019545147489304214,
+   0.01913983337086242,
+   0.019049763566764244,
+   0.017158297680702546,
+   0.01495158748029723,
+   0.010222922765142986,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.011664039630713802,
+   0.013060121594235533,
+   0.01310515649628462,
+   0.017068227876604367,
+   0.01679801846430984,
+   0.015582076108984464,
+   0.014411168655708174,
+   0.013285296104480974,
+   0.009187120018013962,
+   0.005674397658185093,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.013600540418824587,
+   0.01522179689259176,
+   0.014771447872100878,
+   0.013195226300382796,
+   0.015041657284395406,
+   0.015492006304886287,
+   0.014591308263904524,
+   0.014996622382346317,
+   0.012789912181941004,
+   0.009052015311866697,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.012654807475793738,
+   0.01337536590857915,
+   0.01517676199054267,
+   0.01913983337086242,
+   0.01684305336635893,
+   0.015266831794640848,
+   0.015717180815131727,
+   0.018374240036027924,
+   0.016167529835622606,
+   0.010267957667192074,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010312992569241163,
+   0.015221796892591758,
+   0.01634766944381896,
+   0.015582076108984462,
+   0.01540193650078811,
+   0.01607746003152443,
+   0.015942355325377168,
+   0.014095924341364557,
+   0.009637469038504841,
+   0.0060346768745777974,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcwZjT0AGQFpqfX10cXliYg==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/grant_service/144991327053/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Обслуживает быстро и вежливо)👍"
+  },
+  {
+   "rating": 5,
+   "text": "Хороший сервис Автоэлектрика"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Բուռնազյան փողոց, 116/5",
+  "title": "Grant service"
+ }
+}

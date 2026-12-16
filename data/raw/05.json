@@ -1,0 +1,979 @@
+{
+ "type": "business",
+ "requestId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "index": 0,
+ "analyticsId": "0",
+ "title": "МарКар",
+ "description": "ул. Хоренаци, 138",
+ "address": "ул. Хоренаци, 138",
+ "coordinates": [
+  44.516813,
+  40.1608
+ ],
+ "displayCoordinates": [
+  44.516813,
+  40.1608
+ ],
+ "bounds": [
+  [
+   44.512708,
+   40.157657
+  ],
+  [
+   44.520919,
+   40.163956
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=51835119433",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9NTE4MzUxMTk0MzM=",
+ "requestSerpId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "id": "51835119433",
+ "metro": [
+  {
+   "id": "1543190466",
+   "name": "Сасунци Давид",
+   "distance": "1,31 км",
+   "distanceValue": 1310.5,
+   "coordinates": [
+    44.508667267,
+    40.155466368
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568161582",
+   "name": "Зоравар Андраник",
+   "distance": "1,35 км",
+   "distanceValue": 1352.3,
+   "coordinates": [
+    44.512636708,
+    40.171442653
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568161082",
+   "name": "Площадь Республики",
+   "distance": "2,21 км",
+   "distanceValue": 2215.22,
+   "coordinates": [
+    44.515628658,
+    40.178569352
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "3861693360",
+   "name": "Мовсеса Хоренаци / Христофор",
+   "distance": "300 м",
+   "distanceValue": 301.328,
+   "coordinates": [
+    44.515972666,
+    40.16328631
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1787173416",
+   "name": "Тигран Мец / Нар-Дос",
+   "distance": "620 м",
+   "distanceValue": 622.3,
+   "coordinates": [
+    44.51308349,
+    40.163575718
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788118466",
+   "name": "Тигран Мец / Объездная дорога Сараланджа",
+   "distance": "640 м",
+   "distanceValue": 637.514,
+   "coordinates": [
+    44.512090426,
+    40.159828796
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3508579215",
+   "name": "Сасунци Давид / Белинский",
+   "distance": "740 м",
+   "distanceValue": 742.749,
+   "coordinates": [
+    44.518688364,
+    40.15475301
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788117786",
+   "name": "Сасунци Давид / Бурназян",
+   "distance": "950 м",
+   "distanceValue": 949.691,
+   "coordinates": [
+    44.514881627,
+    40.154983855
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 16,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/916509/2a0000015fc91a1889a392e3469255ded96e/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/916509/2a0000015fc91a1889a392e3469255ded96e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16105135/2a00000197d6bab191d9b25325a4cf5decfb/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/12731162/2a0000018f1943d23d80afcb6659bfdaaf0f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13944697/2a00000197d69f004564892f6e570c570b59/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/224414/2a0000015fcdd3d14ac20d40dea2bd49031f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/492546/2a0000015fcdd358821b84af5d0b9142c078/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/225456/2a0000015fc915636d72f9d2b33a8bba533e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/492546/2a0000015fcdd3d698552c0fb026a72ba0bc/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14733519/2a00000197d6b30faa78ae4735a512eb7d2c/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/225456/2a0000015fcdd359211b2a72fb93b4016f4d/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.51682886,
+    40.1607953
+   ],
+   "azimuth": 162.9856128254662,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgkbqrVyJ0JGQBHdbL3wlBREQA,,"
+ },
+ "panorama": {
+  "id": "1339296215_813215133_23_1713185198",
+  "direction": [
+   -121.8,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.517024,
+    40.1609
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339296215_813215133_23_1713185198&size=500%2C240&azimuth=-121.8&tilt=10&api_key=maps&signature=uZzEhhlu-uFCjy07b44-uKYibIqbZFJI1WKm6zHZH8I="
+ },
+ "shortTitle": "МарКар",
+ "fullAddress": "Ереван, улица Хоренаци, 138",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 31,
+  "ratingValue": 4.900000095367432,
+  "reviewCount": 13
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184107046",
+   "name": "Ремонт электрооборудования",
+   "class": "fallback services",
+   "seoname": "electrical_equipment_repairs",
+   "pluralName": "Ремонт электрооборудования"
+  },
+  {
+   "id": "184105246",
+   "name": "автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "184105292",
+   "name": "автокондиционеры",
+   "class": "auto",
+   "seoname": "automobile_air_conditioning",
+   "pluralName": "Автокондиционеры"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 33 434216",
+   "type": "phone",
+   "value": "+37433434216"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_a_c",
+     "name": "заправка и ремонт автокондиционера"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "tire_fitting",
+   "value": true,
+   "name": "шиномонтаж",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessible_vocabulary",
+   "value": [
+    {
+     "id": "wheelchair_accessible_a",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность помещения на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "wheel_alignment",
+   "value": true,
+   "name": "развал-схождение",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "toilet_for_disabled",
+   "value": true,
+   "name": "туалет для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "preliminary_registration",
+   "value": true,
+   "name": "предварительная запись",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "chip_tuning",
+   "value": true,
+   "name": "чип-тюнинг",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "installation",
+   "value": true,
+   "name": "установка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "repair_of_power_tools",
+   "value": true,
+   "name": "ремонт электроинструмента",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "repairs",
+   "value": true,
+   "name": "ремонт",
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "toilet_for_disabled",
+    "wheelchair_accessible_vocabulary"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ]
+ },
+ "seoname": "markar",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Хоренаци",
+  "house": "138"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": true,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.9",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 18:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 18:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "LONG_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "LOGO",
+  "showWorkHours": false,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": false,
+  "showEta": false,
+  "showGeoproductOffer": false,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 10:00–18:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 18:00",
+  "shortText": "До 18:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/marcar.autoservice",
+   "readableHref": "www.facebook.com/marcar.autoservice"
+  },
+  {
+   "type": "whatsapp",
+   "href": "https://wa.me/+374+33434216+",
+   "readableHref": "++374+33434216+"
+  },
+  {
+   "type": "viber",
+   "href": "https://viber.click/+37433434216",
+   "readableHref": "viber.click/+37433434216"
+  }
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/2805836/2a0000017179ae25b3b48b76102b7146a4b5/%s",
+   "id": "TYMHZjZdMhtzzkuP_KepQo6g3fFHgZlp"
+  }
+ },
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 18:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 18:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 18:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.8",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.8"
+    },
+    {
+     "key": "value_5",
+     "value": "4.9"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 67033465,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.016304062909567495,
+   0.018584534731323724,
+   0.018794233289646134,
+   0.01868938401048493,
+   0.018427260812581912,
+   0.01968545216251638,
+   0.021520314547837482,
+   0.01782437745740498,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.016802096985583225,
+   0.01798165137614679,
+   0.01847968545216252,
+   0.019134993446920052,
+   0.02018348623853211,
+   0.020419397116644825,
+   0.01981651376146789,
+   0.01543905635648755,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.017064220183486238,
+   0.019764089121887287,
+   0.017850589777195284,
+   0.018112712975098297,
+   0.019764089121887284,
+   0.02401048492791612,
+   0.024613368283093053,
+   0.018794233289646134,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.018112712975098297,
+   0.021048492791612056,
+   0.019737876802096987,
+   0.019501965923984274,
+   0.01874180865006553,
+   0.021389252948885974,
+   0.024980340760157274,
+   0.02034076015727392,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01782437745740498,
+   0.01981651376146789,
+   0.017929226736566186,
+   0.016566186107470512,
+   0.01785058977719528,
+   0.01942332896461337,
+   0.020629095674967235,
+   0.01745740498034076,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.020052424639580603,
+   0.02382699868938401,
+   0.024403669724770642,
+   0.02458715596330275,
+   0.023800786369593707,
+   0.022332896461336828,
+   0.022332896461336828,
+   0.01562254259501966,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": true,
+ "houseEncodedCoordinates": "YE0YcwZmQUQEQFpqfX13cXRjYg==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184107046",
+    "name": "Ремонт электрооборудования",
+    "class": "fallback services",
+    "seoname": "electrical_equipment_repairs",
+    "pluralName": "Ремонт электрооборудования"
+   },
+   "name": "Ремонт электрооборудования",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/electrical_equipment_repairs/184107046/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/markar/51835119433/",
+ "_reviews": [
+  {
+   "rating": 1,
+   "text": "Расскажу про свой опыт с этим сервисом. \nПриехал на заправку кондиционера и проверить компрессор, так как были подозрение, что нет питания на компрессор. \n\nОставил машину и уехал. После мне озвучили 30к драм за ремонт проводки компрессора и магнитной муфты и 15к драм за заправку кондиционера. Я подтвердил и все сделали. Приехал забирать машину, кондиционер работает, холодит, заплатил. Уже вечером кондиционер перестал охлаждать салон. Позвонил -сообщил, сказали утечка, приезжайте, сделаем, не бесплатно, конечно же, а еще за деньги.\n\nРешил поехать на другую станцию. Выяснилось, что с питанием не было проблем, а это защита от запуска компрессора без давления(когда фриона нет), вместо положенных 500 грамм залили около 100-200 грамм, остальное нагнали воздухом. \nТак еще и умудрились потерять крышки от патрубков. Одну поставили от мерса или бмв, вторую даже ставить не стали. Ужасный сервис.\n\nИтог: минус 45к, толку ноль. На другой станции заправка 10к - кондиционер работает отлично, холодит, утечек нет.\n\nКрайне не рекомендую обращаться в этот сервис без разговорного армянского. Обманут 100%"
+  },
+  {
+   "rating": 5,
+   "text": "Вероятно, это тот самый мастер, которого вы ищете. Огромный спектр услуг, а если вдруг чего то не делают, подскажет куда обратиться"
+  },
+  {
+   "rating": 5,
+   "text": "Отличное обслуживание и мастера"
+  },
+  {
+   "rating": 5,
+   "text": "Квалифицированные специалисты. Особенно по кондиционером "
+  },
+  {
+   "rating": 5,
+   "text": "Мастера с большим опытом работы. Рекомендую."
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис"
+  },
+  {
+   "rating": 5,
+   "text": "Хороший электрик "
+  },
+  {
+   "rating": 5,
+   "text": "Квалифицированные специалисты"
+  },
+  {
+   "rating": 5,
+   "text": "Класс.."
+  },
+  {
+   "rating": 5,
+   "text": "I recently had an issue with my car’s electrical system, and I can’t say enough good things about MarCar. From the moment I walked in, I was greeted with professionalism and a commitment to solving my problem. The team here is extremely knowledgeable and diagnosed the issue quickly. They explained everything in a way that was easy to understand, and the work was done efficiently. My car now runs like a dream, and I couldn’t be happier with the service I received. I highly recommend MarCar to anyone in need of electrical repairs for their vehicle. Thank you for your top-notch service!"
+  },
+  {
+   "rating": 5,
+   "text": "Minusov netu"
+  },
+  {
+   "rating": 1,
+   "text": "Հեռախոսով ասում ես ինչ խնդիրա մեքենայի մոդել և այլն ու գինեն ասում հասնում ես տեղ գինը կրկնակիա դառնում: "
+  },
+  {
+   "rating": 5,
+   "text": "Too quickly and professional service 👍👍\n"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Մովսես Խորենացու փողոց, 138",
+  "title": "ՄարԿար"
+ }
+}

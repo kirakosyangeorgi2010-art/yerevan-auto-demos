@@ -1,0 +1,742 @@
+{
+ "type": "business",
+ "requestId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "index": 12,
+ "analyticsId": "12",
+ "title": "Hybrid Service Yerevan",
+ "description": "административный район Давташен, 2-й квартал Давташен, 15/5",
+ "address": "административный район Давташен, 2-й квартал Давташен, 15/5",
+ "coordinates": [
+  44.494576,
+  40.225954
+ ],
+ "displayCoordinates": [
+  44.494576,
+  40.225954
+ ],
+ "bounds": [
+  [
+   44.490511,
+   40.222636
+  ],
+  [
+   44.498721,
+   40.22893
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=81929574538",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9ODE5Mjk1NzQ1Mzg=",
+ "requestSerpId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "id": "81929574538",
+ "metro": [
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "4 км",
+   "distanceValue": 4028.1,
+   "coordinates": [
+    44.492944004,
+    40.198413892
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190495",
+   "name": "Маршал Баграмян",
+   "distance": "5 км",
+   "distanceValue": 4950.79,
+   "coordinates": [
+    44.505840423,
+    40.191853632
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "1788103546",
+   "name": "Улица Тиграна Петросяна",
+   "distance": "470 м",
+   "distanceValue": 468.158,
+   "coordinates": [
+    44.498198,
+    40.224968777
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3525631765",
+   "name": "Парк Кахнут",
+   "distance": "530 м",
+   "distanceValue": 527.339,
+   "coordinates": [
+    44.49077249,
+    40.222990115
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3862978960",
+   "name": "4-й квартал Давташена",
+   "distance": "990 м",
+   "distanceValue": 988.744,
+   "coordinates": [
+    44.502566903,
+    40.223917306
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 7,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15288133/2a00000197443f3e7feffdeadf7f69956005/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15288133/2a00000197443f3e7feffdeadf7f69956005/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13790728/2a00000192c3414e3a9e18f38f8db6655356/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16230048/2a000001974373d8128a7129a747f1974882/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15066961/2a00000197445e00a164cd52414a6099a63a/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15031174/2a000001974358bafe7d77575217df7194d6/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16230048/2a000001974349a734ae623607165dd1dceb/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.49459762,
+    40.2259616
+   ],
+   "azimuth": 46.46880067051234,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgkrSo35Tj9GQBFvE0lP7BxEQA,,"
+ },
+ "panorama": {
+  "id": "1339163972_812710526_23_1712925288",
+  "direction": [
+   -49.3,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.494855,
+    40.225771
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339163972_812710526_23_1712925288&size=500%2C240&azimuth=-49.3&tilt=10&api_key=maps&signature=Ugfwf2nm6FeKAvz6kU1daEVxsKZgcy_N5YG-uRQiRsw="
+ },
+ "shortTitle": "Hybrid Service Yerevan",
+ "fullAddress": "Ереван, административный район Давташен, 2-й квартал Давташен, 15/5",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 33,
+  "ratingValue": 5,
+  "reviewCount": 6
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "121206744112",
+   "name": "Ремонт автоэлектрики",
+   "class": "auto",
+   "seoname": "auto_electrics_repair",
+   "pluralName": "Ремонт автоэлектрики"
+  },
+  {
+   "id": "184105246",
+   "name": "автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 99 577770",
+   "type": "phone",
+   "value": "+37499577770"
+  }
+ ],
+ "features": [
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "sensitive": true
+ },
+ "seoname": "hybrid_service_yerevan",
+ "geoId": 102284,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "house": "15/5"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Ремонт автоэлектрики",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "ALL_CATEGORIES",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "SINGLE_PHOTO",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": false,
+  "showEta": false,
+  "showGeoproductOffer": false,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 10:00–20:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "references": [
+  {
+   "id": "6108265775",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 20:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 20:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 20:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009541813840107457,
+   0.011989453261031787,
+   0.012566538978160291,
+   0.013869956718571216,
+   0.01521317347395652,
+   0.015879806974777373,
+   0.01523307298144371,
+   0.0152529724889309,
+   0.01515347495149495,
+   0.01164121188000597,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.007830456196209144,
+   0.01104422665539028,
+   0.011790458186159893,
+   0.012715785284314213,
+   0.01422814785334063,
+   0.01397940400975076,
+   0.01391970548728919,
+   0.012476991194467936,
+   0.01185015670862146,
+   0.009183622705338044,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.008885130093030198,
+   0.011103925177851848,
+   0.011571563603800806,
+   0.013352569523904283,
+   0.014864932092930702,
+   0.015362419780110444,
+   0.013153574449032385,
+   0.013939604994776379,
+   0.015422118302572011,
+   0.012088950798467737,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009651261131287,
+   0.012138699567185711,
+   0.011472066066364858,
+   0.011959603999801005,
+   0.01426794686831501,
+   0.01687478234913686,
+   0.016297696632008356,
+   0.015451967563802797,
+   0.01507387692154619,
+   0.012268046365852445,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010099000049748768,
+   0.012576488731903885,
+   0.013680911397442914,
+   0.015650962638674694,
+   0.016606138998059797,
+   0.01706382767026516,
+   0.01568081189990548,
+   0.0164071439231879,
+   0.016725536042982936,
+   0.013382418785135066,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.008845331078055818,
+   0.01131287000646734,
+   0.012715785284314213,
+   0.014098801054673898,
+   0.01581015869857221,
+   0.01617829958708522,
+   0.015800208944828614,
+   0.015312671011392467,
+   0.01603900303467489,
+   0.012417292672006367,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.011362618775185315,
+   0.0152529724889309,
+   0.01658623949057261,
+   0.016387244415700712,
+   0.016297696632008356,
+   0.016884732102880454,
+   0.017601114372419284,
+   0.016168349833341623,
+   0.016357395154469927,
+   0.012994378389134871,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0Ycg5kT0QBQFpqfX5zdHtrZw==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "121206744112",
+    "name": "Ремонт автоэлектрики",
+    "class": "auto",
+    "seoname": "auto_electrics_repair",
+    "pluralName": "Ремонт автоэлектрики"
+   },
+   "name": "Ремонт автоэлектрики",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/auto_electrics_repair/121206744112/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Отличный сервис, делают аккуратно и быстро. Мастер общительный, всё подробно объяснил, разрешил смотреть как ремонтирует. "
+  },
+  {
+   "rating": 5,
+   "text": "Лучший авто электрик в городе Ереван, который находит проблемы и устраняет навсегда(не как не которые удаляют и через 2 часа опять скочит ошибка)\nПочинил автомобиль за мин 20-30\nРезультат 10/10\nРекомендую!!!"
+  },
+  {
+   "rating": 5,
+   "text": "Спасибо за услуги"
+  },
+  {
+   "rating": 5,
+   "text": "Очень хорошый поселок!"
+  },
+  {
+   "rating": 5,
+   "text": "👍"
+  },
+  {
+   "rating": 5,
+   "text": "High prices good service "
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Դավթաշեն վարչական շրջան, Դավթաշեն 2-րդ թաղամաս, 15/5",
+  "title": "Hybrid Service Yerevan"
+ }
+}

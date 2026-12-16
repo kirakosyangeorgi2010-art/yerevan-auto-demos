@@ -1,0 +1,978 @@
+{
+ "type": "business",
+ "requestId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "index": 3,
+ "analyticsId": "53",
+ "title": "AS",
+ "description": "Ереван, улица Гюрджян",
+ "address": "Ереван, улица Гюрджян",
+ "coordinates": [
+  44.55806,
+  40.189737
+ ],
+ "displayCoordinates": [
+  44.55806,
+  40.189737
+ ],
+ "bounds": [
+  [
+   44.554866,
+   40.185952
+  ],
+  [
+   44.563607,
+   40.196162
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=28742127960",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9Mjg3NDIxMjc5NjA=",
+ "requestSerpId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "id": "28742127960",
+ "metro": [
+  {
+   "id": "1568160432",
+   "name": "Еритасардакан",
+   "distance": "4,1 км",
+   "distanceValue": 4126.9,
+   "coordinates": [
+    44.521394153,
+    40.187315348
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568161082",
+   "name": "Площадь Республики",
+   "distance": "4,9 км",
+   "distanceValue": 4907.03,
+   "coordinates": [
+    44.515856383,
+    40.178863096
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "4572300503",
+   "name": "Армбиотехнология",
+   "distance": "191 м",
+   "distanceValue": 191.135,
+   "coordinates": [
+    44.556809664,
+    40.188463882
+   ],
+   "type": "common"
+  },
+  {
+   "id": "6794423724",
+   "name": "Улица Гюрджян, 15",
+   "distance": "330 м",
+   "distanceValue": 334.299,
+   "coordinates": [
+    44.560666553,
+    40.192038421
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4610705103",
+   "name": "Улица Гюрджян",
+   "distance": "450 м",
+   "distanceValue": 448.079,
+   "coordinates": [
+    44.561262915,
+    40.192768066
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1617127609",
+   "name": "Улица Бадала Мурадяна",
+   "distance": "880 м",
+   "distanceValue": 883.165,
+   "coordinates": [
+    44.56389032,
+    40.187047886
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3841023820",
+   "name": "Кладбище Норк-Мараш",
+   "distance": "980 м",
+   "distanceValue": 976.605,
+   "coordinates": [
+    44.547876411,
+    40.191354538
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 15,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6529816/2a0000018d6f3e6d92070a6b0dbb1bb2610e/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6529816/2a0000018d6f3e6d92070a6b0dbb1bb2610e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10926933/2a0000018d6f3e73816ac0919476ed441a17/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10812438/2a0000018d6f3e707e026c2468914f83f959/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14165812/2a0000019419b1de7e9fb679aaf945457017/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16323929/2a00000198242e742598ea3b8d295444dfbd/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/11551715/2a0000018fea757f8a7f87f1392882822bdf/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10092863/2a0000018d6f3e74599ca3e857d9ea9b661b/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15249330/2a00000193ebfc911aa6387795786b0f78c4/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13951679/2a000001941a14cb59532503888e455a3cbd/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/8377501/2a0000018d6f3e725c94da8c1501b5a35943/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.55807856,
+    40.18973707
+   ],
+   "azimuth": 129.91078723314126,
+   "tilt": 0
+  },
+  {
+   "coordinates": [
+    44.5581589,
+    40.18981032
+   ],
+   "azimuth": 130.089796745652,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgk-5kUeb0dGQBGTPudNSRhEQAoUChIJVbw2wHFHRkAR8WtetEsYREA,"
+ },
+ "panorama": {
+  "id": "1339541797_812990857_23_1713273024",
+  "direction": [
+   -91.7,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.558193,
+    40.18974
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339541797_812990857_23_1713273024&size=500%2C240&azimuth=-91.7&tilt=10&api_key=maps&signature=QB5ew34-CC63VKQWD5Z824xB0JMZJcMHTRVPUxKERUI="
+ },
+ "shortTitle": "AS",
+ "fullAddress": "Ереван, улица Гюрджян",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 87,
+  "ratingValue": 5,
+  "reviewCount": 11
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105320",
+   "name": "Магазин автозапчастей и автотоваров",
+   "class": "auto",
+   "seoname": "auto_parts_and_auto_goods_store",
+   "pluralName": "Автомагазины"
+  },
+  {
+   "id": "184105246",
+   "name": "автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "184108119",
+   "name": "автобусные перевозки",
+   "seoname": "bus_transportation",
+   "pluralName": "Автобусные перевозки"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 55 602200",
+   "type": "phone",
+   "value": "+37455602200"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_pre_trip_inspection",
+     "name": "предрейсовый техосмотр"
+    },
+    {
+     "id": "car_a_c",
+     "name": "заправка и ремонт автокондиционера"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "steering_racks_repairs",
+     "name": "ремонт рулевых реек"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "repair of cylinder head",
+     "name": "ремонт ГБЦ"
+    },
+    {
+     "id": "restoration_of_levers",
+     "name": "восстановление рычагов"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "repair_of_autonomous_heaters",
+     "name": "ремонт автономных отопителей"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "installing_additional_equipment",
+     "name": "установка дополнительного оборудования"
+    },
+    {
+     "id": "engine_endoscopy",
+     "name": "эндоскопия двигателя"
+    },
+    {
+     "id": "decoking",
+     "name": "раскоксовка"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "korean_cars",
+     "name": "корейские"
+    },
+    {
+     "id": "japanese_cars",
+     "name": "японские"
+    },
+    {
+     "id": "european_cars",
+     "name": "европейские"
+    },
+    {
+     "id": "all_cars",
+     "name": "легковые"
+    },
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_access",
+   "value": [
+    {
+     "id": "unavailable",
+     "name": "недоступно"
+    }
+   ],
+   "name": "доступность входа на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "ramp",
+    "wheelchair_access",
+    "call_button"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#60A8F0",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#428FDB"
+ },
+ "seoname": "as",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Гюрджян"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 21:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 21:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "ALL_CATEGORIES",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "LOGO",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": false,
+  "showEta": false,
+  "showGeoproductOffer": false,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 09:00–21:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 21,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 21:00",
+  "shortText": "До 21:00",
+  "tag": []
+ },
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/754546/2a0000018d6f3e6cc8784ea90e561c425132/%s",
+   "id": "754546_2a0000018d6f3e6cc8784ea90e561c425132"
+  }
+ },
+ "references": [
+  {
+   "id": "5815246617",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 21:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 21:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 21:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010107503991484832,
+   0.013683874401277276,
+   0.012802554550292708,
+   0.011827567855242149,
+   0.012104310803618946,
+   0.011925492283129325,
+   0.011448642895156999,
+   0.01200212879191059,
+   0.012474720596061735,
+   0.013313464608834487,
+   0.013040979244278873,
+   0.009196381053751996,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.0037679616817456094,
+   0.00748483235763704,
+   0.009221926556679085,
+   0.010026609898882384,
+   0.010801490154337413,
+   0.01084832357637041,
+   0.010801490154337415,
+   0.010963278339542309,
+   0.010584353379457158,
+   0.010171367748802554,
+   0.009362426822778073,
+   0.0068036189462480036,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010196913251729644,
+   0.013896753592336351,
+   0.012789781798829164,
+   0.012274614156466204,
+   0.01251729643427355,
+   0.012244811069717934,
+   0.01188291644491751,
+   0.01231718999467802,
+   0.013492283129324108,
+   0.013624268227780734,
+   0.012308674827035657,
+   0.009013304949441192,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010137307078233102,
+   0.014228845130388504,
+   0.01341138903672166,
+   0.012112825971261308,
+   0.012244811069717934,
+   0.01191271953166578,
+   0.012210750399148484,
+   0.012593932943054817,
+   0.013347525279403938,
+   0.01338158594997339,
+   0.012351250665247473,
+   0.008753592336349123,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010856838744012772,
+   0.014522618414050026,
+   0.013730707823310272,
+   0.012100053219797765,
+   0.011248536455561467,
+   0.011555082490686534,
+   0.011861628525811602,
+   0.012236295902075572,
+   0.012738690792974988,
+   0.013794571580627994,
+   0.013045236828100052,
+   0.009141032464076637,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009660457690260776,
+   0.013224055348589673,
+   0.012083022884513038,
+   0.011342203299627462,
+   0.011593400745077169,
+   0.011482703565726449,
+   0.011389036721660459,
+   0.01223203831825439,
+   0.013798829164449175,
+   0.014492815327301754,
+   0.01269185737094199,
+   0.008625864821713677,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.006088344864289516,
+   0.01073336881319851,
+   0.011793507184672699,
+   0.012138371474188399,
+   0.01242788717402874,
+   0.012853645556146886,
+   0.012653539116551357,
+   0.012542841937200639,
+   0.01269185737094199,
+   0.012627993613624267,
+   0.010916444917509314,
+   0.007199574241617881,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105320",
+    "name": "Магазин автозапчастей и автотоваров",
+    "class": "auto",
+    "seoname": "auto_parts_and_auto_goods_store",
+    "pluralName": "Автомагазины"
+   },
+   "name": "Автомагазины",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/auto_parts_and_auto_goods_store/184105320/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/as/28742127960/",
+ "_reviews": [
+  {
+   "rating": 1,
+   "text": "Два раза пользовалься услугами этого сервиза. Первый раз поменяли салник, который поставили неправильно и пришлось вновь поменять в другом месте. И во второй раз убедили меня, что привезенний мною запчасть не подходит и продали/поставили мне другую со своего склада, который я сново поменял на свою в другом месте. Сплашной обман."
+  },
+  {
+   "rating": 5,
+   "text": "Отличные мастера! Вполне себе вменяемая цена. Магазин запчастей норм. Уже в наличии много чего. Быстрый заказ. "
+  },
+  {
+   "rating": 5,
+   "text": "Пользуюсь по замене масла двигателя"
+  },
+  {
+   "rating": 5,
+   "text": "Всё супер "
+  },
+  {
+   "rating": 5,
+   "text": "Минусов нету"
+  },
+  {
+   "rating": 5,
+   "text": "Парни супер"
+  },
+  {
+   "rating": 5,
+   "text": "👍"
+  },
+  {
+   "rating": 5,
+   "text": "Best staffs ever. And cheap.  No matter what your car is, they will fix it. Also in very limited time. They never like to keep ypir car around. Ive been using their service for last 9 years. Never a bad fix. \n Arthur, Samo, Vardan , Davo are the best of the best mechanics in Yerevan.  "
+  },
+  {
+   "rating": 5,
+   "text": "Շատ լավ են աշխատում"
+  },
+  {
+   "rating": 5,
+   "text": "Super"
+  },
+  {
+   "rating": 5,
+   "text": "Master svoix del"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Գյուրջյան փողոց",
+  "title": "AS"
+ }
+}

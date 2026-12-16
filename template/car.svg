@@ -1,0 +1,28 @@
+<svg class="car" viewBox="0 0 800 340" aria-hidden="true">
+<defs>
+<linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".22" stop-color="#fff" stop-opacity=".05"/><stop offset=".55" stop-color="#000" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eaffff" stop-opacity=".8"/><stop offset="1" stop-color="#eaffff" stop-opacity="0"/></linearGradient>
+<radialGradient id="under"><stop offset="0" stop-color="var(--neon)" stop-opacity=".95"/><stop offset="1" stop-color="var(--neon)" stop-opacity="0"/></radialGradient>
+<path id="body" d="M58 236Q52 196 74 176L96 166Q170 150 232 146Q292 92 372 82Q452 76 508 112L562 150Q668 160 732 188Q756 200 754 232L742 252H682A70 70 0 0 0 546 252H266A70 70 0 0 0 130 252H72Z"/>
+<g id="wheel"><circle r="60" fill="#05060a"/><circle r="44" fill="#151a24" stroke="#c9d3e2" stroke-width="4"/><g class="spin" stroke="#c9d3e2" stroke-width="7" stroke-linecap="round"><path d="M0-40V40M-38-12L38 12M-24 32L24-32M-38 12L38-12M-24-32L24 32"/></g><circle r="27" fill="none" stroke="var(--neon)" stroke-width="3" opacity=".8"/><circle r="10" fill="#c9d3e2"/></g>
+</defs>
+<ellipse class="glow" cx="406" cy="306" rx="380" ry="34" fill="url(#under)"/>
+<g class="lamps"><path d="M742 204L800 176V292L742 222Z" fill="url(#beam)"/></g>
+<g class="roof"><path d="M740 200L800 120V320L740 228Z" fill="url(#beam)"/></g>
+<g class="body">
+<path d="M60 150L132 142L140 162L96 168L88 158L64 160Z" fill="#0b0e15"/>
+<use href="#body" fill="var(--car)"/><use href="#body" fill="url(#paint)"/>
+<path d="M254 146Q308 100 374 93Q444 88 494 118L536 148Z" fill="#070a12"/>
+<path d="M270 140Q318 104 372 100L352 140Z" fill="#fff" opacity=".13"/>
+<path d="M404 92L394 148" stroke="var(--car)" stroke-width="9"/>
+<path d="M90 188Q300 170 520 178T730 204" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.500"/>
+<path d="M248 156L262 240H500L524 156" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="2.500"/>
+<path d="M430 176h34" stroke="#05060a" stroke-width="6" stroke-linecap="round"/>
+<path d="M272 236H540L532 252H280Z" fill="#05060a"/>
+<path d="M290 243H522" stroke="var(--neon)" stroke-width="4" stroke-linecap="round"/>
+<g class="lamps"><path d="M690 180L744 200L740 214L696 200Z" fill="#f2ffff"/><path d="M64 180L106 176L104 190L62 196Z" fill="#ff2a4d"/></g>
+<path d="M712 232L752 230L744 250H718Z" fill="#05060a"/>
+</g>
+<g class="flame"><path d="M70 238L4 228L34 240L0 246L36 248L14 260L70 250Z" fill="var(--neon)"/><path d="M70 240L32 240L44 244L28 248L70 248Z" fill="#fff"/></g>
+<use href="#wheel" x="198" y="252"/><use href="#wheel" x="614" y="252"/>
+</svg>

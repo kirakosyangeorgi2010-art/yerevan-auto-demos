@@ -1,0 +1,992 @@
+{
+ "type": "business",
+ "requestId": "1797251255542780-827694934-addrs-upper-yp-17",
+ "index": 5,
+ "analyticsId": "5",
+ "title": "Shelby motors",
+ "description": "просп. Арцаха, 23/4",
+ "address": "просп. Арцаха, 23/4",
+ "coordinates": [
+  44.510375,
+  40.147417
+ ],
+ "displayCoordinates": [
+  44.510375,
+  40.147417
+ ],
+ "bounds": [
+  [
+   44.506249,
+   40.144339
+  ],
+  [
+   44.51446,
+   40.15064
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=40582235819",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9NDA1ODIyMzU4MTk=",
+ "requestSerpId": "1797251255542780-827694934-addrs-upper-yp-17",
+ "id": "40582235819",
+ "metro": [
+  {
+   "id": "1543190466",
+   "name": "Сасунци Давид",
+   "distance": "1,01 км",
+   "distanceValue": 1012.32,
+   "coordinates": [
+    44.508648677,
+    40.155118813
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568162342",
+   "name": "Горцаранаин",
+   "distance": "2,24 км",
+   "distanceValue": 2242.07,
+   "coordinates": [
+    44.497719994,
+    40.140565525
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190748",
+   "name": "Площадь Гарегина Нжде",
+   "distance": "2,63 км",
+   "distanceValue": 2631.68,
+   "coordinates": [
+    44.48417859,
+    40.150731276
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "1733326011",
+   "name": "Проспект Арцаха, 23",
+   "distance": "34 м",
+   "distanceValue": 34.0051,
+   "coordinates": [
+    44.510190771,
+    40.147179909
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3467695495",
+   "name": "Перекрёсток Встречи",
+   "distance": "410 м",
+   "distanceValue": 405.301,
+   "coordinates": [
+    44.510919889,
+    40.150517925
+   ],
+   "type": "common"
+  },
+  {
+   "id": "2059436334",
+   "name": "Эребуни / Арцаха",
+   "distance": "580 м",
+   "distanceValue": 576.573,
+   "coordinates": [
+    44.511488594,
+    40.142649598
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4049075088",
+   "name": "Гранд Кенди",
+   "distance": "640 м",
+   "distanceValue": 635.442,
+   "coordinates": [
+    44.505849225,
+    40.146328506
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788090716",
+   "name": "Гарегина Нжде / Севан",
+   "distance": "990 м",
+   "distanceValue": 993.749,
+   "coordinates": [
+    44.503092191,
+    40.150958339
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 7,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/11551715/2a00000191aed1359a97337e49f4320a7fa8/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/11551715/2a00000191aed1359a97337e49f4320a7fa8/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16413163/2a0000019a9500cc0d5746ebbb2f11934d62/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16771051/2a0000019a93a1cd766e3b4dc4126b245336/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13805978/2a00000191aed135341686d1602377076a27/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/17843434/2a0000019a93c76589fbcf60557ce438c245/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16494614/2a0000019a950f56c9b7fec7429ef3406eed/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.51029141,
+    40.14740157
+   ],
+   "azimuth": 270.785119419059,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgmbsJo6UUFGQBG4Q_0N3hJEQA,,"
+ },
+ "panorama": {
+  "id": "1339255055_813319609_23_1713009163",
+  "direction": [
+   102.9,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.510124,
+    40.147461
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339255055_813319609_23_1713009163&size=500%2C240&azimuth=102.9&tilt=10&api_key=maps&signature=cnKRSbhMF32BdigFCpmjmPn821m_aHnXptLZsG8bnvA="
+ },
+ "shortTitle": "Shelby motors",
+ "fullAddress": "Ереван, проспект Арцаха, 23/4",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 27,
+  "ratingValue": 5,
+  "reviewCount": 6
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 43 070755",
+   "type": "phone",
+   "value": "+37443070755"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_a_c",
+     "name": "заправка и ремонт автокондиционера"
+    },
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_automatic_transmission",
+     "name": "ремонт АКПП"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "steering_racks_repairs",
+     "name": "ремонт рулевых реек"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_transmission_repair",
+     "name": "ремонт КПП"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "polishing_car",
+     "name": "полировка"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "repair_of_drive_shafts",
+     "name": "ремонт карданных валов"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "carburetor repair",
+     "name": "ремонт карбюраторов"
+    },
+    {
+     "id": "repair of car radiators",
+     "name": "ремонт авторадиаторов"
+    },
+    {
+     "id": "headlights_repair",
+     "name": "ремонт фар"
+    },
+    {
+     "id": "shock_absorber_repair_",
+     "name": "ремонт амортизаторов"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "repair_rkpp",
+     "name": "ремонт РКПП"
+    },
+    {
+     "id": "removal_of_catalysts",
+     "name": "удаление катализаторов"
+    },
+    {
+     "id": "restoration_of_levers",
+     "name": "восстановление рычагов"
+    },
+    {
+     "id": "car_bridge_repair",
+     "name": "ремонт моста"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "repair_of_autonomous_heaters",
+     "name": "ремонт автономных отопителей"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    },
+    {
+     "id": "noise_insulation",
+     "name": "шумоизоляция"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "installing_additional_equipment",
+     "name": "установка дополнительного оборудования"
+    },
+    {
+     "id": "turbocharger_repair",
+     "name": "ремонт турбокомпрессора"
+    },
+    {
+     "id": "engine_endoscopy",
+     "name": "эндоскопия двигателя"
+    },
+    {
+     "id": "hydrogen_engine_cleaning",
+     "name": "водородная очистка двигателя"
+    },
+    {
+     "id": "repair_of_catalyst",
+     "name": "ремонт катализаторов"
+    },
+    {
+     "id": "groove_of_the_brake_discs",
+     "name": "проточка тормозных дисков"
+    },
+    {
+     "id": "power_steering_repair",
+     "name": "ремонт гидроусилителя руля"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "parking_disabled",
+   "value": true,
+   "name": "парковка для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessability",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "toilet_for_disabled",
+   "value": true,
+   "name": "туалет для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_access",
+   "value": [
+    {
+     "id": "full_access",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность входа на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "wheelchair_accessability",
+    "elevator_wheelchair_accessible",
+    "wheelchair_access",
+    "toilet_for_disabled",
+    "parking_disabled"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "shelby_motors",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "проспект Арцаха",
+  "house": "23/4"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 20:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 20:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 09:00–20:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "instagram",
+   "href": "https://www.instagram.com/autoservice_shelby_motors",
+   "readableHref": "@autoservice_shelby_motors"
+  }
+ ],
+ "references": [
+  {
+   "id": "6011672836",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010539342064556048,
+   0.01134371455089203,
+   0.01041559245127359,
+   0.011075590388780036,
+   0.01167371351964525,
+   0.011694338455192327,
+   0.011962462617304319,
+   0.012106837166133855,
+   0.015283077240383622,
+   0.018686191605651232,
+   0.014251830463029806,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.006352480148499536,
+   0.008456223574301331,
+   0.009569970093843456,
+   0.010312467773538208,
+   0.010188718160255749,
+   0.009920593998143757,
+   0.010559967000103124,
+   0.010539342064556048,
+   0.009693719707125915,
+   0.009693719707125915,
+   0.008270599154377643,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.011467464164174488,
+   0.013591832525523359,
+   0.012065587295039704,
+   0.012993709394658142,
+   0.012086212230586778,
+   0.011488089099721563,
+   0.013220583685675982,
+   0.013880581623182427,
+   0.016479323502114056,
+   0.01858306692791585,
+   0.01270496029699907,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01012684335361452,
+   0.010786841291120966,
+   0.010828091162215118,
+   0.012478086005981232,
+   0.012230586779416314,
+   0.013034959265752294,
+   0.012931834588016913,
+   0.01414870578529442,
+   0.01610807466226668,
+   0.0189749407033103,
+   0.012725585232546147,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.012044962359492626,
+   0.013199958750128906,
+   0.01150871403526864,
+   0.01202433742394555,
+   0.012416211199340003,
+   0.012003712488398474,
+   0.01352995771888213,
+   0.015344952047024853,
+   0.01707744663297927,
+   0.021140558935753326,
+   0.014643704238424256,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009404970609466845,
+   0.010724966484479737,
+   0.00954934515829638,
+   0.00977621944931422,
+   0.010539342064556048,
+   0.010559967000103124,
+   0.010559967000103126,
+   0.012766835103640302,
+   0.01604619985562545,
+   0.019139940187686912,
+   0.011673713519645251,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009157471382901928,
+   0.010477467257914819,
+   0.010889965968856347,
+   0.011859337939568938,
+   0.012209961843869237,
+   0.013571207589976281,
+   0.014004331236464888,
+   0.01579870062906053,
+   0.017861194183768178,
+   0.01592245024234299,
+   0.010188718160255749,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcwZgSkIFQFpqfX11dnhmYQ==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/shelby_motors/40582235819/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Отличный сервис и мастер Баграт! Решил мою проблему за 15 минут, хотя перед этим я 2 часа ездил по другим сервисам и нигде помочь не могли."
+  },
+  {
+   "rating": 1,
+   "text": "Деньги на ветер, не советую"
+  },
+  {
+   "rating": 5,
+   "text": "Хороши сервиз "
+  },
+  {
+   "rating": 5,
+   "text": "Друзья всегда как 103 скорая помощь ✌✌"
+  },
+  {
+   "rating": 5,
+   "text": "Excellent place to repair your car. Best for cost and quality!"
+  },
+  {
+   "rating": 5,
+   "text": "👍👍👍👍👍 Shat lav masnagetner"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Արցախի պողոտա, 23/4",
+  "title": "Shelby Motors"
+ }
+}

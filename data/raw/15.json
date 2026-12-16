@@ -1,0 +1,1443 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 7,
+ "analyticsId": "32",
+ "title": "Max Auto Service Yerevan",
+ "description": "ул. Кирка Керкоряна, 23/5",
+ "address": "ул. Кирка Керкоряна, 23/5",
+ "coordinates": [
+  44.469869,
+  40.190986
+ ],
+ "displayCoordinates": [
+  44.469869,
+  40.190986
+ ],
+ "bounds": [
+  [
+   44.465726,
+   40.187771
+  ],
+  [
+   44.473937,
+   40.194067
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=153885569721",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTUzODg1NTY5NzIx",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "153885569721",
+ "metro": [
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "2,51 км",
+   "distanceValue": 2506.21,
+   "coordinates": [
+    44.49269936,
+    40.197492023
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190495",
+   "name": "Маршал Баграмян",
+   "distance": "3,7 км",
+   "distanceValue": 3651.39,
+   "coordinates": [
+    44.505840423,
+    40.191853632
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "3841021210",
+   "name": "Улица Кирка Керкоряна, 42",
+   "distance": "94 м",
+   "distanceValue": 94.5773,
+   "coordinates": [
+    44.468908552,
+    40.191038497
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3132180057",
+   "name": "Улица Кирка Керкоряна, 18",
+   "distance": "520 м",
+   "distanceValue": 523.988,
+   "coordinates": [
+    44.475077173,
+    40.190068317
+   ],
+   "type": "common"
+  },
+  {
+   "id": "2128161425",
+   "name": "Шинарарнери / Арзуманяна",
+   "distance": "630 м",
+   "distanceValue": 632.602,
+   "coordinates": [
+    44.473794477,
+    40.193780754
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733280421",
+   "name": "Арзуманяна / Шинарарнери",
+   "distance": "640 м",
+   "distanceValue": 642.634,
+   "coordinates": [
+    44.474230128,
+    40.193025753
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1543190956",
+   "name": "Ширак",
+   "distance": "740 м",
+   "distanceValue": 737.586,
+   "coordinates": [
+    44.46254535,
+    40.191920004
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 33,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/1938795/2a000001878e5d497062fc5076b985556a61/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/1938795/2a000001878e5d497062fc5076b985556a61/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14095226/2a000001921990762340668a23ded0e395c2/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19553098/2a0000019d83a6cad99e97d866d3102e6537/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/7186075/2a000001878e5d92c997f0b2963b40f021a0/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16329243/2a0000019f12697d37856ad4fa14a5caed93/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19720204/2a0000019f1270c431c8027726c47b65732e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10766931/2a00000190c6a543900ba5d5c57d99edde9e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16413163/2a0000019d83a6eeeab3878460a20126733c/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/7690462/2a000001878e5d5c12e479db716bab304469/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/17684794/2a0000019f127169f5dac62bb158f61f2f45/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.46986358,
+    40.19099918
+   ],
+   "azimuth": 353.072705974643,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgk712J9JDxGQBHX1D-pchhEQA,,"
+ },
+ "panorama": {
+  "id": "1339014328_812980077_23_1713250640",
+  "direction": [
+   151.4,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.469769,
+    40.191126
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339014328_812980077_23_1713250640&size=500%2C240&azimuth=151.4&tilt=10&api_key=maps&signature=fQLTfSgdBrV32sH2SSK1tIlE0QdDbZdy4Mizw6wCaEQ="
+ },
+ "shortTitle": "Max Auto Service Yerevan",
+ "fullAddress": "Ереван, улица Кирка Керкоряна, 23/5",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 24,
+  "ratingValue": 4.900000095367432,
+  "reviewCount": 4
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "184105320",
+   "name": "магазин автозапчастей и автотоваров",
+   "class": "auto",
+   "seoname": "auto_parts_and_auto_goods_store",
+   "pluralName": "Автомагазины"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 94 500633",
+   "type": "phone",
+   "value": "+37494500633"
+  },
+  {
+   "number": "+374 77 7713309",
+   "type": "phone",
+   "value": "+374777713309"
+  },
+  {
+   "number": "+374 77 773309",
+   "type": "phone",
+   "value": "+37477773309"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "disk_repair",
+     "name": "ремонт дисков"
+    },
+    {
+     "id": "cooling_system_repair",
+     "name": "ремонт системы охлаждения"
+    },
+    {
+     "id": "repair of car radiators",
+     "name": "ремонт авторадиаторов"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "car_automatic_transmission",
+     "name": "ремонт АКПП"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "auto_parts_repair",
+     "name": "ремонт автодеталей"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "interior_repairs",
+     "name": "ремонт салона"
+    },
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "glass_services_car",
+     "name": "бронирование стёкол"
+    },
+    {
+     "id": "shock_absorber_repair_",
+     "name": "ремонт амортизаторов"
+    },
+    {
+     "id": "headlights_repair",
+     "name": "ремонт фар"
+    },
+    {
+     "id": "steering_racks_repairs",
+     "name": "ремонт рулевых реек"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "aito",
+     "name": "Aito"
+    },
+    {
+     "id": "geely",
+     "name": "Geely"
+    },
+    {
+     "id": "lotus",
+     "name": "Lotus"
+    },
+    {
+     "id": "aston_martin",
+     "name": "Aston Martin"
+    },
+    {
+     "id": "jaguar",
+     "name": "Jaguar"
+    },
+    {
+     "id": "huanghai",
+     "name": "Huanghai"
+    },
+    {
+     "id": "rolls_royce",
+     "name": "Rolls-Royce"
+    },
+    {
+     "id": "infiniti",
+     "name": "Infiniti"
+    },
+    {
+     "id": "maserati",
+     "name": "Maserati"
+    },
+    {
+     "id": "acura",
+     "name": "Acura"
+    },
+    {
+     "id": "saturn",
+     "name": "Saturn"
+    },
+    {
+     "id": "fiat",
+     "name": "FIAT"
+    },
+    {
+     "id": "jetour",
+     "name": "Jetour"
+    },
+    {
+     "id": "lifan",
+     "name": "Lifan"
+    },
+    {
+     "id": "hyundai_tagaz",
+     "name": "Hyundai ТагАЗ"
+    },
+    {
+     "id": "land_rover",
+     "name": "Land Rover"
+    },
+    {
+     "id": "rover",
+     "name": "Rover"
+    },
+    {
+     "id": "bentley",
+     "name": "Bentley"
+    },
+    {
+     "id": "lancia",
+     "name": "Lancia"
+    },
+    {
+     "id": "iveco",
+     "name": "Iveco"
+    },
+    {
+     "id": "zeekr",
+     "name": "Zeekr"
+    },
+    {
+     "id": "jmc",
+     "name": "JMC"
+    },
+    {
+     "id": "ram_trucks",
+     "name": "RAM"
+    },
+    {
+     "id": "haval",
+     "name": "Haval"
+    },
+    {
+     "id": "chinese_cars",
+     "name": "китайские"
+    },
+    {
+     "id": "volvo",
+     "name": "Volvo"
+    },
+    {
+     "id": "maybach",
+     "name": "Maybach"
+    },
+    {
+     "id": "seat",
+     "name": "SEAT"
+    },
+    {
+     "id": "volkswagen",
+     "name": "Volkswagen"
+    },
+    {
+     "id": "proton",
+     "name": "Proton"
+    },
+    {
+     "id": "nissan",
+     "name": "Nissan"
+    },
+    {
+     "id": "lamborghini",
+     "name": "Lamborghini"
+    },
+    {
+     "id": "suzuki",
+     "name": "Suzuki"
+    },
+    {
+     "id": "subaru",
+     "name": "Subaru"
+    },
+    {
+     "id": "skoda",
+     "name": "ŠKODA"
+    },
+    {
+     "id": "jac",
+     "name": "Jac"
+    },
+    {
+     "id": "opel",
+     "name": "Opel"
+    },
+    {
+     "id": "renault",
+     "name": "Renault"
+    },
+    {
+     "id": "mitsubishi",
+     "name": "Mitsubishi"
+    },
+    {
+     "id": "european_cars",
+     "name": "европейские"
+    },
+    {
+     "id": "audi",
+     "name": "Audi"
+    },
+    {
+     "id": "peugeot",
+     "name": "Peugeot"
+    },
+    {
+     "id": "electric_cars",
+     "name": "электрические"
+    },
+    {
+     "id": "japanese_cars",
+     "name": "японские"
+    },
+    {
+     "id": "scion",
+     "name": "Scion"
+    },
+    {
+     "id": "hyundai",
+     "name": "Hyundai"
+    },
+    {
+     "id": "korean_cars",
+     "name": "корейские"
+    },
+    {
+     "id": "lexus",
+     "name": "Lexus"
+    },
+    {
+     "id": "mazda",
+     "name": "Mazda"
+    },
+    {
+     "id": "hybrid_cars",
+     "name": "гибридные"
+    },
+    {
+     "id": "porsche",
+     "name": "Porsche"
+    },
+    {
+     "id": "pontiac",
+     "name": "Pontiac"
+    },
+    {
+     "id": "avatr",
+     "name": "Avatr"
+    },
+    {
+     "id": "mercedes",
+     "name": "Mercedes-Benz"
+    },
+    {
+     "id": "bugatti",
+     "name": "Bugatti"
+    },
+    {
+     "id": "mclaren",
+     "name": "McLaren"
+    },
+    {
+     "id": "ford",
+     "name": "Ford"
+    },
+    {
+     "id": "hongqi",
+     "name": "Hongqi"
+    },
+    {
+     "id": "toyota",
+     "name": "Toyota"
+    },
+    {
+     "id": "lincoln",
+     "name": "Lincoln"
+    },
+    {
+     "id": "kia",
+     "name": "Kia"
+    },
+    {
+     "id": "hummer",
+     "name": "Hummer"
+    },
+    {
+     "id": "bmw",
+     "name": "BMW"
+    },
+    {
+     "id": "honda",
+     "name": "Honda"
+    },
+    {
+     "id": "daewoo",
+     "name": "Daewoo"
+    },
+    {
+     "id": "gmc",
+     "name": "GMC"
+    },
+    {
+     "id": "changan",
+     "name": "Changan"
+    },
+    {
+     "id": "citroen",
+     "name": "Citroen"
+    },
+    {
+     "id": "jeep",
+     "name": "Jeep"
+    },
+    {
+     "id": "ssangyong",
+     "name": "SsangYong"
+    },
+    {
+     "id": "byd",
+     "name": "BYD"
+    },
+    {
+     "id": "cadillac",
+     "name": "Cadillac"
+    },
+    {
+     "id": "li_auto",
+     "name": "Li Auto"
+    },
+    {
+     "id": "buick",
+     "name": "Buick"
+    },
+    {
+     "id": "isuzu",
+     "name": "Isuzu"
+    },
+    {
+     "id": "chevrolet",
+     "name": "Chevrolet"
+    },
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    },
+    {
+     "id": "saab",
+     "name": "Saab"
+    },
+    {
+     "id": "mini",
+     "name": "MINI"
+    },
+    {
+     "id": "koenigsegg",
+     "name": "Koenigsegg"
+    },
+    {
+     "id": "ferrari",
+     "name": "Ferrari"
+    },
+    {
+     "id": "dodge",
+     "name": "Dodge"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "pickup",
+   "value": true,
+   "name": "Самовывоз",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "automotive_parts",
+   "value": [
+    {
+     "id": "dodge1",
+     "name": "Dodge"
+    },
+    {
+     "id": "datsun1",
+     "name": "Datsun"
+    },
+    {
+     "id": "dacia1",
+     "name": "Dacia"
+    },
+    {
+     "id": "chrysler1",
+     "name": "Chrysler"
+    },
+    {
+     "id": "chevrolet_niva1",
+     "name": "Chevrolet Niva"
+    },
+    {
+     "id": "chery1",
+     "name": "Chery"
+    },
+    {
+     "id": "changfeng1",
+     "name": "Changfeng"
+    },
+    {
+     "id": "cadillac1",
+     "name": "Cadillac"
+    },
+    {
+     "id": "byd1",
+     "name": "BYD"
+    },
+    {
+     "id": "bugatti1",
+     "name": "Bugatti"
+    },
+    {
+     "id": "hyundai1",
+     "name": "Hyundai"
+    },
+    {
+     "id": "honda1",
+     "name": "Honda"
+    },
+    {
+     "id": "ford1",
+     "name": "Ford"
+    },
+    {
+     "id": "japanese_cars1",
+     "name": "японские"
+    },
+    {
+     "id": "bmw1",
+     "name": "BMW"
+    },
+    {
+     "id": "citroen1",
+     "name": "Citroen"
+    },
+    {
+     "id": "ssangyong1",
+     "name": "SsangYong"
+    },
+    {
+     "id": "daewoo1",
+     "name": "Daewoo"
+    },
+    {
+     "id": "chevrolet1",
+     "name": "Chevrolet"
+    },
+    {
+     "id": "european_cars1",
+     "name": "европейские"
+    },
+    {
+     "id": "toyota1",
+     "name": "Toyota"
+    },
+    {
+     "id": "buick1",
+     "name": "Buick"
+    },
+    {
+     "id": "subaru1",
+     "name": "Subaru"
+    },
+    {
+     "id": "aro1",
+     "name": "Aro"
+    },
+    {
+     "id": "mercedes1",
+     "name": "Mercedes-Benz"
+    },
+    {
+     "id": "lexus1",
+     "name": "Lexus"
+    },
+    {
+     "id": "korean_cars1",
+     "name": "корейские"
+    },
+    {
+     "id": "peugeot1",
+     "name": "Peugeot"
+    },
+    {
+     "id": "mazda1",
+     "name": "Mazda"
+    },
+    {
+     "id": "kia1",
+     "name": "Kia"
+    },
+    {
+     "id": "chinese_cars1",
+     "name": "китайские"
+    },
+    {
+     "id": "opel1",
+     "name": "Opel"
+    },
+    {
+     "id": "mitsubishi1",
+     "name": "Mitsubishi"
+    },
+    {
+     "id": "domestic_cars1",
+     "name": "отечественные"
+    },
+    {
+     "id": "renault1",
+     "name": "Renault"
+    },
+    {
+     "id": "passenger_cars1",
+     "name": "легковые"
+    },
+    {
+     "id": "skoda1",
+     "name": "Skoda"
+    },
+    {
+     "id": "audi1",
+     "name": "Audi"
+    },
+    {
+     "id": "nissan1",
+     "name": "Nissan"
+    },
+    {
+     "id": "suzuki1",
+     "name": "Suzuki"
+    },
+    {
+     "id": "volkswagen1",
+     "name": "Volkswagen"
+    },
+    {
+     "id": "volvo1",
+     "name": "Volvo"
+    },
+    {
+     "id": "vaz1",
+     "name": "ВАЗ"
+    },
+    {
+     "id": "ac_cars1",
+     "name": "AC Cars"
+    },
+    {
+     "id": "acura1",
+     "name": "Acura"
+    },
+    {
+     "id": "admiral1",
+     "name": "Admiral"
+    },
+    {
+     "id": "alfa_romeo1",
+     "name": "Alfa Romeo"
+    },
+    {
+     "id": "alpina1",
+     "name": "Alpina"
+    },
+    {
+     "id": "asia1",
+     "name": "Asia"
+    },
+    {
+     "id": "aston_martin1",
+     "name": "Aston Martin"
+    },
+    {
+     "id": "austin1",
+     "name": "Austin"
+    },
+    {
+     "id": "baw1",
+     "name": "BAW"
+    },
+    {
+     "id": "bentley1",
+     "name": "Bentley"
+    },
+    {
+     "id": "brilliance1",
+     "name": "Brilliance"
+    },
+    {
+     "id": "foreign_cars1",
+     "name": "импортные"
+    },
+    {
+     "id": "fso1",
+     "name": "FSO"
+    },
+    {
+     "id": "hyundai_tagaz1",
+     "name": "Hyundai ТагАЗ"
+    },
+    {
+     "id": "hummer1",
+     "name": "Hummer"
+    },
+    {
+     "id": "huanghai1",
+     "name": "Huanghai"
+    },
+    {
+     "id": "geely1",
+     "name": "Geely"
+    },
+    {
+     "id": "faw1",
+     "name": "FAW"
+    },
+    {
+     "id": "pagani1",
+     "name": "Pagani"
+    },
+    {
+     "id": "fsr1",
+     "name": "FSR"
+    },
+    {
+     "id": "howo1",
+     "name": "Howo"
+    },
+    {
+     "id": "lincoln1",
+     "name": "Lincoln"
+    },
+    {
+     "id": "plymouth1",
+     "name": "Plymouth"
+    },
+    {
+     "id": "ferrari1",
+     "name": "Ferrari"
+    },
+    {
+     "id": "geo_car1",
+     "name": "Geo car"
+    },
+    {
+     "id": "lotus1",
+     "name": "Lotus"
+    },
+    {
+     "id": "pontiac1",
+     "name": "Pontiac"
+    },
+    {
+     "id": "fiat1",
+     "name": "FIAT"
+    },
+    {
+     "id": "ginetta1",
+     "name": "Ginetta"
+    },
+    {
+     "id": "intrall1",
+     "name": "Intrall"
+    },
+    {
+     "id": "mahindra1",
+     "name": "Mahindra"
+    },
+    {
+     "id": "porsche1",
+     "name": "Porsche"
+    },
+    {
+     "id": "ford_cargo1",
+     "name": "Ford Cargo"
+    },
+    {
+     "id": "gmc1",
+     "name": "GMC"
+    },
+    {
+     "id": "iran_khodro1",
+     "name": "Iran Khodro"
+    },
+    {
+     "id": "proton1",
+     "name": "Proton"
+    },
+    {
+     "id": "foton1",
+     "name": "Foton"
+    },
+    {
+     "id": "holden1",
+     "name": "Holden"
+    },
+    {
+     "id": "isuzu1",
+     "name": "Isuzu"
+    },
+    {
+     "id": "iveco1",
+     "name": "Iveco"
+    },
+    {
+     "id": "maserati1",
+     "name": "Maserati"
+    },
+    {
+     "id": "rolls_royce1",
+     "name": "Rolls-Royce"
+    },
+    {
+     "id": "jaguar1",
+     "name": "Jaguar"
+    },
+    {
+     "id": "rover1",
+     "name": "Rover"
+    },
+    {
+     "id": "jeep1",
+     "name": "Jeep"
+    },
+    {
+     "id": "mclaren1",
+     "name": "McLaren"
+    },
+    {
+     "id": "jindei1",
+     "name": "Jindei"
+    },
+    {
+     "id": "mercury1",
+     "name": "Mercury"
+    },
+    {
+     "id": "metrocab1",
+     "name": "Metrocab"
+    },
+    {
+     "id": "koenigsegg1",
+     "name": "Koenigsegg"
+    },
+    {
+     "id": "lamborghini1",
+     "name": "Lamborghini"
+    },
+    {
+     "id": "mini1",
+     "name": "MINI"
+    },
+    {
+     "id": "land_rover1",
+     "name": "Land Rover"
+    },
+    {
+     "id": "saab1",
+     "name": "Saab"
+    },
+    {
+     "id": "scion1",
+     "name": "Scion"
+    },
+    {
+     "id": "smart1",
+     "name": "Smart"
+    },
+    {
+     "id": "commercial_car1",
+     "name": "коммерческих"
+    }
+   ],
+   "name": "автомобили",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "remsa_service_yerevan",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Кирка Керкоряна",
+  "house": "23/5"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.9",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 19:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 19:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 10:00–19:00; вс 10:00–17:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 17,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 19,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 19:00",
+  "shortText": "До 19:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/maxautoyerevan/",
+   "readableHref": "www.facebook.com/maxautoyerevan"
+  }
+ ],
+ "urls": [
+  "https://www.list.am/u/maxauto"
+ ],
+ "references": [
+  {
+   "id": "6037575898",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 19:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 19:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 19:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.8",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.8"
+    },
+    {
+     "key": "value_5",
+     "value": "4.9"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcgFpQUQDQFpqfX14cXVibQ==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/remsa_service_yerevan/153885569721/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Отличные мужики, в ремонте ходовой просто эксперты!"
+  },
+  {
+   "rating": 5,
+   "text": "Профессионалы. Отзывчивые. Доброжелательный коллектив. "
+  },
+  {
+   "rating": 5,
+   "text": "Добросовестно и порядочно!Спасибо!"
+  },
+  {
+   "rating": 5,
+   "text": "One of the best car services.in Yerevan. "
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Քըրք Քըրքորյան փողոց, 23/5",
+  "title": "Remsa Service Yerevan"
+ }
+}

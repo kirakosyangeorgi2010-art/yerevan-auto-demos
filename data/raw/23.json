@@ -1,0 +1,1216 @@
+{
+ "type": "business",
+ "requestId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "index": 24,
+ "analyticsId": "24",
+ "title": "World of BMW",
+ "description": "административный район Давташен, 1-й квартал Давташен, 27/3",
+ "address": "административный район Давташен, 1-й квартал Давташен, 27/3",
+ "coordinates": [
+  44.489146,
+  40.221131
+ ],
+ "displayCoordinates": [
+  44.489146,
+  40.221131
+ ],
+ "bounds": [
+  [
+   44.484797,
+   40.218167
+  ],
+  [
+   44.493008,
+   40.224461
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=159787601021",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTU5Nzg3NjAxMDIx",
+ "requestSerpId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "id": "159787601021",
+ "metro": [
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "3,3 км",
+   "distanceValue": 3327.7,
+   "coordinates": [
+    44.492944004,
+    40.198413892
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190495",
+   "name": "Маршал Баграмян",
+   "distance": "4,3 км",
+   "distanceValue": 4250.39,
+   "coordinates": [
+    44.505840423,
+    40.191853632
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "3525631765",
+   "name": "Парк Кахнут",
+   "distance": "283 м",
+   "distanceValue": 283.511,
+   "coordinates": [
+    44.49077249,
+    40.222990115
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788010596",
+   "name": "Тиграна Петросяна / Пирумяннер",
+   "distance": "430 м",
+   "distanceValue": 433.012,
+   "coordinates": [
+    44.491757044,
+    40.21985837
+   ],
+   "type": "common"
+  },
+  {
+   "id": "6753548054",
+   "name": "Квартал Дзор 1",
+   "distance": "1,18 км",
+   "distanceValue": 1176.61,
+   "coordinates": [
+    44.496133997,
+    40.216419093
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 18,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/11563767/2a00000191fd05119b4cf078efa054aec2f8/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/11563767/2a00000191fd05119b4cf078efa054aec2f8/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/17765111/2a0000019dbdff938ee836d68d05c508f829/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14350490/2a00000196c0dc50933de1e587fab36e5fe5/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10700956/2a0000018c409f2f27ee3e367a03b8b3d6ce/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10285614/2a00000191fd0511bb01f921100e8ca31a65/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/17754824/2a0000019d48f1db65de0c89020b65351091/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/18141736/2a0000019ca5920aca3de80653df8ce67276/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19292509/2a0000019d4a1f59fb864359b8c160757a71/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16418365/2a0000019adac487af62316dd4e32d72b65d/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10095165/2a00000191eeec176c69c31d13e89a1a2852/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/18105464/2a0000019ca5920cbaabc983fa8cebb0c7eb/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.4891239,
+    40.22111757
+   ],
+   "azimuth": 137.60254806387428,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgmTGKmcmz5GQBFJ3J2UTRxEQA,,"
+ },
+ "panorama": {
+  "id": "1339129236_812747335_23_1714303006",
+  "direction": [
+   44,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.489032,
+    40.221041
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339129236_812747335_23_1714303006&size=500%2C240&azimuth=44&tilt=10&api_key=maps&signature=6yMizvj-pa68eqpRVaPTfEbw7hCxgjcZ8MLXcP5azNY="
+ },
+ "shortTitle": "World of BMW",
+ "fullAddress": "Ереван, административный район Давташен, 1-й квартал Давташен, 27/3",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 90,
+  "ratingValue": 5,
+  "reviewCount": 16
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 91 452454",
+   "type": "phone",
+   "value": "+37491452454"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "cooling_system_repair",
+     "name": "ремонт системы охлаждения"
+    },
+    {
+     "id": "power_steering_repair",
+     "name": "ремонт гидроусилителя руля"
+    },
+    {
+     "id": "groove_of_the_brake_discs",
+     "name": "проточка тормозных дисков"
+    },
+    {
+     "id": "maintenance_of_armored_vehicles",
+     "name": "обслуживание бронеавтомобилей"
+    },
+    {
+     "id": "decoking",
+     "name": "раскоксовка"
+    },
+    {
+     "id": "engine_endoscopy",
+     "name": "эндоскопия двигателя"
+    },
+    {
+     "id": "installing_additional_equipment",
+     "name": "установка дополнительного оборудования"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    },
+    {
+     "id": "repair_of_autonomous_heaters",
+     "name": "ремонт автономных отопителей"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "webasto_repair",
+     "name": "ремонт вебасто"
+    },
+    {
+     "id": "headlights_repair",
+     "name": "ремонт фар"
+    },
+    {
+     "id": "shock_absorber_repair_",
+     "name": "ремонт амортизаторов"
+    },
+    {
+     "id": "turbocharger_repair",
+     "name": "ремонт турбокомпрессора"
+    },
+    {
+     "id": "repair of car radiators",
+     "name": "ремонт авторадиаторов"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "hydrogen_engine_cleaning",
+     "name": "водородная очистка двигателя"
+    },
+    {
+     "id": "car_bridge_repair",
+     "name": "ремонт моста"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "repair_of_drive_shafts",
+     "name": "ремонт карданных валов"
+    },
+    {
+     "id": "car_plastic_bumpers",
+     "name": "ремонт пластиковых бамперов"
+    },
+    {
+     "id": "car_injector_cleaning",
+     "name": "промывка инжектора"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "restoration_of_levers",
+     "name": "восстановление рычагов"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "repair_ball_bearings",
+     "name": "ремонт шаровых опор"
+    },
+    {
+     "id": "dsg_repair",
+     "name": "ремонт DSG"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "car_aerography",
+     "name": "аэрография"
+    },
+    {
+     "id": "repair_of_catalyst",
+     "name": "ремонт катализаторов"
+    },
+    {
+     "id": "car_a_c",
+     "name": "заправка и ремонт автокондиционера"
+    },
+    {
+     "id": "repair of cylinder head",
+     "name": "ремонт ГБЦ"
+    },
+    {
+     "id": "car_pre_trip_inspection",
+     "name": "предрейсовый техосмотр"
+    },
+    {
+     "id": "carburetor repair",
+     "name": "ремонт карбюраторов"
+    },
+    {
+     "id": "removal_of_catalysts",
+     "name": "удаление катализаторов"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "repair_rkpp",
+     "name": "ремонт РКПП"
+    },
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "car_transmission_repair",
+     "name": "ремонт КПП"
+    },
+    {
+     "id": "noise_insulation",
+     "name": "шумоизоляция"
+    },
+    {
+     "id": "car_hatches_repair",
+     "name": "ремонт автомобильных люков"
+    },
+    {
+     "id": "steering_gear_repair",
+     "name": "ремонт рулевого редуктора"
+    },
+    {
+     "id": "steering_racks_repairs",
+     "name": "ремонт рулевых реек"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "body_repair",
+   "value": true,
+   "name": "кузовной ремонт",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "wheel_alignment",
+   "value": true,
+   "name": "развал-схождение",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "bmw",
+     "name": "BMW"
+    },
+    {
+     "id": "rolls_royce",
+     "name": "Rolls-Royce"
+    },
+    {
+     "id": "mini",
+     "name": "MINI"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "tire_fitting",
+   "value": true,
+   "name": "шиномонтаж",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "toilet",
+   "value": true,
+   "name": "туалет",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "preliminary_registration",
+   "value": true,
+   "name": "предварительная запись",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "show_briefly_about_the_place_block",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "payment_method",
+   "value": [
+    {
+     "id": "cash",
+     "name": "наличными"
+    },
+    {
+     "id": "qr_code",
+     "name": "QR-код"
+    },
+    {
+     "id": "payment_card",
+     "name": "оплата картой"
+    },
+    {
+     "id": "electronic_money",
+     "name": "электронными деньгами"
+    },
+    {
+     "id": "contactless_payment",
+     "name": "бесконтактная оплата"
+    },
+    {
+     "id": "by_credit_card",
+     "name": "оплата кредитной картой"
+    },
+    {
+     "id": "wire_transfer",
+     "name": "банковским переводом"
+    }
+   ],
+   "name": "способ оплаты",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "onsite_diagnostics_cars",
+   "value": true,
+   "name": "выездная диагностика автомобиля",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "diesel_service",
+   "value": true,
+   "name": "дизельный автосервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessible_vocabulary",
+   "value": [
+    {
+     "id": "wheelchair_accessible_a",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность помещения на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "wheelchair_accessible_vocabulary"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "world_of_bmw",
+ "geoId": 102284,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "house": "27/3"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-пт 10:00–18:00; сб 10:00–17:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 17,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 18:00",
+  "shortText": "До 18:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/101673041585386",
+   "readableHref": "www.facebook.com/101673041585386"
+  },
+  {
+   "type": "instagram",
+   "href": "https://www.instagram.com/_worldofbmw_?igsh=MW8xcjBtdGtucnJzNA%3D%3D&utm_source=qr",
+   "readableHref": "@_worldofbmw_"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/share/1CThcv6Qha/?mibextid=wwXIfr",
+   "readableHref": "www.facebook.com/1CThcv6Qha"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/117973281272129",
+   "readableHref": "www.facebook.com/117973281272129"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/worldofbmw/fundraisers",
+   "readableHref": "www.facebook.com/fundraisers"
+  }
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16416664/2a0000019dbdfdd0219875251ea7ffdb5fba/%s",
+   "tag": [
+    "owner_photo"
+   ],
+   "id": "2a0000019dbdfdd0219875251ea7ffdb5fba"
+  }
+ },
+ "references": [
+  {
+   "id": "6434951322",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 18:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 18:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 18:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 94561622,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.018334706205381655,
+   0.020483250961010432,
+   0.019137836353651842,
+   0.01852690829214717,
+   0.01813563975837452,
+   0.020435200439319054,
+   0.024368478857770458,
+   0.02073036792970895,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.017497254255903347,
+   0.01983113673805601,
+   0.01980367929708951,
+   0.02021554091158704,
+   0.019858594179022512,
+   0.022103239978034046,
+   0.026146348160351454,
+   0.02105299286106535,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.017991488193300383,
+   0.02159527732015376,
+   0.020860790774299837,
+   0.019158429434376716,
+   0.01775123558484349,
+   0.020881383855024714,
+   0.02705244371224602,
+   0.02238467874794069,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01983800109829764,
+   0.02186985172981878,
+   0.021746293245469523,
+   0.020860790774299837,
+   0.01884953322350357,
+   0.020970620538165848,
+   0.026633717737506862,
+   0.02260433827567271,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01611751784733663,
+   0.019686985172981876,
+   0.019879187259747393,
+   0.01901427786930258,
+   0.018121911037891267,
+   0.020888248215266338,
+   0.0256727073036793,
+   0.021732564524986273,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.014140582097748489,
+   0.017003020318506316,
+   0.017627677100494232,
+   0.017305052169137837,
+   0.01762081274025261,
+   0.017305052169137837,
+   0.013083470620538168,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0Ycg9oQEYOQFpqfX5zcH9iYA==",
+ "videos": {
+  "items": [
+   {
+    "id": "vplvytltilf4nrc6fny5",
+    "videoUrl": "https://runtime.strm.yandex.ru/player/video/vplvytltilf4nrc6fny5",
+    "thumbnailUrl": "https://avatars.mds.yandex.net/get-vh/19680489/2a0000019fdbed73ec93edb8cc56ee9d00e7/orig",
+    "tags": [
+     {
+      "id": "hardcoded-video",
+      "name": "Видео"
+     }
+    ],
+    "height": 1280,
+    "width": 720
+   }
+  ]
+ },
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/world_of_bmw/159787601021/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Быстро и качественно выполнили работы. Приятно иметь дело с профессионалами."
+  },
+  {
+   "rating": 5,
+   "text": "Обслуживал свой BMW в этом сервисе и остался полностью доволен. Ребята реально понимают специфику марки, работают аккуратно и без «развода» на лишние работы. Диагностику сделали быстро, всё подробно объяснили, показали старые детали.\nОсобенно понравилось, что используют оригинальные запчасти и специализированное оборудование для BMW. Машину отдали в оговоренные сроки, после ремонта всё работает идеально"
+  },
+  {
+   "rating": 5,
+   "text": "Обслуживаюсь с 2022 года (bmw f30). Ремонтировал подвеску, менял масло (оригинал), замена подушек двигателя, нареканий нет, мастера."
+  },
+  {
+   "rating": 5,
+   "text": "Отличные мастера. Адекватные цены. Обычно основные расходники в наличии. \nВсегда на связи, ничего лишнего не навязывают. 👍"
+  },
+  {
+   "rating": 5,
+   "text": "Спасибо большое за обслуживание моего автомобиля + грамотную консультацию по ремонту. Буду рекомендовать вас всем знакомым."
+  },
+  {
+   "rating": 5,
+   "text": "Работают профессионалы, очень чисто и аккуратно. Делал ТО. Цены адекватные."
+  },
+  {
+   "rating": 5,
+   "text": "Выполняют все виды работ, очень качественно и оперативно! "
+  },
+  {
+   "rating": 5,
+   "text": "Отлично работают ребята, быстро, качественно и недорого"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный автосервис. Небольшой, но специ грамотные"
+  },
+  {
+   "rating": 5,
+   "text": "там есть аппарат со вкусом горячим шоколадом. Я туда хожу часто ради этого"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис "
+  },
+  {
+   "rating": 5,
+   "text": "​«Լավագույն BMW սերվիսը քաղաքում: Գիտեն մեքենայի բոլոր նրբությունները, հատկապես էլեկտրոնիկայի հետ կապված հարցերը: Շնորհակալություն պրոֆեսիոնալ մոտեցման համար:»"
+  },
+  {
+   "rating": 5,
+   "text": "Good service"
+  },
+  {
+   "rating": 5,
+   "text": "Fixed the part very quickly. Super satisfied"
+  },
+  {
+   "rating": 5,
+   "text": "Very qualified engineers specified to work with all models of BMW"
+  },
+  {
+   "rating": 5,
+   "text": "Best BMW master in town"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Դավթաշեն վարչական շրջան, Դավթաշեն 1-ին թաղամաս, 27/3",
+  "title": "World of BMW"
+ }
+}

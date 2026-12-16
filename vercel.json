@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "outputDirectory": "sites",
+  "cleanUrls": true,
+  "trailingSlash": true
+}

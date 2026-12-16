@@ -1,0 +1,78 @@
+{
+  "name": {
+    "hy": "Grant service",
+    "ru": "Grant service"
+  },
+  "headline": {
+    "hy": "Ավտոէլեկտրիկ և յուղի փոխում",
+    "ru": "Автоэлектрик и замена масла"
+  },
+  "lead": {
+    "hy": "Ավտոէլեկտրիկայի վերանորոգում և յուղի փոխում Բուռնազյան փողոցում։",
+    "ru": "Ремонт автоэлектрики и замена масла на улице Бурназяна."
+  },
+  "phone": "+374 94 300306",
+  "address": {
+    "hy": "Երևան, Բուռնազյան փողոց, 116/5",
+    "ru": "Ереван, улица Бурназяна, 116/5"
+  },
+  "map_url": "https://yandex.com/maps/org/grant_service/144991327053/",
+  "hours": {
+    "mon": [
+      "10:00",
+      "20:00"
+    ],
+    "tue": [
+      "10:00",
+      "20:00"
+    ],
+    "wed": [
+      "10:00",
+      "20:00"
+    ],
+    "thu": [
+      "10:00",
+      "20:00"
+    ],
+    "fri": [
+      "10:00",
+      "20:00"
+    ],
+    "sat": [
+      "10:00",
+      "20:00"
+    ],
+    "sun": [
+      "10:00",
+      "20:00"
+    ]
+  },
+  "services": [],
+  "praise": [
+    {
+      "hy": "Սպասարկում են արագ և քաղաքավարի",
+      "ru": "Обслуживают быстро и вежливо"
+    },
+    {
+      "hy": "Լավ ավտոէլեկտրիկի ծառայություն",
+      "ru": "Хороший автоэлектрик"
+    }
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 17,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/grant_service/144991327053/"
+  },
+  "photos": [],
+  "theme": "red",
+  "car": "#d9dde5",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/grant_service/144991327053/",
+    "hours": "https://yandex.com/maps/org/grant_service/144991327053/",
+    "services": "https://yandex.com/maps/org/grant_service/144991327053/",
+    "praise": "https://yandex.com/maps/org/grant_service/144991327053/",
+    "rating": "https://yandex.com/maps/org/grant_service/144991327053/"
+  }
+}

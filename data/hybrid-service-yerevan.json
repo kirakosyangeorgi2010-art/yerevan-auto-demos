@@ -1,0 +1,89 @@
+{
+  "name": {
+    "hy": "Hybrid Service Yerevan",
+    "ru": "Hybrid Service Yerevan"
+  },
+  "headline": {
+    "hy": "Ավտոէլեկտրիկ Դավթաշենում",
+    "ru": "Автоэлектрик в Давташене"
+  },
+  "lead": {
+    "hy": "Ավտոսերվիս և ավտոէլեկտրիկայի վերանորոգում Դավթաշենում։",
+    "ru": "Автосервис и ремонт автоэлектрики в Давташене."
+  },
+  "phone": "+374 99 577770",
+  "address": {
+    "hy": "Երևան, Դավթաշեն վարչական շրջան, Դավթաշեն 2-րդ թաղամաս, 15/5",
+    "ru": "Ереван, административный район Давташен, 2-й квартал Давташен, 15/5"
+  },
+  "map_url": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/",
+  "hours": {
+    "mon": [
+      "10:00",
+      "20:00"
+    ],
+    "tue": [
+      "10:00",
+      "20:00"
+    ],
+    "wed": [
+      "10:00",
+      "20:00"
+    ],
+    "thu": [
+      "10:00",
+      "20:00"
+    ],
+    "fri": [
+      "10:00",
+      "20:00"
+    ],
+    "sat": [
+      "10:00",
+      "20:00"
+    ],
+    "sun": [
+      "10:00",
+      "20:00"
+    ]
+  },
+  "services": [
+    {
+      "name": {
+        "hy": "Ավտոէլեկտրիկայի վերանորոգում",
+        "ru": "Ремонт автоэлектрики"
+      }
+    }
+  ],
+  "praise": [
+    {
+      "hy": "Աշխատում են կոկիկ",
+      "ru": "Работают аккуратно"
+    },
+    {
+      "hy": "Մանրամասն բացատրում են և թույլ են տալիս հետևել վերանորոգմանը",
+      "ru": "Подробно объясняют и дают посмотреть на ремонт"
+    },
+    {
+      "hy": "Գտնում և վերացնում են էլեկտրիկայի անսարքությունները",
+      "ru": "Находят и устраняют неисправности электрики"
+    }
+  ],
+  "rating": {
+    "value": 5,
+    "count": 33,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/"
+  },
+  "photos": [],
+  "theme": "volt",
+  "car": "#3a3a40",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/",
+    "hours": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/",
+    "services": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/",
+    "praise": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/",
+    "rating": "https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/"
+  }
+}

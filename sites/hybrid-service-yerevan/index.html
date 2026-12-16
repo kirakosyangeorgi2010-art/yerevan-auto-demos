@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="hy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Hybrid Service Yerevan</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wdth,wght@62.5..100,400..900&amp;family=Noto+Sans+Armenian:wdth,wght@62.5..100,400..900&amp;display=swap">
+<style>:root{--bg:#07080d;--panel:#10131c;--text:#eef3fa;--dim:#98a6bd;--line:#252b3a;--pad:20px}
+body{--neon:#22e4ff}
+body.red{--neon:#ff3355}
+body.volt{--neon:#c6ff2e}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.55 "Noto Sans","Noto Sans Armenian","Segoe UI",sans-serif;padding-bottom:67px;overflow-x:hidden}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--neon);outline-offset:4px}
+h1,h2,.big{font-stretch:62.5%;font-weight:900;line-height:.98;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(2rem,8.4vw,5.2rem);overflow-wrap:anywhere}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.notice{position:relative;z-index:3;background:#000;color:var(--dim);font-size:13px;line-height:1.4;padding:8px var(--pad);text-align:center;border-bottom:1px solid var(--line)}
+.notice b{color:var(--neon)}
+/* скошенный угол: общая форма кнопок, ценников и панелей */
+.call,.plate,.light,.bar a{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+
+/* первый экран: гараж */
+.hero{position:relative;overflow:hidden;min-height:calc(100svh - 140px);display:flex;flex-direction:column;
+  background:radial-gradient(90% 40% at 60% 82%,color-mix(in srgb,var(--neon) 16%,transparent),transparent),linear-gradient(#0d111c 0,#090b12 70%,#030406 70.2%,#0b0e16 100%)}
+.hex{position:absolute;top:0;left:0;width:100%;height:300px;opacity:.55;-webkit-mask:linear-gradient(#000 35%,transparent);mask:linear-gradient(#000 35%,transparent);animation:on 1.4s both}
+.hero.high .hex{opacity:1}
+.top,.say{position:relative;z-index:2;width:100%}
+.say{padding-top:60px;padding-bottom:58vw;pointer-events:none}
+.say a{pointer-events:auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px}
+.name,.lang{background:#07080de6;padding:4px 10px}
+.name{font-weight:800;line-height:1.25}
+.lang{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:5px;white-space:nowrap}
+h1{font-size:min(var(--fit),8.4rem);text-shadow:0 0 34px #000}
+.lead{margin-top:16px;max-width:30em;font-size:1.1rem;line-height:1.5;color:#c3cede}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:22px}
+.call{display:inline-block;padding:12px 26px 15px;background:var(--neon);color:#05060a;text-decoration:none}
+.call span{display:block;font-weight:700;line-height:1.35}
+.call .big{font-size:clamp(2.1rem,9.5vw,3.1rem);white-space:nowrap}
+.call:hover{filter:brightness(1.12)}
+.state{font-weight:700}
+.state::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:9px;background:#66728a}
+.state.on::before{background:#4ade80;box-shadow:0 0 12px #4ade80}
+.ride{position:absolute;z-index:1;left:50%;bottom:2.5vw;width:min(680px,108vw);transform:translateX(-50%);-webkit-tap-highlight-color:transparent}
+.car{display:block;width:100%;overflow:visible}
+.lamps,.glow{animation:on 1.5s .4s both}
+.roof,.flame{opacity:0}
+.high .roof,.high .flame{opacity:1}
+.high .flame{transform-origin:70px 244px;animation:flame .12s infinite alternate}
+.high .body{animation:shake .09s infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center}
+.high .spin{animation:spin .35s linear infinite}
+@keyframes on{0%,18%,26%,44%{opacity:0}19%,25%{opacity:.8}45%{opacity:1}52%{opacity:.3}60%,100%{}}
+@keyframes flame{to{transform:scaleX(1.45)}}
+@keyframes shake{to{transform:translateY(2.5px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* приборная панель */
+.dash{padding:70px 0 76px;border-top:2px solid var(--neon)}
+.dash p.sub{margin-top:12px;font-size:1.1rem;color:var(--dim);max-width:34em}
+.cluster{margin-top:28px;background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:18px}
+.dials{display:none}
+.gauge{display:block;width:100%}
+.needle{transform-origin:100px 100px;transform:rotate(var(--a));transition:transform .9s cubic-bezier(.3,1.5,.5,1)}
+.screen{min-height:228px;padding:14px 8px 10px}
+.screen h3{font-stretch:75%;font-weight:800;font-size:1.9rem;line-height:1.1;color:var(--tone)}
+.screen p{margin-top:10px;font-size:1.06rem;max-width:30em}
+.screen a{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;color:var(--neon);text-underline-offset:5px}
+.lights{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.light{aspect-ratio:1.15;display:grid;place-items:center;color:#55627a;background:#080a11}
+.light svg{width:min(56px,60%);fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.light:hover{color:#97a6c0}
+.light[aria-pressed=true]{color:var(--tone);background:color-mix(in srgb,var(--tone) 18%,#080a11)}
+.light[aria-pressed=true] svg{filter:drop-shadow(0 0 8px var(--tone))}
+
+/* услуги и цены */
+.services{padding:40px 0 76px}
+.services ul{list-style:none;padding:0;margin-top:28px}
+.services li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;padding:22px 0;border-top:1px solid var(--line);transition:border-color .2s}
+.services li:hover{border-color:var(--neon)}
+.services strong{display:block;font-stretch:65%;font-weight:800;text-transform:uppercase;font-size:clamp(1.7rem,6.6vw,3.1rem);line-height:1.06}
+.services li p{margin-top:6px;color:var(--dim)}
+.services li>div{flex:1 1 320px}
+.plate{display:inline-flex;text-decoration:none;white-space:nowrap;background:var(--panel);color:var(--neon)}
+.plate .big{font-size:1.9rem;padding:10px 20px 12px;text-transform:none}
+
+/* отзывы */
+.praise{background:var(--panel);padding:70px 0}
+.praise .cols{display:grid;gap:30px;margin-top:28px}
+.praise ul{list-style:none;padding:0;display:grid;gap:22px}
+.praise li{font-stretch:75%;font-weight:700;font-size:clamp(1.5rem,5.6vw,2.4rem);line-height:1.15;border-left:4px solid var(--neon);padding-left:16px}
+.rate{max-width:310px;text-align:center;color:var(--dim)}
+.rate .needle{transition:none}
+.photos{display:grid;gap:18px;margin-top:26px}
+.photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.photos figcaption{font-size:14px;margin-top:6px}
+.shots{background:var(--panel);padding:0 0 72px}
+
+/* контакты */
+.contact{padding:80px 0 72px;border-bottom:1px solid var(--line);background:radial-gradient(70% 60% at 30% 40%,color-mix(in srgb,var(--neon) 13%,transparent),transparent)}
+.contact .plate{margin-top:26px;background:var(--neon);color:#05060a;max-width:100%}
+.contact .plate .big{font-size:clamp(2.2rem,11vw,7.4rem);padding:14px clamp(14px,3vw,38px) 18px;white-space:nowrap}
+.links{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:16px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:1.1rem;text-underline-offset:5px}
+.contact .cols{display:grid;gap:30px;margin-top:36px}
+.contact h3{font-size:1rem;font-weight:600;color:var(--dim)}
+.contact .cols p,.contact table{font-size:1.25rem}
+.contact table{border-collapse:collapse;font-variant-numeric:tabular-nums}
+.contact td{padding:2px 24px 2px 0}
+footer{color:var(--dim);font-size:14px;padding:20px 0}
+
+.bar{position:fixed;z-index:5;inset:auto 0 0;display:flex;background:#000;padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:8px}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:51px;font-weight:700;text-decoration:none;background:#1a1f2b}
+.bar a:first-child{flex:1.6;background:var(--neon);color:#05060a}
+
+@media(min-width:900px){
+  :root{--pad:40px}
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hero{min-height:max(660px,min(calc(100svh - 34px),960px))}
+  .hex{height:380px}
+  .top{padding-top:20px}
+  .say{padding-top:clamp(50px,9vh,110px);padding-bottom:110px}
+  h1{font-size:min(var(--fit),8.4rem,9vw);max-width:58vw}
+  .lead{font-size:1.2rem;max-width:min(30em,42vw)}
+  .ride{left:auto;right:max(16px,calc(50vw - 660px));bottom:5%;width:min(52vw,760px);transform:none}
+  .dash,.praise{padding-top:110px;padding-bottom:110px}
+  .services{padding:60px 0 110px}
+  .contact{padding-top:120px;padding-bottom:120px}
+  .cluster{border-radius:60px;padding:34px 44px 38px;margin-top:40px}
+  .dials{display:contents}
+  .face{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:34px;align-items:center}
+  .screen{min-height:270px;padding:10px 0}
+  .screen h3{font-size:2.5rem}
+  .lights{grid-template-columns:repeat(6,1fr);gap:14px;margin-top:18px}
+  .light{aspect-ratio:1.7}
+  .services li{flex-wrap:nowrap}
+  .plate .big{font-size:2.3rem}
+  .praise .cols{grid-template-columns:310px 1fr;gap:80px;align-items:center}
+  .contact .cols{grid-template-columns:repeat(2,minmax(0,360px));gap:60px}
+  .photos{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hex,.lamps,.glow,.high .body,.high .flame,.high .spin{animation:none}.needle{transition:none}}
+/* узкое окно и низкие экраны: машина должна помещаться на первом экране */
+@media(max-width:899px){
+  h1{font-size:min(var(--fit),8.4rem,9svh)}
+  .say{padding-top:clamp(16px,4svh,60px);padding-bottom:min(48vw,30svh)}
+  .ride{width:min(108vw,64svh,680px);bottom:1svh}
+}
+</style></head><body class="volt" style="--car:#3a3a40">
+<p class="notice">Ցուցադրական օրինակ է, ոչ պաշտոնական կայք։ Կհեռացնենք առաջին իսկ խնդրանքով։</p>
+<main><section class="hero" id="hero"><svg class="hex" viewBox="0 0 1500 330" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="none" stroke-linejoin="round"><path d="M-34 74L-63 125L-122 125L-152 74L-123 23L-63 23ZM-34 181L-63 232L-122 232L-152 181L-123 130L-63 130ZM-34 288L-63 340L-122 340L-152 288L-123 237L-63 237ZM59 127L30 178L-29 178L-59 127L-30 76L30 76ZM59 235L30 286L-29 286L-59 235L-30 184L30 184ZM152 74L122 125L64 125L34 74L63 23L122 23ZM152 181L122 232L64 232L34 181L63 130L122 130ZM152 288L122 340L64 340L34 288L63 237L122 237ZM245 20L216 71L156 71L127 20L156 -31L216 -31ZM245 127L216 178L156 178L127 127L156 76L216 76ZM245 235L216 286L156 286L127 235L156 184L216 184ZM338 74L308 125L250 125L220 74L249 23L308 23ZM338 181L308 232L250 232L220 181L249 130L308 130ZM338 288L308 340L250 340L220 288L249 237L308 237ZM431 20L402 71L342 71L313 20L342 -31L402 -31ZM431 127L402 178L342 178L313 127L342 76L402 76ZM431 235L402 286L342 286L313 235L342 184L402 184ZM524 74L494 125L436 125L406 74L436 23L494 23ZM524 181L494 232L436 232L406 181L436 130L494 130ZM524 288L494 340L436 340L406 288L436 237L494 237ZM617 20L588 71L528 71L499 20L528 -31L588 -31ZM617 127L588 178L528 178L499 127L528 76L588 76ZM617 235L588 286L528 286L499 235L528 184L588 184ZM710 74L680 125L622 125L592 74L622 23L680 23ZM710 181L680 232L622 232L592 181L622 130L680 130ZM803 20L774 71L714 71L685 20L714 -31L774 -31ZM803 127L774 178L714 178L685 127L714 76L774 76ZM803 235L774 286L714 286L685 235L714 184L774 184ZM896 74L866 125L808 125L778 74L808 23L866 23ZM896 288L866 340L808 340L778 288L808 237L866 237ZM989 20L960 71L900 71L871 20L900 -31L960 -31ZM989 127L960 178L900 178L871 127L900 76L960 76ZM989 235L960 286L900 286L871 235L900 184L960 184ZM1082 181L1052 232L994 232L964 181L994 130L1052 130ZM1082 288L1052 340L994 340L964 288L994 237L1052 237ZM1175 20L1146 71L1086 71L1057 20L1086 -31L1146 -31ZM1175 127L1146 178L1086 178L1057 127L1086 76L1146 76ZM1175 235L1146 286L1086 286L1057 235L1086 184L1146 184ZM1268 74L1238 125L1180 125L1150 74L1180 23L1238 23ZM1268 181L1238 232L1180 232L1150 181L1180 130L1238 130ZM1268 288L1238 340L1180 340L1150 288L1180 237L1238 237ZM1361 20L1332 71L1272 71L1243 20L1272 -31L1332 -31ZM1361 127L1332 178L1272 178L1243 127L1272 76L1332 76ZM1361 235L1332 286L1272 286L1243 235L1272 184L1332 184ZM1454 74L1424 125L1366 125L1336 74L1366 23L1424 23ZM1454 181L1424 232L1366 232L1336 181L1366 130L1424 130ZM1454 288L1424 340L1366 340L1336 288L1366 237L1424 237ZM1547 20L1518 71L1458 71L1429 20L1458 -31L1518 -31ZM1547 127L1518 178L1458 178L1429 127L1458 76L1518 76ZM1547 235L1518 286L1458 286L1429 235L1458 184L1518 184ZM1640 74L1610 125L1552 125L1522 74L1552 23L1610 23ZM1640 181L1610 232L1552 232L1522 181L1552 130L1610 130ZM1640 288L1610 340L1552 340L1522 288L1552 237L1610 237Z" stroke="var(--neon)" stroke-width="12" opacity=".16"/><path d="M-34 74L-63 125L-122 125L-152 74L-123 23L-63 23ZM-34 181L-63 232L-122 232L-152 181L-123 130L-63 130ZM-34 288L-63 340L-122 340L-152 288L-123 237L-63 237ZM59 127L30 178L-29 178L-59 127L-30 76L30 76ZM59 235L30 286L-29 286L-59 235L-30 184L30 184ZM152 74L122 125L64 125L34 74L63 23L122 23ZM152 181L122 232L64 232L34 181L63 130L122 130ZM152 288L122 340L64 340L34 288L63 237L122 237ZM245 20L216 71L156 71L127 20L156 -31L216 -31ZM245 127L216 178L156 178L127 127L156 76L216 76ZM245 235L216 286L156 286L127 235L156 184L216 184ZM338 74L308 125L250 125L220 74L249 23L308 23ZM338 181L308 232L250 232L220 181L249 130L308 130ZM338 288L308 340L250 340L220 288L249 237L308 237ZM431 20L402 71L342 71L313 20L342 -31L402 -31ZM431 127L402 178L342 178L313 127L342 76L402 76ZM431 235L402 286L342 286L313 235L342 184L402 184ZM524 74L494 125L436 125L406 74L436 23L494 23ZM524 181L494 232L436 232L406 181L436 130L494 130ZM524 288L494 340L436 340L406 288L436 237L494 237ZM617 20L588 71L528 71L499 20L528 -31L588 -31ZM617 127L588 178L528 178L499 127L528 76L588 76ZM617 235L588 286L528 286L499 235L528 184L588 184ZM710 74L680 125L622 125L592 74L622 23L680 23ZM710 181L680 232L622 232L592 181L622 130L680 130ZM803 20L774 71L714 71L685 20L714 -31L774 -31ZM803 127L774 178L714 178L685 127L714 76L774 76ZM803 235L774 286L714 286L685 235L714 184L774 184ZM896 74L866 125L808 125L778 74L808 23L866 23ZM896 288L866 340L808 340L778 288L808 237L866 237ZM989 20L960 71L900 71L871 20L900 -31L960 -31ZM989 127L960 178L900 178L871 127L900 76L960 76ZM989 235L960 286L900 286L871 235L900 184L960 184ZM1082 181L1052 232L994 232L964 181L994 130L1052 130ZM1082 288L1052 340L994 340L964 288L994 237L1052 237ZM1175 20L1146 71L1086 71L1057 20L1086 -31L1146 -31ZM1175 127L1146 178L1086 178L1057 127L1086 76L1146 76ZM1175 235L1146 286L1086 286L1057 235L1086 184L1146 184ZM1268 74L1238 125L1180 125L1150 74L1180 23L1238 23ZM1268 181L1238 232L1180 232L1150 181L1180 130L1238 130ZM1268 288L1238 340L1180 340L1150 288L1180 237L1238 237ZM1361 20L1332 71L1272 71L1243 20L1272 -31L1332 -31ZM1361 127L1332 178L1272 178L1243 127L1272 76L1332 76ZM1361 235L1332 286L1272 286L1243 235L1272 184L1332 184ZM1454 74L1424 125L1366 125L1336 74L1366 23L1424 23ZM1454 181L1424 232L1366 232L1336 181L1366 130L1424 130ZM1454 288L1424 340L1366 340L1336 288L1366 237L1424 237ZM1547 20L1518 71L1458 71L1429 20L1458 -31L1518 -31ZM1547 127L1518 178L1458 178L1429 127L1458 76L1518 76ZM1547 235L1518 286L1458 286L1429 235L1458 184L1518 184ZM1640 74L1610 125L1552 125L1522 74L1552 23L1610 23ZM1640 181L1610 232L1552 232L1522 181L1552 130L1610 130ZM1640 288L1610 340L1552 340L1522 288L1552 237L1610 237Z" stroke="#e8fbff" stroke-width="3"/></g></svg>
+<header class="top wrap"><span class="name">Hybrid Service Yerevan</span><a class="lang" href="ru.html" lang="ru">Русский</a></header><div class="say wrap"><h1 style="--fit:9.7vw">Ավտոէլեկտրիկ Դավթաշենում</h1>
+<p class="lead">Ավտոսերվիս և ավտոէլեկտրիկայի վերանորոգում Դավթաշենում։</p>
+<div class="act"><a class="call" href="tel:+37499577770"><span>Զանգահարել</span><span class="big">+374 99 577770</span></a><span class=state id=state hidden></span></div></div><button class="ride" id="ride" type="button" aria-pressed="false" aria-label="Գազ տալ" title="Գազ տալ"><svg class="car" viewBox="0 0 800 340" aria-hidden="true">
+<defs>
+<linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".22" stop-color="#fff" stop-opacity=".05"/><stop offset=".55" stop-color="#000" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eaffff" stop-opacity=".8"/><stop offset="1" stop-color="#eaffff" stop-opacity="0"/></linearGradient>
+<radialGradient id="under"><stop offset="0" stop-color="var(--neon)" stop-opacity=".95"/><stop offset="1" stop-color="var(--neon)" stop-opacity="0"/></radialGradient>
+<path id="body" d="M58 236Q52 196 74 176L96 166Q170 150 232 146Q292 92 372 82Q452 76 508 112L562 150Q668 160 732 188Q756 200 754 232L742 252H682A70 70 0 0 0 546 252H266A70 70 0 0 0 130 252H72Z"/>
+<g id="wheel"><circle r="60" fill="#05060a"/><circle r="44" fill="#151a24" stroke="#c9d3e2" stroke-width="4"/><g class="spin" stroke="#c9d3e2" stroke-width="7" stroke-linecap="round"><path d="M0-40V40M-38-12L38 12M-24 32L24-32M-38 12L38-12M-24-32L24 32"/></g><circle r="27" fill="none" stroke="var(--neon)" stroke-width="3" opacity=".8"/><circle r="10" fill="#c9d3e2"/></g>
+</defs>
+<ellipse class="glow" cx="406" cy="306" rx="380" ry="34" fill="url(#under)"/>
+<g class="lamps"><path d="M742 204L800 176V292L742 222Z" fill="url(#beam)"/></g>
+<g class="roof"><path d="M740 200L800 120V320L740 228Z" fill="url(#beam)"/></g>
+<g class="body">
+<path d="M60 150L132 142L140 162L96 168L88 158L64 160Z" fill="#0b0e15"/>
+<use href="#body" fill="var(--car)"/><use href="#body" fill="url(#paint)"/>
+<path d="M254 146Q308 100 374 93Q444 88 494 118L536 148Z" fill="#070a12"/>
+<path d="M270 140Q318 104 372 100L352 140Z" fill="#fff" opacity=".13"/>
+<path d="M404 92L394 148" stroke="var(--car)" stroke-width="9"/>
+<path d="M90 188Q300 170 520 178T730 204" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.500"/>
+<path d="M248 156L262 240H500L524 156" fill="none" stroke="#000" stroke-opacity=".5" stroke-width="2.500"/>
+<path d="M430 176h34" stroke="#05060a" stroke-width="6" stroke-linecap="round"/>
+<path d="M272 236H540L532 252H280Z" fill="#05060a"/>
+<path d="M290 243H522" stroke="var(--neon)" stroke-width="4" stroke-linecap="round"/>
+<g class="lamps"><path d="M690 180L744 200L740 214L696 200Z" fill="#f2ffff"/><path d="M64 180L106 176L104 190L62 196Z" fill="#ff2a4d"/></g>
+<path d="M712 232L752 230L744 250H718Z" fill="#05060a"/>
+</g>
+<g class="flame"><path d="M70 238L4 228L34 240L0 246L36 248L14 260L70 250Z" fill="var(--neon)"/><path d="M70 240L32 240L44 244L28 248L70 248Z" fill="#fff"/></g>
+<use href="#wheel" x="198" y="252"/><use href="#wheel" x="614" y="252"/>
+</svg>
+</button></section>
+<section class="dash"><div class="wrap"><h2>Ի՞նչ է վառվել վահանակին</h2><p class="sub">Սեղմեք նույն նշանը, որը տեսնում եք մեքենայում։</p><div class="cluster"><div class="face"><div class="dials"><svg class="gauge" viewBox="0 0 200 178" aria-hidden="true"><path d="M32.5 139.0L22.1 145.0" stroke="#eef3fa" stroke-width="3"/><text x="44.6" y="137.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">0</text><path d="M23.3 134.2L17.8 136.6" stroke="#4a566d" stroke-width="1.5"/><path d="M20.1 126.0L14.4 127.8" stroke="#4a566d" stroke-width="1.5"/><path d="M17.8 117.5L12.0 118.7" stroke="#4a566d" stroke-width="1.5"/><path d="M16.5 108.8L10.5 109.4" stroke="#4a566d" stroke-width="1.5"/><path d="M22.0 100.0L10.0 100.0" stroke="#eef3fa" stroke-width="3"/><text x="36.0" y="105.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">1</text><path d="M16.5 91.2L10.5 90.6" stroke="#4a566d" stroke-width="1.5"/><path d="M17.8 82.5L12.0 81.3" stroke="#4a566d" stroke-width="1.5"/><path d="M20.1 74.0L14.4 72.2" stroke="#4a566d" stroke-width="1.5"/><path d="M23.3 65.8L17.8 63.4" stroke="#4a566d" stroke-width="1.5"/><path d="M32.5 61.0L22.1 55.0" stroke="#eef3fa" stroke-width="3"/><text x="44.6" y="73.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">2</text><path d="M32.0 50.6L27.2 47.1" stroke="#4a566d" stroke-width="1.5"/><path d="M37.6 43.8L33.1 39.8" stroke="#4a566d" stroke-width="1.5"/><path d="M43.8 37.6L39.8 33.1" stroke="#4a566d" stroke-width="1.5"/><path d="M50.6 32.0L47.1 27.2" stroke="#4a566d" stroke-width="1.5"/><path d="M61.0 32.5L55.0 22.1" stroke="#eef3fa" stroke-width="3"/><text x="68.0" y="50.1" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">3</text><path d="M65.8 23.3L63.4 17.8" stroke="#4a566d" stroke-width="1.5"/><path d="M74.0 20.1L72.2 14.4" stroke="#4a566d" stroke-width="1.5"/><path d="M82.5 17.8L81.3 12.0" stroke="#4a566d" stroke-width="1.5"/><path d="M91.2 16.5L90.6 10.5" stroke="#4a566d" stroke-width="1.5"/><path d="M100.0 22.0L100.0 10.0" stroke="#eef3fa" stroke-width="3"/><text x="100.0" y="41.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">4</text><path d="M108.8 16.5L109.4 10.5" stroke="#4a566d" stroke-width="1.5"/><path d="M117.5 17.8L118.7 12.0" stroke="#4a566d" stroke-width="1.5"/><path d="M126.0 20.1L127.8 14.4" stroke="#4a566d" stroke-width="1.5"/><path d="M134.2 23.3L136.6 17.8" stroke="#4a566d" stroke-width="1.5"/><path d="M139.0 32.5L145.0 22.1" stroke="#eef3fa" stroke-width="3"/><text x="132.0" y="50.1" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">5</text><path d="M149.4 32.0L152.9 27.2" stroke="#4a566d" stroke-width="1.5"/><path d="M156.2 37.6L160.2 33.1" stroke="#4a566d" stroke-width="1.5"/><path d="M162.4 43.8L166.9 39.8" stroke="#4a566d" stroke-width="1.5"/><path d="M168.0 50.6L172.8 47.1" stroke="#4a566d" stroke-width="1.5"/><path d="M167.5 61.0L177.9 55.0" stroke="#eef3fa" stroke-width="3"/><text x="155.4" y="73.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">6</text><path d="M176.7 65.8L182.2 63.4" stroke="#4a566d" stroke-width="1.5"/><path d="M179.9 74.0L185.6 72.2" stroke="#4a566d" stroke-width="1.5"/><path d="M182.2 82.5L188.0 81.3" stroke="#4a566d" stroke-width="1.5"/><path d="M183.5 91.2L189.5 90.6" stroke="#4a566d" stroke-width="1.5"/><path d="M178.0 100.0L190.0 100.0" stroke="#eef3fa" stroke-width="3"/><text x="164.0" y="105.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">7</text><path d="M183.5 108.8L189.5 109.4" stroke="#4a566d" stroke-width="1.5"/><path d="M182.2 117.5L188.0 118.7" stroke="#4a566d" stroke-width="1.5"/><path d="M179.9 126.0L185.6 127.8" stroke="#4a566d" stroke-width="1.5"/><path d="M176.7 134.2L182.2 136.6" stroke="#4a566d" stroke-width="1.5"/><path d="M167.5 139.0L177.9 145.0" stroke="#eef3fa" stroke-width="3"/><text x="155.4" y="137.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">8</text><text x="100" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#4a566d">x1000</text><g class="needle" data-g=rpm style="--a:-90.0deg"><path d="M96 114L99 47H101L104 114Z" fill="#ff3d57"/></g><circle cx="100" cy="100" r="10" fill="#eef3fa"/></svg></div><div class="screen" id="screen" aria-live="polite" style="--tone:#ff5a4f"><h3>Մարտկոցը չի լիցքավորվում</h3><p>Հաճախ պատճառը գեներատորն է կամ փոկը։ Մեքենան կարող է շուտով անջատվել։</p><a href="tel:+37499577770">Զանգահարել և հարցնել</a></div><div class="dials"><svg class="gauge" viewBox="0 0 200 178" aria-hidden="true"><path d="M32.5 139.0L22.1 145.0" stroke="#eef3fa" stroke-width="3"/><text x="44.6" y="137.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">8</text><path d="M20.1 126.0L14.4 127.8" stroke="#4a566d" stroke-width="1.5"/><path d="M16.5 108.8L10.5 109.4" stroke="#4a566d" stroke-width="1.5"/><path d="M16.5 91.2L10.5 90.6" stroke="#4a566d" stroke-width="1.5"/><path d="M20.1 74.0L14.4 72.2" stroke="#4a566d" stroke-width="1.5"/><path d="M32.5 61.0L22.1 55.0" stroke="#eef3fa" stroke-width="3"/><text x="44.6" y="73.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">10</text><path d="M37.6 43.8L33.1 39.8" stroke="#4a566d" stroke-width="1.5"/><path d="M50.6 32.0L47.1 27.2" stroke="#4a566d" stroke-width="1.5"/><path d="M65.8 23.3L63.4 17.8" stroke="#4a566d" stroke-width="1.5"/><path d="M82.5 17.8L81.3 12.0" stroke="#4a566d" stroke-width="1.5"/><path d="M100.0 22.0L100.0 10.0" stroke="#eef3fa" stroke-width="3"/><text x="100.0" y="41.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">12</text><path d="M117.5 17.8L118.7 12.0" stroke="#4a566d" stroke-width="1.5"/><path d="M134.2 23.3L136.6 17.8" stroke="#4a566d" stroke-width="1.5"/><path d="M149.4 32.0L152.9 27.2" stroke="#4a566d" stroke-width="1.5"/><path d="M162.4 43.8L166.9 39.8" stroke="#4a566d" stroke-width="1.5"/><path d="M167.5 61.0L177.9 55.0" stroke="#eef3fa" stroke-width="3"/><text x="155.4" y="73.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">14</text><path d="M179.9 74.0L185.6 72.2" stroke="#4a566d" stroke-width="1.5"/><path d="M183.5 91.2L189.5 90.6" stroke="#4a566d" stroke-width="1.5"/><path d="M183.5 108.8L189.5 109.4" stroke="#4a566d" stroke-width="1.5"/><path d="M179.9 126.0L185.6 127.8" stroke="#4a566d" stroke-width="1.5"/><path d="M167.5 139.0L177.9 145.0" stroke="#eef3fa" stroke-width="3"/><text x="155.4" y="137.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">16</text><text x="100" y="152" text-anchor="middle" font-size="14" font-weight="800" fill="#4a566d">V</text><g class="needle" data-g=volt style="--a:-24.0deg"><path d="M96 114L99 47H101L104 114Z" fill="#ff3d57"/></g><circle cx="100" cy="100" r="10" fill="#eef3fa"/></svg></div></div><div class="lights"><button class="light" type="button" style="--tone:#ff5a4f" aria-pressed="true" aria-label="Մարտկոցը չի լիցքավորվում"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="16" width="34" height="23" rx="3"/><path d="M13 16v-5h6v5M29 16v-5h6v5M13 27h7M28 27h7M31.500 23.500v7"/></svg></button><button class="light" type="button" style="--tone:#ffb02e" aria-pressed="false" aria-label="Check engine"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 18h6v-4h12v4h5l4 5v4h4v-6M40 27v9h-5l-4 4H18l-5-6v-7H6M6 21v12M13 18v9M25 14v-4M19 10h12"/></svg></button><button class="light" type="button" style="--tone:#ff5a4f" aria-pressed="false" aria-label="Յուղի ճնշումը ցածր է"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 22h20l12-6-9 18H14V22M18 22v-5M13 17h10M14 27l-9-5"/><path d="M43 24c3 4 3 6 0 6s-3-2 0-6"/></svg></button><button class="light" type="button" style="--tone:#ff5a4f" aria-pressed="false" aria-label="Շարժիչը գերտաքացել է"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M21 28V9a3 3 0 0 1 6 0v19a6 6 0 1 1-6 0M27 13h7M27 20h7M5 35q4-4 8 0M35 35q4-4 8 0M5 42q5-4 10 0t9 0 10 0 9 0"/></svg></button><button class="light" type="button" style="--tone:#ffb02e" aria-pressed="false" aria-label="ABS-ի անսարքություն"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14"/><path d="M8 11a21 21 0 0 0 0 26M40 11a21 21 0 0 1 0 26"/><text x="24" y="28.500" text-anchor="middle" font-size="12" font-weight="800" fill="currentColor" stroke="none">ABS</text></svg></button><button class="light" type="button" style="--tone:#ffb02e" aria-pressed="false" aria-label="Լամպը չի վառվում"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 33c0-5-6-7-6-14a12 12 0 0 1 24 0c0 7-6 9-6 14ZM19 39h10M21 44h6M24 16v7M24 28v.1"/></svg></button></div></div></div></section>
+<section class="services"><div class="wrap"><h2>Ծառայություններ</h2><ul>
+<li><div><strong>Ավտոէլեկտրիկայի վերանորոգում</strong></div></li>
+</ul></div></section>
+<section class="praise"><div class="wrap"><h2>Ինչն են գնահատում հաճախորդները</h2><div class="cols">
+<div class="rate"><svg class="gauge" viewBox="0 0 200 178" aria-hidden="true"><path d="M32.5 139.0L22.1 145.0" stroke="#eef3fa" stroke-width="3"/><text x="44.6" y="137.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">0</text><path d="M21.3 129.3L15.6 131.4" stroke="#4a566d" stroke-width="1.5"/><path d="M17.5 115.7L11.6 116.9" stroke="#4a566d" stroke-width="1.5"/><path d="M16.0 101.8L10.0 101.9" stroke="#4a566d" stroke-width="1.5"/><path d="M16.9 87.7L11.0 86.9" stroke="#4a566d" stroke-width="1.5"/><path d="M25.8 75.9L14.4 72.2" stroke="#eef3fa" stroke-width="3"/><text x="39.1" y="85.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">1</text><path d="M25.6 61.1L20.2 58.3" stroke="#4a566d" stroke-width="1.5"/><path d="M33.1 49.2L28.3 45.6" stroke="#4a566d" stroke-width="1.5"/><path d="M42.5 38.8L38.4 34.4" stroke="#4a566d" stroke-width="1.5"/><path d="M53.5 30.0L50.2 25.0" stroke="#4a566d" stroke-width="1.5"/><path d="M68.3 28.7L63.4 17.8" stroke="#eef3fa" stroke-width="3"/><text x="74.0" y="47.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">2</text><path d="M79.1 18.6L77.6 12.8" stroke="#4a566d" stroke-width="1.5"/><path d="M93.0 16.3L92.5 10.3" stroke="#4a566d" stroke-width="1.5"/><path d="M107.0 16.3L107.5 10.3" stroke="#4a566d" stroke-width="1.5"/><path d="M120.9 18.6L122.4 12.8" stroke="#4a566d" stroke-width="1.5"/><path d="M131.7 28.7L136.6 17.8" stroke="#eef3fa" stroke-width="3"/><text x="126.0" y="47.0" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">3</text><path d="M146.5 30.0L149.8 25.0" stroke="#4a566d" stroke-width="1.5"/><path d="M157.5 38.8L161.6 34.4" stroke="#4a566d" stroke-width="1.5"/><path d="M166.9 49.2L171.7 45.6" stroke="#4a566d" stroke-width="1.5"/><path d="M174.4 61.1L179.8 58.3" stroke="#4a566d" stroke-width="1.5"/><path d="M174.2 75.9L185.6 72.2" stroke="#eef3fa" stroke-width="3"/><text x="160.9" y="85.7" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">4</text><path d="M183.1 87.7L189.0 86.9" stroke="#4a566d" stroke-width="1.5"/><path d="M184.0 101.8L190.0 101.9" stroke="#4a566d" stroke-width="1.5"/><path d="M182.5 115.7L188.4 116.9" stroke="#4a566d" stroke-width="1.5"/><path d="M178.7 129.3L184.4 131.4" stroke="#4a566d" stroke-width="1.5"/><path d="M167.5 139.0L177.9 145.0" stroke="#eef3fa" stroke-width="3"/><text x="155.4" y="137.5" text-anchor="middle" font-size="16" font-weight="700" fill="#eef3fa">5</text><text x="100" y="152" text-anchor="middle" font-size="26" font-weight="800" fill="#eef3fa">5</text><g class="needle"  style="--a:120.0deg"><path d="M96 114L99 47H101L104 114Z" fill="#ff3d57"/></g><circle cx="100" cy="100" r="10" fill="#eef3fa"/></svg><p>33 գնահատական. Աղբյուրը՝ <a href="https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/">Yandex Maps</a></p></div>
+<ul><li>Աշխատում են կոկիկ</li><li>Մանրամասն բացատրում են և թույլ են տալիս հետևել վերանորոգմանը</li><li>Գտնում և վերացնում են էլեկտրիկայի անսարքությունները</li></ul>
+</div></div></section>
+</main><section class="contact"><div class="wrap"><h2>Կապ</h2><a class="plate" href="tel:+37499577770" aria-label="Զանգահարել +374 99 577770"><span class="big">+374 99 577770</span></a><div class="links"><a href="https://yandex.com/maps/org/hybrid_service_yerevan/81929574538/">Ինչպես հասնել</a></div><div class=cols><div><h3>Հասցե</h3><p>Երևան, Դավթաշեն վարչական շրջան, Դավթաշեն 2-րդ թաղամաս, 15/5</p></div><div><h3>Աշխատանքային ժամեր</h3><table><tr><td>Երկ–Կիր</td><td>10:00–20:00</td></tr></table></div></div></div></section><footer><div class="wrap">Ցուցադրական օրինակ է, ոչ պաշտոնական կայք։ Կհեռացնենք առաջին իսկ խնդրանքով։</div></footer>
+<nav class="bar"><a href="tel:+37499577770">Զանգահարել</a></nav>
+<script>(function () {
+  var g = {"lamps": [["#ff5a4f", "Մարտկոցը չի լիցքավորվում", "Հաճախ պատճառը գեներատորն է կամ փոկը։ Մեքենան կարող է շուտով անջատվել։", -90.0, -24.0], ["#ffb02e", "Check engine", "Շարժիչի աշխատանքում սխալ կա։ Եթե նշանը թարթում է, ավելի լավ է կանգնել։ Պատճառը ցույց կտա ախտորոշումը։", -54.0, 60.0], ["#ff5a4f", "Յուղի ճնշումը ցածր է", "Կանգնեք և անջատեք շարժիչը։ Շարունակել ճանապարհը վտանգավոր է շարժիչի համար։", -120.0, 12.0], ["#ff5a4f", "Շարժիչը գերտաքացել է", "Կանգնեք և թողեք, որ շարժիչը սառչի։ Մի՛ բացեք ռադիատորի կափարիչը, քանի դեռ տաք է։", -120.0, 12.0], ["#ffb02e", "ABS-ի անսարքություն", "Սովորական արգելակները սովորաբար աշխատում են, բայց կտրուկ արգելակելիս անիվները կարող են կողպվել։ Վարեք զգույշ։", -72.0, 60.0], ["#ffb02e", "Լամպը չի վառվում", "Այրվել է լամպերից մեկը կամ կոնտակտի խնդիր կա։", -84.0, 54.0]], "h": [["10:00", "20:00"], ["10:00", "20:00"], ["10:00", "20:00"], ["10:00", "20:00"], ["10:00", "20:00"], ["10:00", "20:00"], ["10:00", "20:00"]], "k": [true, true, true, true, true, true, true], "o": "Այժմ բաց է, մինչև", "c": "Այժմ փակ է"}, $ = function (id) { return document.getElementById(id) };
+  // дальний свет по нажатию на машину
+  var ride = $("ride"), hero = $("hero");
+  ride.onclick = function () { ride.setAttribute("aria-pressed", hero.classList.toggle("high")) };
+  // лампы на приборной панели
+  var btns = [].slice.call(document.querySelectorAll(".light")), screen = $("screen");
+  btns.forEach(function (b, i) {
+    b.onclick = function () {
+      var l = g.lamps[i];
+      btns.forEach(function (x) { x.setAttribute("aria-pressed", x === b) });
+      screen.style.setProperty("--tone", l[0]);
+      screen.querySelector("h3").textContent = l[1];
+      screen.querySelector("p").textContent = l[2];
+      document.querySelector("[data-g=rpm]").style.setProperty("--a", l[3] + "deg");
+      document.querySelector("[data-g=volt]").style.setProperty("--a", l[4] + "deg");
+    };
+  });
+  // открыто или закрыто сейчас, по времени Еревана
+  var e = $("state"); if (!e) return;
+  var v = {};
+  new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Yerevan", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" })
+    .formatToParts(new Date()).forEach(function (x) { v[x.type] = x.value });
+  var i = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].indexOf(v.weekday);
+  if (!g.k[i]) return;
+  var now = v.hour + ":" + v.minute, h = g.h[i], end = "";
+  for (var k = 0; h && k < h.length; k += 2) if (now >= h[k] && now < h[k + 1]) end = h[k + 1];
+  var on = !!end;
+  e.textContent = on ? g.o + " " + end : g.c; e.classList.toggle("on", on); e.hidden = false;
+})();
+</script></body></html>

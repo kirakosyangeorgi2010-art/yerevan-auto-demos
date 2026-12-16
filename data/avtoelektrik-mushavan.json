@@ -1,0 +1,94 @@
+{
+  "name": {
+    "hy": "Ավտոէլեկտրիկ և ախտորոշում",
+    "ru": "Автоэлектрик и диагностика"
+  },
+  "headline": {
+    "hy": "Ավտոէլեկտրիկ և կոնդիցիոներներ",
+    "ru": "Автоэлектрик и кондиционеры"
+  },
+  "lead": {
+    "hy": "Ավտոէլեկտրիկա, ախտորոշում և ավտոկոնդիցիոների լիցքավորում Մուշավանում։",
+    "ru": "Автоэлектрика, диагностика и заправка автокондиционеров в Мушаване."
+  },
+  "phone": "+374 93 930206",
+  "address": {
+    "hy": "Երևան, Մուշավանի 4-րդ փողոց, 2/4",
+    "ru": "Ереван, 4-я улица Мушавана, 2/4"
+  },
+  "map_url": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/",
+  "hours": {
+    "mon": [
+      "09:00",
+      "18:00"
+    ],
+    "tue": [
+      "09:00",
+      "18:00"
+    ],
+    "wed": [
+      "09:00",
+      "18:00"
+    ],
+    "thu": [
+      "09:00",
+      "18:00"
+    ],
+    "fri": [
+      "09:00",
+      "18:00"
+    ],
+    "sat": [
+      "09:00",
+      "18:00"
+    ],
+    "sun": null
+  },
+  "services": [
+    {
+      "name": {
+        "hy": "Համակարգչային ախտորոշում",
+        "ru": "Компьютерная диагностика"
+      }
+    },
+    {
+      "name": {
+        "hy": "Ավտոէլեկտրիկայի վերանորոգում",
+        "ru": "Ремонт автоэлектрики"
+      }
+    },
+    {
+      "name": {
+        "hy": "Օդորակիչի լիցքավորում և վերանորոգում",
+        "ru": "Заправка и ремонт кондиционера"
+      }
+    }
+  ],
+  "praise": [
+    {
+      "hy": "Գրագետ մոտեցում կոնդիցիոների խնդրին և լավ սարքավորումներ",
+      "ru": "Грамотно разбираются с кондиционером, хорошее оборудование"
+    },
+    {
+      "hy": "Գովում են էլեկտրիկի աշխատանքը",
+      "ru": "Хвалят работу электрика"
+    }
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 25,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/"
+  },
+  "photos": [],
+  "theme": "volt",
+  "car": "#d9dde5",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/",
+    "hours": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/",
+    "services": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/",
+    "praise": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/",
+    "rating": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/"
+  }
+}

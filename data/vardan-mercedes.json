@@ -1,0 +1,77 @@
+{
+  "name": {
+    "hy": "Vardan Mercedes",
+    "ru": "Vardan Mercedes"
+  },
+  "headline": {
+    "hy": "Mercedes-ի ավտոէլեկտրիկ",
+    "ru": "Автоэлектрик по Mercedes"
+  },
+  "lead": {
+    "hy": "Mercedes-Benz մեքենաների ավտոէլեկտրիկայի վերանորոգում Ջրաշենի 1-ին փողոցում։",
+    "ru": "Ремонт автоэлектрики Mercedes-Benz на 1-й улице Джрашена."
+  },
+  "phone": "+374 96 228666",
+  "address": {
+    "hy": "Երևան, Ջրաշենի 1-ին փողոց, 118",
+    "ru": "Ереван, 1-я улица Джрашена, 118"
+  },
+  "map_url": "https://yandex.com/maps/org/vardan_mercedes/243163310263/",
+  "hours": {
+    "mon": [
+      "11:00",
+      "21:00"
+    ],
+    "tue": [
+      "11:00",
+      "21:00"
+    ],
+    "wed": [
+      "11:00",
+      "21:00"
+    ],
+    "thu": [
+      "11:00",
+      "21:00"
+    ],
+    "fri": [
+      "11:00",
+      "21:00"
+    ],
+    "sat": null,
+    "sun": null
+  },
+  "services": [
+    {
+      "name": {
+        "hy": "Ավտոէլեկտրիկայի վերանորոգում",
+        "ru": "Ремонт автоэлектрики"
+      }
+    }
+  ],
+  "praise": [
+    {
+      "hy": "Mercedes-ի շատ լավ մասնագետ",
+      "ru": "Отличный мастер по Mercedes"
+    }
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 10,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/vardan_mercedes/243163310263/"
+  },
+  "photos": [],
+  "theme": "volt",
+  "car": "#1f4f8f",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/vardan_mercedes/243163310263/",
+    "hours": "https://yandex.com/maps/org/vardan_mercedes/243163310263/",
+    "services": "https://yandex.com/maps/org/vardan_mercedes/243163310263/",
+    "praise": "https://yandex.com/maps/org/vardan_mercedes/243163310263/",
+    "rating": "https://yandex.com/maps/org/vardan_mercedes/243163310263/"
+  },
+  "whatsapp": "+37493228666",
+  "viber": "+37496228666"
+}

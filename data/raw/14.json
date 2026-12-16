@@ -1,0 +1,1803 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 20,
+ "analyticsId": "45",
+ "title": "Автосервис",
+ "description": "ул. Айвазовского, 35/1",
+ "address": "ул. Айвазовского, 35/1",
+ "coordinates": [
+  44.531452,
+  40.136735
+ ],
+ "displayCoordinates": [
+  44.531452,
+  40.136735
+ ],
+ "bounds": [
+  [
+   44.527324,
+   40.133625
+  ],
+  [
+   44.535534,
+   40.139927
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=210879562319",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MjEwODc5NTYyMzE5",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "210879562319",
+ "metro": [
+  {
+   "id": "1543190466",
+   "name": "Сасунци Давид",
+   "distance": "3,9 км",
+   "distanceValue": 3857.27,
+   "coordinates": [
+    44.508648677,
+    40.155118813
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568162342",
+   "name": "Горцаранаин",
+   "distance": "4,8 км",
+   "distanceValue": 4846.52,
+   "coordinates": [
+    44.497719994,
+    40.140565525
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568161582",
+   "name": "Зоравар Андраник",
+   "distance": "4,9 км",
+   "distanceValue": 4914.16,
+   "coordinates": [
+    44.513350681,
+    40.171751804
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "1920393981",
+   "name": "Улица Ованеса Айвазовского, 35",
+   "distance": "58 м",
+   "distanceValue": 58.6902,
+   "coordinates": [
+    44.531868966,
+    40.137052793
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4052606928",
+   "name": "Улица Аванесова",
+   "distance": "510 м",
+   "distanceValue": 511.84,
+   "coordinates": [
+    44.527082441,
+    40.134106934
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1739553491",
+   "name": "Площадь Эребуни",
+   "distance": "560 м",
+   "distanceValue": 557.775,
+   "coordinates": [
+    44.533042767,
+    40.141146862
+   ],
+   "type": "common"
+  },
+  {
+   "id": "6574061902",
+   "name": "11-я улица Нор Ареша",
+   "distance": "790 м",
+   "distanceValue": 793.353,
+   "coordinates": [
+    44.533229714,
+    40.143131142
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 3,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9704097/2a0000018a66547b3dd91ef2ac1d5c928527/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9704097/2a0000018a66547b3dd91ef2ac1d5c928527/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9793917/2a0000018a66500ead646adba2a980deae32/%s"
+   }
+  ]
+ },
+ "panorama": {
+  "id": "1339383039_813403562_23_1714114296",
+  "direction": [
+   -52.3,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.531579,
+    40.13666
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339383039_813403562_23_1714114296&size=500%2C240&azimuth=-52.3&tilt=10&api_key=maps&signature=cjmvdcfNfNYFMiSIQcsa-OAdopCooGd06BhsW2-lKO8="
+ },
+ "shortTitle": "Автосервис",
+ "fullAddress": "Ереван, улица Айвазовского, 35/1",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 45,
+  "ratingValue": 4.699999809265137,
+  "reviewCount": 3
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 93 683434",
+   "type": "phone",
+   "value": "+37493683434"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_muffler_repair",
+     "name": "ремонт выхлопной системы"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_engine_repair",
+     "name": "ремонт двигателя"
+    },
+    {
+     "id": "car_full_service",
+     "name": "полное сервисное обслуживание"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_transmission_repair",
+     "name": "ремонт КПП"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "carburetor repair",
+     "name": "ремонт карбюраторов"
+    },
+    {
+     "id": "repair of car radiators",
+     "name": "ремонт авторадиаторов"
+    },
+    {
+     "id": "repair of cylinder head",
+     "name": "ремонт ГБЦ"
+    },
+    {
+     "id": "shock_absorber_repair_",
+     "name": "ремонт амортизаторов"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "car_bridge_repair",
+     "name": "ремонт моста"
+    },
+    {
+     "id": "clutch_repair",
+     "name": "ремонт сцепления"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "turbocharger_repair",
+     "name": "ремонт турбокомпрессора"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "chinese_cars",
+     "name": "китайские"
+    },
+    {
+     "id": "luxgen",
+     "name": "Luxgen"
+    },
+    {
+     "id": "iveco",
+     "name": "Iveco"
+    },
+    {
+     "id": "korean_cars",
+     "name": "корейские"
+    },
+    {
+     "id": "ford_cargo",
+     "name": "Ford Cargo"
+    },
+    {
+     "id": "japanese_cars",
+     "name": "японские"
+    },
+    {
+     "id": "moskvich_car",
+     "name": "Москвич"
+    },
+    {
+     "id": "kamaz",
+     "name": "КАМАЗ"
+    },
+    {
+     "id": "eraz",
+     "name": "ЕРАЗ"
+    },
+    {
+     "id": "tatra",
+     "name": "Tatra"
+    },
+    {
+     "id": "talbot",
+     "name": "Talbot"
+    },
+    {
+     "id": "spyker",
+     "name": "Spyker"
+    },
+    {
+     "id": "saber",
+     "name": "Saber"
+    },
+    {
+     "id": "rover",
+     "name": "Rover"
+    },
+    {
+     "id": "roewe",
+     "name": "Roewe"
+    },
+    {
+     "id": "hyundai_tagaz",
+     "name": "Hyundai ТагАЗ"
+    },
+    {
+     "id": "luaz",
+     "name": "ЛУАЗ"
+    },
+    {
+     "id": "mahindra",
+     "name": "Mahindra"
+    },
+    {
+     "id": "lifan",
+     "name": "Lifan"
+    },
+    {
+     "id": "wiesmann",
+     "name": "Wiesmann"
+    },
+    {
+     "id": "chevrolet",
+     "name": "Chevrolet"
+    },
+    {
+     "id": "chevrolet_viva",
+     "name": "Chevrolet-Viva"
+    },
+    {
+     "id": "ford",
+     "name": "Ford"
+    },
+    {
+     "id": "gaz",
+     "name": "ГАЗ"
+    },
+    {
+     "id": "fiat",
+     "name": "FIAT"
+    },
+    {
+     "id": "alpina",
+     "name": "Alpina"
+    },
+    {
+     "id": "maserati",
+     "name": "Maserati"
+    },
+    {
+     "id": "fso",
+     "name": "FSO"
+    },
+    {
+     "id": "holden",
+     "name": "Holden"
+    },
+    {
+     "id": "velta",
+     "name": "Велта"
+    },
+    {
+     "id": "uaz",
+     "name": "УАЗ"
+    },
+    {
+     "id": "geely",
+     "name": "Geely"
+    },
+    {
+     "id": "jac",
+     "name": "Jac"
+    },
+    {
+     "id": "geo_car",
+     "name": "Geo car"
+    },
+    {
+     "id": "ginetta",
+     "name": "Ginetta"
+    },
+    {
+     "id": "infiniti",
+     "name": "Infiniti"
+    },
+    {
+     "id": "fsr",
+     "name": "FSR"
+    },
+    {
+     "id": "isuzu",
+     "name": "Isuzu"
+    },
+    {
+     "id": "daf",
+     "name": "DAF"
+    },
+    {
+     "id": "huanghai",
+     "name": "Huanghai"
+    },
+    {
+     "id": "zil",
+     "name": "ЗИЛ"
+    },
+    {
+     "id": "maz",
+     "name": "МАЗ"
+    },
+    {
+     "id": "eagle",
+     "name": "Eagle"
+    },
+    {
+     "id": "ldv",
+     "name": "LDV"
+    },
+    {
+     "id": "doninvest",
+     "name": "Doninvest"
+    },
+    {
+     "id": "camc",
+     "name": "Camc"
+    },
+    {
+     "id": "neoplan",
+     "name": "Neoplan"
+    },
+    {
+     "id": "brilliance",
+     "name": "Brilliance"
+    },
+    {
+     "id": "caterham",
+     "name": "Caterham"
+    },
+    {
+     "id": "maruti",
+     "name": "Maruti"
+    },
+    {
+     "id": "saab",
+     "name": "Saab"
+    },
+    {
+     "id": "gonow",
+     "name": "Gonow"
+    },
+    {
+     "id": "russian_cars",
+     "name": "отечественные"
+    },
+    {
+     "id": "daimler",
+     "name": "Daimler"
+    },
+    {
+     "id": "shaanxi",
+     "name": "Shaanxi"
+    },
+    {
+     "id": "lexus",
+     "name": "Lexus"
+    },
+    {
+     "id": "acura",
+     "name": "Acura"
+    },
+    {
+     "id": "land_rover",
+     "name": "Land Rover"
+    },
+    {
+     "id": "aston_martin",
+     "name": "Aston Martin"
+    },
+    {
+     "id": "faw",
+     "name": "FAW"
+    },
+    {
+     "id": "lotus",
+     "name": "Lotus"
+    },
+    {
+     "id": "great_wall",
+     "name": "Great Wall"
+    },
+    {
+     "id": "chery",
+     "name": "Chery"
+    },
+    {
+     "id": "morgan",
+     "name": "Morgan"
+    },
+    {
+     "id": "haima",
+     "name": "Haima"
+    },
+    {
+     "id": "european_cars",
+     "name": "европейские"
+    },
+    {
+     "id": "metrocab",
+     "name": "Metrocab"
+    },
+    {
+     "id": "lada",
+     "name": "Лада"
+    },
+    {
+     "id": "de_tomaso",
+     "name": "De Tomaso"
+    },
+    {
+     "id": "maybach",
+     "name": "Maybach"
+    },
+    {
+     "id": "saleen",
+     "name": "Saleen"
+    },
+    {
+     "id": "jindei",
+     "name": "Jindei"
+    },
+    {
+     "id": "koenigsegg",
+     "name": "Koenigsegg"
+    },
+    {
+     "id": "ferrari",
+     "name": "Ferrari"
+    },
+    {
+     "id": "bentley",
+     "name": "Bentley"
+    },
+    {
+     "id": "vaz",
+     "name": "ВАЗ"
+    },
+    {
+     "id": "alfa_romeo",
+     "name": "Alfa Romeo"
+    },
+    {
+     "id": "vis",
+     "name": "ВИС"
+    },
+    {
+     "id": "jmc",
+     "name": "JMC"
+    },
+    {
+     "id": "dong_feng",
+     "name": "Dong Feng"
+    },
+    {
+     "id": "kraz",
+     "name": "КРАЗ"
+    },
+    {
+     "id": "aro",
+     "name": "Aro"
+    },
+    {
+     "id": "asia",
+     "name": "Asia"
+    },
+    {
+     "id": "foton",
+     "name": "Foton"
+    },
+    {
+     "id": "howo",
+     "name": "Howo"
+    },
+    {
+     "id": "all_cars",
+     "name": "легковые"
+    },
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    },
+    {
+     "id": "bmw",
+     "name": "BMW"
+    },
+    {
+     "id": "proton",
+     "name": "Proton"
+    },
+    {
+     "id": "buick",
+     "name": "Buick"
+    },
+    {
+     "id": "cadillac",
+     "name": "Cadillac"
+    },
+    {
+     "id": "changfeng",
+     "name": "Changfeng"
+    },
+    {
+     "id": "bog_dan",
+     "name": "Богдан"
+    },
+    {
+     "id": "scania_car",
+     "name": "Scania"
+    },
+    {
+     "id": "baw",
+     "name": "BAW"
+    },
+    {
+     "id": "audi",
+     "name": "Audi"
+    },
+    {
+     "id": "bugatti",
+     "name": "Bugatti"
+    },
+    {
+     "id": "byd",
+     "name": "BYD"
+    },
+    {
+     "id": "chrysler",
+     "name": "Chrysler"
+    },
+    {
+     "id": "citroen",
+     "name": "Citroen"
+    },
+    {
+     "id": "donkervoort",
+     "name": "Donkervoort"
+    },
+    {
+     "id": "dacia",
+     "name": "Dacia"
+    },
+    {
+     "id": "dadi",
+     "name": "Dadi"
+    },
+    {
+     "id": "daewoo",
+     "name": "Daewoo"
+    },
+    {
+     "id": "daihatsu",
+     "name": "Daihatsu"
+    },
+    {
+     "id": "changan",
+     "name": "Changan"
+    },
+    {
+     "id": "xin_kai",
+     "name": "Xin Kai"
+    },
+    {
+     "id": "derways",
+     "name": "DW Hower"
+    },
+    {
+     "id": "dodge",
+     "name": "Dodge"
+    },
+    {
+     "id": "gmc",
+     "name": "GMC"
+    },
+    {
+     "id": "hafei_motor",
+     "name": "Hafei Motor"
+    },
+    {
+     "id": "honda",
+     "name": "Honda"
+    },
+    {
+     "id": "hummer",
+     "name": "Hummer"
+    },
+    {
+     "id": "iran_khodro",
+     "name": "Iran Khodro"
+    },
+    {
+     "id": "jaguar",
+     "name": "Jaguar"
+    },
+    {
+     "id": "jeep",
+     "name": "Jeep"
+    },
+    {
+     "id": "kia",
+     "name": "Kia"
+    },
+    {
+     "id": "lamborghini",
+     "name": "Lamborghini"
+    },
+    {
+     "id": "lancia",
+     "name": "Lancia"
+    },
+    {
+     "id": "landwind",
+     "name": "Landwind"
+    },
+    {
+     "id": "lincoln",
+     "name": "Lincoln"
+    },
+    {
+     "id": "man",
+     "name": "MAN"
+    },
+    {
+     "id": "vortex",
+     "name": "Vortex"
+    },
+    {
+     "id": "zaz",
+     "name": "ЗАЗ"
+    },
+    {
+     "id": "izh",
+     "name": "ИЖ"
+    },
+    {
+     "id": "seaz",
+     "name": "СеАЗ"
+    },
+    {
+     "id": "tagaz",
+     "name": "Тагаз"
+    },
+    {
+     "id": "chevrolet_niva",
+     "name": "Chevrolet Niva"
+    },
+    {
+     "id": "ac_cars",
+     "name": "AC Cars"
+    },
+    {
+     "id": "admiral",
+     "name": "Admiral"
+    },
+    {
+     "id": "intrall",
+     "name": "Intrall"
+    },
+    {
+     "id": "marcos",
+     "name": "Marcos"
+    },
+    {
+     "id": "mclaren",
+     "name": "McLaren"
+    },
+    {
+     "id": "mg",
+     "name": "MG"
+    },
+    {
+     "id": "microcar",
+     "name": "Microcar"
+    },
+    {
+     "id": "mitsuoka",
+     "name": "Mitsuoka"
+    },
+    {
+     "id": "oldsmobile",
+     "name": "Oldsmobile"
+    },
+    {
+     "id": "pagani",
+     "name": "Pagani"
+    },
+    {
+     "id": "panoz",
+     "name": "Panoz"
+    },
+    {
+     "id": "hyundai",
+     "name": "Hyundai"
+    },
+    {
+     "id": "plymouth",
+     "name": "Plymouth"
+    },
+    {
+     "id": "tianye",
+     "name": "Tianye"
+    },
+    {
+     "id": "puch",
+     "name": "PUCH"
+    },
+    {
+     "id": "austin",
+     "name": "Austin"
+    },
+    {
+     "id": "tianma",
+     "name": "Tianma"
+    },
+    {
+     "id": "tofas",
+     "name": "Tofas"
+    },
+    {
+     "id": "trabant",
+     "name": "Trabant"
+    },
+    {
+     "id": "tvr",
+     "name": "TVR"
+    },
+    {
+     "id": "venturi",
+     "name": "Venturi"
+    },
+    {
+     "id": "wartburg",
+     "name": "Wartburg"
+    },
+    {
+     "id": "yzk",
+     "name": "Yzk"
+    },
+    {
+     "id": "zx",
+     "name": "ZX"
+    },
+    {
+     "id": "hino",
+     "name": "Hino"
+    },
+    {
+     "id": "pontiac",
+     "name": "Pontiac"
+    },
+    {
+     "id": "porsche",
+     "name": "Porsche"
+    },
+    {
+     "id": "renault",
+     "name": "Renault"
+    },
+    {
+     "id": "rolls_royce",
+     "name": "Rolls-Royce"
+    },
+    {
+     "id": "saturn",
+     "name": "Saturn"
+    },
+    {
+     "id": "scion",
+     "name": "Scion"
+    },
+    {
+     "id": "seat",
+     "name": "SEAT"
+    },
+    {
+     "id": "smz",
+     "name": "СМЗ"
+    },
+    {
+     "id": "mazda",
+     "name": "Mazda"
+    },
+    {
+     "id": "mercedes",
+     "name": "Mercedes-Benz"
+    },
+    {
+     "id": "mercury",
+     "name": "Mercury"
+    },
+    {
+     "id": "mini",
+     "name": "MINI"
+    },
+    {
+     "id": "mitsubishi",
+     "name": "Mitsubishi"
+    },
+    {
+     "id": "nissan",
+     "name": "Nissan"
+    },
+    {
+     "id": "opel",
+     "name": "Opel"
+    },
+    {
+     "id": "peugeot",
+     "name": "Peugeot"
+    },
+    {
+     "id": "sens",
+     "name": "Sens"
+    },
+    {
+     "id": "shuanghuan",
+     "name": "Shuanghuan"
+    },
+    {
+     "id": "skoda",
+     "name": "ŠKODA"
+    },
+    {
+     "id": "sma",
+     "name": "SMA"
+    },
+    {
+     "id": "smart",
+     "name": "Smart"
+    },
+    {
+     "id": "ssangyong",
+     "name": "SsangYong"
+    },
+    {
+     "id": "subaru",
+     "name": "Subaru"
+    },
+    {
+     "id": "suzuki",
+     "name": "Suzuki"
+    },
+    {
+     "id": "tata",
+     "name": "Tata"
+    },
+    {
+     "id": "toyota",
+     "name": "Toyota"
+    },
+    {
+     "id": "volkswagen",
+     "name": "Volkswagen"
+    },
+    {
+     "id": "volvo",
+     "name": "Volvo"
+    },
+    {
+     "id": "datsun",
+     "name": "Datsun"
+    },
+    {
+     "id": "gourhan",
+     "name": "Гуран"
+    },
+    {
+     "id": "great_wall_haval",
+     "name": "Great Wall Haval"
+    },
+    {
+     "id": "commercial_car",
+     "name": "коммерческие"
+    },
+    {
+     "id": "ravon",
+     "name": "Ravon"
+    },
+    {
+     "id": "ural",
+     "name": "Урал"
+    },
+    {
+     "id": "zotye",
+     "name": "Zotye"
+    },
+    {
+     "id": "tesla",
+     "name": "Tesla"
+    },
+    {
+     "id": "great_wall_hover",
+     "name": "Great Wall Hover"
+    },
+    {
+     "id": "fuso_",
+     "name": "Fuso"
+    },
+    {
+     "id": "gazon_next",
+     "name": "ГАЗон NEXT"
+    },
+    {
+     "id": "genesis_auto",
+     "name": "Genesis"
+    },
+    {
+     "id": "gac_motor",
+     "name": "GAC Motor"
+    },
+    {
+     "id": "haval",
+     "name": "Haval"
+    },
+    {
+     "id": "chery_exeed",
+     "name": "EXEED"
+    },
+    {
+     "id": "range_rover",
+     "name": "Range Rover"
+    },
+    {
+     "id": "bajaj",
+     "name": "Bajaj"
+    },
+    {
+     "id": "omoda",
+     "name": "Omoda"
+    },
+    {
+     "id": "evolute",
+     "name": "Evolute"
+    },
+    {
+     "id": "voyah",
+     "name": "Voyah"
+    },
+    {
+     "id": "sollers",
+     "name": "Sollers"
+    },
+    {
+     "id": "tonar",
+     "name": "Тонар"
+    },
+    {
+     "id": "zhong_tong_bus",
+     "name": "Zhong Tong"
+    },
+    {
+     "id": "yutong_bus",
+     "name": "Yutong"
+    },
+    {
+     "id": "golden_dragon_bus",
+     "name": "Golden Dragon"
+    },
+    {
+     "id": "nefaz_bus",
+     "name": "НефАЗ"
+    },
+    {
+     "id": "liaz_bus",
+     "name": "ЛиАЗ"
+    },
+    {
+     "id": "paz_bus",
+     "name": "ПАЗ"
+    },
+    {
+     "id": "kavz_bus",
+     "name": "КАВЗ"
+    },
+    {
+     "id": "tank",
+     "name": "TANK"
+    },
+    {
+     "id": "hongqi",
+     "name": "Hongqi"
+    },
+    {
+     "id": "kaiyi",
+     "name": "Kaiyi"
+    },
+    {
+     "id": "jetta",
+     "name": "Jetta"
+    },
+    {
+     "id": "forthing",
+     "name": "Forthing"
+    },
+    {
+     "id": "skywell",
+     "name": "Skywell"
+    },
+    {
+     "id": "aurus",
+     "name": "Aurus"
+    },
+    {
+     "id": "livan",
+     "name": "Livan"
+    },
+    {
+     "id": "jetour",
+     "name": "Jetour"
+    },
+    {
+     "id": "dayun",
+     "name": "Dayun"
+    },
+    {
+     "id": "sitrak",
+     "name": "Sitrak"
+    },
+    {
+     "id": "baic",
+     "name": "Baic"
+    },
+    {
+     "id": "sany",
+     "name": "Sany"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "avtospasarkum",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Айвазовского",
+  "house": "35/1"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.7",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 10:00–00:00, перерыв 12:00–13:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 12,
+     "minutes": 0
+    }
+   },
+   {
+    "from": {
+     "hours": 13,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 0,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 00:00",
+  "shortText": "До 00:00",
+  "tag": []
+ },
+ "references": [
+  {
+   "id": "5089385946",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 00:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 00:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 00:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.4",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.4"
+    },
+    {
+     "key": "value_5",
+     "value": "4.7"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.007641210824305649,
+   0.007659043288306361,
+   0,
+   0.009843520128393742,
+   0.012134991752485398,
+   0.011403860728456155,
+   0.011591101600463644,
+   0.011377112032455085,
+   0.012411394944496454,
+   0.012598635816503945,
+   0.012241986536489679,
+   0.011109625072444385,
+   0.008345593152333824,
+   0.005091168472203646
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.006963577192278542,
+   0.006696090232267843,
+   0,
+   0.009317462440372699,
+   0.011662431456466497,
+   0.01135927956845437,
+   0.0110650439124426,
+   0.009041059248361643,
+   0.00856849895234274,
+   0.008871650840354866,
+   0.009406624760376264,
+   0.009477954616379118,
+   0.008238598368329544,
+   0.0052784093442111366
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009183718960367349,
+   0.00886273460835451,
+   0,
+   0.01045874013641835,
+   0.01324952075252998,
+   0.012491641032499664,
+   0.011118541304444741,
+   0.011287949712451516,
+   0.012224154072488965,
+   0.012295483928491818,
+   0.011992332040479694,
+   0.011394944496455797,
+   0.00950470331238019,
+   0.005599393696223975
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.008818153448352727,
+   0.008336676920333467,
+   0,
+   0.009807855200392315,
+   0.012919620168516785,
+   0.01261646828050466,
+   0.012848290312513931,
+   0.01208149436048326,
+   0.011956667112478267,
+   0.012402478712496098,
+   0.011671347688466855,
+   0.010333912888413357,
+   0.008523917792340956,
+   0.005893629352235745
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009201551424368062,
+   0.009272881280370916,
+   0,
+   0.010102090856404082,
+   0.011698096384467924,
+   0.013080112344523205,
+   0.013971735544558871,
+   0.012545138424501806,
+   0.012607552048504302,
+   0.012482724800499308,
+   0.012010164504480406,
+   0.010583567384423342,
+   0.008835985912353439,
+   0.005554812536222193
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.008211849672328474,
+   0.008372341848334894,
+   0,
+   0.009255048816370202,
+   0.012036913200481477,
+   0.012875039008515003,
+   0.012732379296509295,
+   0.011698096384467924,
+   0.01298203379251928,
+   0.01308902857652356,
+   0.012402478712496098,
+   0.010235834336409434,
+   0.008479336632339173,
+   0.005599393696223975
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009353127368374126,
+   0.009085640408363425,
+   0,
+   0.010084258392403369,
+   0.012857206544514287,
+   0.012393562480495744,
+   0.012224154072488967,
+   0.01225981900049039,
+   0.01208149436048326,
+   0.011876421024475056,
+   0.011617850296464713,
+   0.009683027952387322,
+   0.008229682136329188,
+   0.005697472248227899
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcwRhTUEAQFpqfX1yd3trZw==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/avtospasarkum/210879562319/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Очень красивый места рекомендую "
+  },
+  {
+   "rating": 5,
+   "text": "Класное место\nСпасибо мастеру"
+  },
+  {
+   "rating": 5,
+   "text": "Good "
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Այվազովսկու փողոց, 35/1",
+  "title": "Ավտոսպասարկում"
+ }
+}

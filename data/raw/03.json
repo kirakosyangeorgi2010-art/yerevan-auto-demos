@@ -1,0 +1,644 @@
+{
+ "type": "business",
+ "requestId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "index": 16,
+ "analyticsId": "66",
+ "title": "Ավտոէլեկտրիկ, Դիագնոստիկա, Կոնդիցիոների լիցքավորում",
+ "description": "4-я ул. Мушавана, 2/4",
+ "address": "4-я ул. Мушавана, 2/4",
+ "coordinates": [
+  44.559328,
+  40.144239
+ ],
+ "displayCoordinates": [
+  44.559328,
+  40.144239
+ ],
+ "bounds": [
+  [
+   44.555207,
+   40.14105
+  ],
+  [
+   44.563418,
+   40.147351
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=235092463037",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MjM1MDkyNDYzMDM3",
+ "requestSerpId": "1797251240268947-700684801-addrs-upper-yp-90",
+ "id": "235092463037",
+ "metro": [],
+ "stops": [
+  {
+   "id": "3471887655",
+   "name": "4-я / 3-я улица Мушавана",
+   "distance": "278 м",
+   "distanceValue": 278.864,
+   "coordinates": [
+    44.562357217,
+    40.144341946
+   ],
+   "type": "common"
+  },
+  {
+   "id": "7103190109",
+   "name": "1-я улица Джрашена",
+   "distance": "340 м",
+   "distanceValue": 339.851,
+   "coordinates": [
+    44.555559218,
+    40.144517346
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4050191978",
+   "name": "Гургена Маари / 6-я улица Вардашена",
+   "distance": "1,64 км",
+   "distanceValue": 1635.63,
+   "coordinates": [
+    44.540788561,
+    40.142771735
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733752241",
+   "name": "Улица Хачика Даштенца",
+   "distance": "2,78 км",
+   "distanceValue": 2779.06,
+   "coordinates": [
+    44.537583649,
+    40.137611631
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 1,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9331640/2a00000188328408fc7cd2efcb85e94d866d/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/9331640/2a00000188328408fc7cd2efcb85e94d866d/%s"
+   }
+  ]
+ },
+ "shortTitle": "Ավտոէլեկտրիկ, Դիագնոստիկա, Կոնդիցիոների լիցքավորում",
+ "fullAddress": "Ереван, 4-я улица Мушавана, 2/4",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 25,
+  "ratingValue": 4.900000095367432,
+  "reviewCount": 3
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "211814391477",
+   "name": "автодиагностика",
+   "class": "auto",
+   "seoname": "autodiagnostics",
+   "pluralName": "Диагностика автомобилей"
+  },
+  {
+   "id": "184105292",
+   "name": "автокондиционеры",
+   "class": "auto",
+   "seoname": "automobile_air_conditioning",
+   "pluralName": "Автокондиционеры"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 93 930206",
+   "type": "phone",
+   "value": "+37493930206"
+  }
+ ],
+ "features": [],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "avtoelektrik_diagnostika_konditsioneri_litskavorum",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "4-я улица Мушавана",
+  "house": "2/4"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.9",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 09:00–18:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 9,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 18,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 18:00",
+  "shortText": "До 18:00",
+  "tag": []
+ },
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 18:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 18:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 18:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.8",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.8"
+    },
+    {
+     "key": "value_5",
+     "value": "4.9"
+    }
+   ]
+  }
+ ],
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009982037464716449,
+   0.013933795227097766,
+   0.015370798049781883,
+   0.018424429047985632,
+   0.020246343341031564,
+   0.021324095458044652,
+   0.021247113163972285,
+   0.02093918398768283,
+   0.015242494226327945,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.00846805234795997,
+   0.013523222992045164,
+   0.016294585578650246,
+   0.01762894534257121,
+   0.018732358224275082,
+   0.0212214523992815,
+   0.020579933282011804,
+   0.018501411342057992,
+   0.013754169874262253,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009725429817808572,
+   0.01667949704901206,
+   0.020323325635103928,
+   0.020451629458557864,
+   0.021426738516807802,
+   0.021324095458044652,
+   0.020579933282011804,
+   0.02027200410572235,
+   0.015601744931998972,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010854503464203233,
+   0.016782140107775213,
+   0.021632024634334102,
+   0.021298434693353862,
+   0.019835771105978957,
+   0.020656915576084164,
+   0.022427508339748523,
+   0.021914293045932766,
+   0.016294585578650243,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009956376700025662,
+   0.01447267128560431,
+   0.01539645881447267,
+   0.01734667693097254,
+   0.017911213754169875,
+   0.019296895047472416,
+   0.019784449576597384,
+   0.01739799846035412,
+   0.0147036181678214,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009443161406209905,
+   0.015037208108801643,
+   0.019194251988709263,
+   0.022889402104182704,
+   0.022735437516037977,
+   0.023094688221709007,
+   0.023992814985886582,
+   0.021606363869643312,
+   0.016243264049268666,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0YcwJpSkQEQFpqfX11dX5jZQ==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/avtoelektrik_diagnostika_konditsioneri_litskavorum/235092463037/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "В другом месте приговорили радиатор кондиционера и вентилятор. В этом сервизе грамотный мастер с хорошим оборудованием. Кондиционер дул не ниже +20, мерели эл. градусником  После дозаправки стал дуть +12. Это довольно не плохой результат. До этого в двух других сервизах просто мерели давление и говорили фриона добавлять не надо. А тут откачали воздух из системы и дозаправили сколько надо было. Все грамотно, и не дорого. Советую мастера Мушеха не смотря на то что не близко. Лучше потратить 30 минут на дорогу и получить результат, чем ездить по неквалифицированы специалистам, платить и получать нулевой результат. Мастер Мушех +374 93 930206. "
+  },
+  {
+   "rating": 5,
+   "text": "Электрик Мушех супер!"
+  },
+  {
+   "rating": 5,
+   "text": "Все отлично"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Մուշավանի 4-րդ փողոց, 2/4",
+  "title": "Ավտոէլեկտրիկ, Դիագնոստիկա, Կոնդիցիոների լիցքավորում"
+ }
+}

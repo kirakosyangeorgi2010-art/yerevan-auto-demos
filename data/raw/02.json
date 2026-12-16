@@ -1,0 +1,801 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 14,
+ "analyticsId": "39",
+ "title": "Edo Elektrik Yuxman Ket",
+ "description": "1-я ул. Верин Шенгавита, 28",
+ "address": "1-я ул. Верин Шенгавита, 28",
+ "coordinates": [
+  44.492323,
+  40.153161
+ ],
+ "displayCoordinates": [
+  44.492323,
+  40.153161
+ ],
+ "bounds": [
+  [
+   44.488229,
+   40.150047
+  ],
+  [
+   44.49644,
+   40.156347
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=232412399160",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MjMyNDEyMzk5MTYw",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "232412399160",
+ "metro": [
+  {
+   "id": "1543190748",
+   "name": "Площадь Гарегина Нжде",
+   "distance": "950 м",
+   "distanceValue": 945.805,
+   "coordinates": [
+    44.484111535,
+    40.151257406
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568162482",
+   "name": "Шенгавит",
+   "distance": "1,56 км",
+   "distanceValue": 1561.63,
+   "coordinates": [
+    44.484641305,
+    40.145233907
+   ],
+   "type": "metro",
+   "color": "#0070bf"
+  },
+  {
+   "id": "1543190466",
+   "name": "Сасунци Давид",
+   "distance": "1,7 км",
+   "distanceValue": 1702.94,
+   "coordinates": [
+    44.506774823,
+    40.155370548
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "1787752376",
+   "name": "Торговый дом Айреник",
+   "distance": "410 м",
+   "distanceValue": 405.031,
+   "coordinates": [
+    44.490873998,
+    40.151712859
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733730621",
+   "name": "Ташир пицца",
+   "distance": "570 м",
+   "distanceValue": 566.72,
+   "coordinates": [
+    44.496073794,
+    40.151916459
+   ],
+   "type": "common"
+  },
+  {
+   "id": "2061170224",
+   "name": "Айреник",
+   "distance": "700 м",
+   "distanceValue": 701.067,
+   "coordinates": [
+    44.498049611,
+    40.15176926
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1724546640",
+   "name": "Площадь Гарегина Нжде",
+   "distance": "980 м",
+   "distanceValue": 975.755,
+   "coordinates": [
+    44.483835109,
+    40.151409455
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1733309221",
+   "name": "Проспект Аршакуняц, 59",
+   "distance": "1,21 км",
+   "distanceValue": 1214.9,
+   "coordinates": [
+    44.497831354,
+    40.14751156
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 4,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16287657/2a000001993a441a939eae07a80befd2314a/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16287657/2a000001993a441a939eae07a80befd2314a/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19595165/2a0000019dec9f10a6b732600156c91d2fe2/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/20219917/2a0000019f232ecb7a79b9f8410e809058e5/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.492335,
+    40.153196
+   ],
+   "azimuth": 71.0006033690554,
+   "tilt": 0
+  },
+  {
+   "coordinates": [
+    44.49232512,
+    40.15314441
+   ],
+   "azimuth": 172.84261267383016,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgmM1lHVBD9GQBFj8DDtmxNEQAoUChIJG7NwggQ_RkAR80FsPJoTREA,"
+ },
+ "panorama": {
+  "id": "1339146052_813278588_23_1714028597",
+  "direction": [
+   40.5,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.491851,
+    40.152738
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339146052_813278588_23_1714028597&size=500%2C240&azimuth=40.5&tilt=10&api_key=maps&signature=26sWQyUOpuECc1aSfyTkWv07FNANPLVQMhu9TTNscNw="
+ },
+ "shortTitle": "Edo Elektrik Yuxman Ket",
+ "fullAddress": "Ереван, 1-я улица Верин Шенгавита, 28",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 12,
+  "ratingValue": 4.900000095367432,
+  "reviewCount": 1
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 77 779499",
+   "type": "phone",
+   "value": "+37477779499",
+   "info": "Основной"
+  },
+  {
+   "number": "+374 55 771411",
+   "type": "phone",
+   "value": "+37455771411"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "headlights_repair",
+     "name": "ремонт фар"
+    },
+    {
+     "id": "repair_injectors",
+     "name": "ремонт форсунок"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "polishing_car",
+     "name": "полировка"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_repair_starters",
+     "name": "ремонт стартеров"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "korean_cars",
+     "name": "корейские"
+    },
+    {
+     "id": "japanese_cars",
+     "name": "японские"
+    },
+    {
+     "id": "european_cars",
+     "name": "европейские"
+    },
+    {
+     "id": "chinese_cars",
+     "name": "китайские"
+    },
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    },
+    {
+     "id": "all_cars",
+     "name": "легковые"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "petfriendly",
+   "value": [
+    {
+     "id": "allowed_with_all_animals",
+     "name": "разрешено со всеми животными"
+    }
+   ],
+   "name": "посещение с животными",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "payment_method",
+   "value": [
+    {
+     "id": "wire_transfer",
+     "name": "банковским переводом"
+    },
+    {
+     "id": "cash",
+     "name": "наличными"
+    }
+   ],
+   "name": "способ оплаты",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "toilet",
+   "value": true,
+   "name": "туалет",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "preliminary_registration",
+   "value": true,
+   "name": "предварительная запись",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "car_park",
+   "value": true,
+   "name": "парковка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "onsite_diagnostics_cars",
+   "value": true,
+   "name": "выездная диагностика автомобиля",
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "yughman_ket",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "1-я улица Верин Шенгавита",
+  "house": "28"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "4.9",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Автосервис, автотехцентр",
+    "type": "SIMPLE_TEXT",
+    "properties": null
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 10:00–23:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 23,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 23:00",
+  "shortText": "До 23:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "youtube",
+   "href": "https://www.youtube.com/@YUXMANKET",
+   "readableHref": "www.youtube.com/@YUXMANKET"
+  },
+  {
+   "type": "whatsapp",
+   "href": "https://wa.me/+37477779499",
+   "readableHref": "++37477779499"
+  },
+  {
+   "type": "instagram",
+   "href": "https://www.instagram.com/@elektrik_yuxman",
+   "readableHref": "@elektrik_yuxman"
+  },
+  {
+   "type": "tiktok",
+   "href": "https://www.tiktok.com/@yuxman.ket",
+   "readableHref": "@yuxman.ket"
+  },
+  {
+   "type": "telegram",
+   "href": "https://t.me/@yuxmanket",
+   "readableHref": "@yuxmanket"
+  },
+  {
+   "type": "viber",
+   "href": "https://viber.click/+37477779499",
+   "readableHref": "viber.click/+37477779499"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/Elektrik+yuxman+ket",
+   "readableHref": "www.facebook.com/Elektrik+yuxman+ket"
+  }
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/20840239/2a000001a0f15b2674659f579b62ba1d8ee5/%s",
+   "tag": [
+    "owner_photo"
+   ],
+   "id": "2a000001a0f15b2674659f579b62ba1d8ee5"
+  }
+ },
+ "references": [
+  {
+   "id": "7024900550",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 23:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 23:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 23:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "9.8",
+   "property": [
+    {
+     "key": "value",
+     "value": "9.8"
+    },
+    {
+     "key": "value_5",
+     "value": "4.9"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 109020808,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0Ycg5iSkYDQFpqfX10cn1qYw==",
+ "videos": {
+  "items": [
+   {
+    "id": "vplv7dlfgskwqbn4v2cx",
+    "videoUrl": "https://runtime.strm.yandex.ru/player/video/vplv7dlfgskwqbn4v2cx",
+    "thumbnailUrl": "https://avatars.mds.yandex.net/get-vh/16499257/2a0000019dec9fe11461c272bcfba1b25ea1/orig",
+    "tags": [
+     {
+      "id": "hardcoded-video",
+      "name": "Видео"
+     }
+    ],
+    "height": 1280,
+    "width": 720
+   }
+  ]
+ },
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/yughman_ket/232412399160/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Արտակարգ սպասարկում"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Վերին Շենգավիթի 1-ին փողոց, 28",
+  "title": "Յուղման կետ"
+ }
+}

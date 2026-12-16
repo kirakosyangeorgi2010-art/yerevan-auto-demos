@@ -1,0 +1,1086 @@
+{
+ "type": "business",
+ "requestId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "index": 1,
+ "analyticsId": "26",
+ "title": "Mirage. arm",
+ "description": "ш. Тбилисян, 35/11",
+ "address": "ш. Тбилисян, 35/11",
+ "coordinates": [
+  44.557855,
+  40.235856
+ ],
+ "displayCoordinates": [
+  44.557855,
+  40.235856
+ ],
+ "bounds": [
+  [
+   44.553707,
+   40.233143
+  ],
+  [
+   44.561918,
+   40.239436
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=121902374038",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTIxOTAyMzc0MDM4",
+ "requestSerpId": "1797251238726240-1179792648-addrs-upper-yp-11",
+ "id": "121902374038",
+ "metro": [],
+ "stops": [
+  {
+   "id": "1788081726",
+   "name": "Газпром Армения",
+   "distance": "151 м",
+   "distanceValue": 151.884,
+   "coordinates": [
+    44.556445317,
+    40.235194896
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1788081376",
+   "name": "Аринджецу / Грачия Ачарян",
+   "distance": "600 м",
+   "distanceValue": 604.23,
+   "coordinates": [
+    44.558960916,
+    40.233090972
+   ],
+   "type": "common"
+  },
+  {
+   "id": "3861681260",
+   "name": "Северный автовокзал",
+   "distance": "1,15 км",
+   "distanceValue": 1151.54,
+   "coordinates": [
+    44.568502841,
+    40.240176394
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 16,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-sprav-products/17712810/2a0000019d2ad8b9613030289d02d2ba7050/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-sprav-products/17712810/2a0000019d2ad8b9613030289d02d2ba7050/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/20307657/2a0000019ee98a1d1fc6a37d6f18190ad204/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19547455/2a0000019f08cdb1550caf5c3c085823f3e1/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19708557/2a0000019ee9839d3f7440873f771872dc8a/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19555618/2a0000019eb24236194f2b511db845075449/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19190502/2a0000019ee983445e6f9c5bbaa803108f26/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/20980815/2a0000019ee983730e6ad174a0c796d49976/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/20420873/2a0000019ee983cd3900c96d558ff643a087/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19785895/2a0000019ee983de33f37311858b65cc5afb/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19924873/2a000001a0dee9cb4b554289f63daf01d70b/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/15696528/2a0000019f7e13cc675bfb2fdc396254604c/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.557727,
+    40.235908
+   ],
+   "azimuth": 263.88228969870244,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEglQjCyZY0dGQBGxbrw7Mh5EQA,,"
+ },
+ "panorama": {
+  "id": "1339541290_812634673_23_1713173990",
+  "direction": [
+   -29.7,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.558108,
+    40.235517
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339541290_812634673_23_1713173990&size=500%2C240&azimuth=-29.7&tilt=10&api_key=maps&signature=5hb7zUvtit90a2lrpMKCJ1iNDmcZegx0WBaL9TsPOK4="
+ },
+ "shortTitle": "Mirage",
+ "fullAddress": "Ереван, шоссе Тбилисян, 35/11",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 17,
+  "ratingValue": 5,
+  "reviewCount": 13
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "211814391477",
+   "name": "автодиагностика",
+   "class": "auto",
+   "seoname": "autodiagnostics",
+   "pluralName": "Диагностика автомобилей"
+  },
+  {
+   "id": "41074163667",
+   "name": "автосвет",
+   "class": "auto",
+   "seoname": "auto_light",
+   "pluralName": "Автосвет"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 95 336727",
+   "type": "phone",
+   "value": "+37495336727"
+  },
+  {
+   "number": "+374 99 856431",
+   "type": "phone",
+   "value": "+37499856431"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "body_repair",
+   "value": true,
+   "name": "кузовной ремонт",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "wheel_alignment",
+   "value": true,
+   "name": "развал-схождение",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "foreign_cars",
+     "name": "импортные"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "tire_fitting",
+   "value": true,
+   "name": "шиномонтаж",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "termobudki",
+   "value": true,
+   "name": "термобудки",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "gift_certificate",
+   "value": true,
+   "name": "подарочный сертификат",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "advanced_after_sales_service",
+   "value": true,
+   "name": "продвинутое сервисное обслуживание",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "self_service_car_wash",
+   "value": true,
+   "name": "автомойка самообслуживания",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "aquablasting",
+   "value": true,
+   "name": "аквабластинг",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "petfriendly",
+   "value": [
+    {
+     "id": "allowed_with_all_animals",
+     "name": "разрешено со всеми животными"
+    }
+   ],
+   "name": "посещение с животными",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "car_park",
+   "value": true,
+   "name": "парковка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "repair_of_refrigerated_trucks",
+   "value": true,
+   "name": "ремонт авторефрижераторов",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "payment_method",
+   "value": [
+    {
+     "id": "payment_card",
+     "name": "оплата картой"
+    }
+   ],
+   "name": "способ оплаты",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "Possible_with_dog",
+   "value": true,
+   "name": "Можно с собакой",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "electric car charging station",
+   "value": true,
+   "name": "станция зарядки электромобилей",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "promotions",
+   "value": [
+    {
+     "id": "discounts",
+     "name": "скидки"
+    }
+   ],
+   "name": "акции",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "certified_service",
+   "value": true,
+   "name": "сертифицированный сервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "cars_russification",
+   "value": true,
+   "name": "русификация автомобилей",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "installing_the_towbar",
+   "value": true,
+   "name": "установка фаркопа",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "labor_time",
+   "value": "10–20 ₽",
+   "name": "нормочас",
+   "type": "text",
+   "important": false
+  },
+  {
+   "id": "mobile_tire_service",
+   "value": true,
+   "name": "выездной шиномонтаж",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "toilet",
+   "value": true,
+   "name": "туалет",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "airbag_repair",
+   "value": true,
+   "name": "ремонт подушек безопасности",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "welding_works",
+   "value": true,
+   "name": "сварочные работы",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "sandblasting",
+   "value": true,
+   "name": "пескоструйная обработка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "toilet_for_disabled",
+   "value": true,
+   "name": "туалет для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "onsite_diagnostics_cars",
+   "value": true,
+   "name": "выездная диагностика автомобиля",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "oil_change_in",
+   "value": [
+    {
+     "id": "oil_change_in_passenger_cars",
+     "name": "легковых авто"
+    }
+   ],
+   "name": "замена масла в",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "chip_tuning",
+   "value": true,
+   "name": "чип-тюнинг",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "parking_disabled",
+   "value": true,
+   "name": "парковка для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "guarantee",
+   "value": true,
+   "name": "гарантия",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "painting_car_rims",
+   "value": true,
+   "name": "покраска дисков ",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_access",
+   "value": [
+    {
+     "id": "unavailable",
+     "name": "недоступно"
+    }
+   ],
+   "name": "доступность входа на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "thickness_gauge_checking",
+   "value": true,
+   "name": "проверка толщиномером",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "engine_endoscopy",
+   "value": true,
+   "name": "эндоскопия двигателя",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "urea",
+   "value": true,
+   "name": "мочевина",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "vibrationstand",
+   "value": true,
+   "name": "вибростенд",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "hybrid_car_repair",
+   "value": true,
+   "name": "ремонт гибридных автомобилей",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "self_car_service",
+   "value": true,
+   "name": "автосервис самообслуживания",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "trailer_repair",
+   "value": true,
+   "name": "ремонт прицепов",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessible_vocabulary",
+   "value": [
+    {
+     "id": "wheelchair_accessible_pa",
+     "name": "частично доступно"
+    }
+   ],
+   "name": "доступность помещения на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "car_wash",
+   "value": true,
+   "name": "мойка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "commercial_vehicles_repair",
+   "value": true,
+   "name": "ремонт коммерческого транспорта",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "show_briefly_about_the_place_block",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "authorized_service",
+   "value": true,
+   "name": "официальный автосервис",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "heater_flushing",
+   "value": true,
+   "name": "промывка отопителя",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "disable_photopoi",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "field_service",
+   "value": true,
+   "name": "выездной сервис",
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "elevator_wheelchair_accessible",
+    "ramp",
+    "wheelchair_access",
+    "call_button",
+    "toilet_for_disabled",
+    "parking_disabled",
+    "wheelchair_accessible_vocabulary"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "mirage_arm",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "шоссе Тбилисян",
+  "house": "35/11"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 20:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 20:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [
+   "PRICES"
+  ],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   6,
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "ежедневно, 10:00–20:00",
+ "workingTime": [
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "instagram",
+   "href": "https://www.instagram.com/mirage.arm?igsh=MWZxb25nZWxwdmR2dw==",
+   "readableHref": "@mirage.arm"
+  },
+  {
+   "type": "whatsapp",
+   "href": "https://wa.me/+37495336727",
+   "readableHref": "++37495336727"
+  },
+  {
+   "type": "viber",
+   "href": "https://viber.click/+37495336727",
+   "readableHref": "viber.click/+37495336727"
+  },
+  {
+   "type": "telegram",
+   "href": "https://t.me/mirage1arm",
+   "readableHref": "@mirage1arm"
+  }
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/19300554/2a0000019e86f58f49a5f5093bbce9dc86a6/%s",
+   "tag": [
+    "owner_photo"
+   ],
+   "id": "2a0000019e86f58f49a5f5093bbce9dc86a6"
+  }
+ },
+ "references": [
+  {
+   "id": "7004877680",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 20:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 20:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 20:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 109545577,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  }
+ ],
+ "topObjects": {
+  "hasPhotos": true,
+  "isYandexEda": false,
+  "rubric": "auto",
+  "categories": [
+   {
+    "categoryName": "popular",
+    "categoryItems": [
+     {
+      "title": "Диагностика",
+      "description": "Компьютерная диагностика легкового авто",
+      "photoLink": "https://avatars.mds.yandex.net/get-sprav-products/2413620/2a00000197792ec6a0f3632f4c7dc7ae84cc/{size}",
+      "price": "5000",
+      "currency": "Դ",
+      "matchKey": "v1.wUcMu5ioYxTpywruH11zMgGJpKs3oddGAL6hjx_B9lQ"
+     }
+    ]
+   }
+  ],
+  "fullObjectsCount": 4,
+  "relevance": {
+   "lastUploadTime": "2026-12-14T03:30:44.023285Z",
+   "lastUpdateTime": "2026-06-03T10:08:03.317028Z"
+  },
+  "source": {
+   "id": "TYCOON",
+   "name": "Representative of the organization"
+  }
+ },
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "hasStories": true,
+ "houseEncodedCoordinates": "YE0YcwJnQUcGQFpqfX5yd39iZA==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/mirage_arm/121902374038/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Приехала по рекомендации. Всё сделали быстро, без лишних вопросов. Сотрудники очень вежливые и внимательные. Осталась довольна, спасибо за качественное обслуживание!👍"
+  },
+  {
+   "rating": 5,
+   "text": "Мастера оперативно среагировали, приехали, на месте починили поломку. Все профессионально и корректно. Спасибо 👍"
+  },
+  {
+   "rating": 5,
+   "text": "Были вопросы по электрике автомобиля - на все ответили, подсказали + аккуратно поставили видеорегистратор как и просил, все хорошо"
+  },
+  {
+   "rating": 5,
+   "text": "Хороший сервис. Парни толковые, вежливые, цены для Еревана супер-приемлимые. Могу рекомендовать на все 100%"
+  },
+  {
+   "rating": 5,
+   "text": "Гуд. Сделали все быстро и по адекватной цене. Результатом доволен."
+  },
+  {
+   "rating": 5,
+   "text": "Не работал дальний свет фар. Ребята починили за час. Спасибо большое, приеду ещё "
+  },
+  {
+   "rating": 1,
+   "text": "Был раз, больше не поеду, меняли масло, болт в движок уронили, пришлось в опель сервисе перебирать "
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис, ответственные ребята, 10/10"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис, рекомендую 👍"
+  },
+  {
+   "rating": 5,
+   "text": "Просто топ, точно советую💪💪"
+  },
+  {
+   "rating": 5,
+   "text": "Super nice and professional service! Thanks to Timur our car was fixed super fast."
+  },
+  {
+   "rating": 5,
+   "text": "Շատ լավ սպասարկում և շատ լավ մասնագետ:"
+  },
+  {
+   "rating": 5,
+   "text": "Good service!"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Թբիլիսյան խճուղի, 35/11",
+  "title": "Mirage. arm"
+ }
+}

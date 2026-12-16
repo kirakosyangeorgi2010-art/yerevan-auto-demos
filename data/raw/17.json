@@ -1,0 +1,919 @@
+{
+ "type": "business",
+ "requestId": "1797251255542780-827694934-addrs-upper-yp-17",
+ "index": 8,
+ "analyticsId": "8",
+ "title": "Auto Service Malatia",
+ "description": "ул. Малатия, 19",
+ "address": "ул. Малатия, 19",
+ "coordinates": [
+  44.462316,
+  40.173387
+ ],
+ "displayCoordinates": [
+  44.462316,
+  40.173387
+ ],
+ "bounds": [
+  [
+   44.458216,
+   40.170172
+  ],
+  [
+   44.466427,
+   40.176471
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=4483259731",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9NDQ4MzI1OTczMQ==",
+ "requestSerpId": "1797251255542780-827694934-addrs-upper-yp-17",
+ "id": "4483259731",
+ "metro": [
+  {
+   "id": "1543190748",
+   "name": "Площадь Гарегина Нжде",
+   "distance": "3,5 км",
+   "distanceValue": 3451.78,
+   "coordinates": [
+    44.48277382,
+    40.151952363
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1568162482",
+   "name": "Шенгавит",
+   "distance": "4,3 км",
+   "distanceValue": 4325.52,
+   "coordinates": [
+    44.484641305,
+    40.145233907
+   ],
+   "type": "metro",
+   "color": "#0070bf"
+  },
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "4,7 км",
+   "distanceValue": 4749.86,
+   "coordinates": [
+    44.49269936,
+    40.197492023
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "3658603874",
+   "name": "Малатия / Даниела Варужана",
+   "distance": "131 м",
+   "distanceValue": 131.92,
+   "coordinates": [
+    44.463692107,
+    40.173259853
+   ],
+   "type": "common"
+  },
+  {
+   "id": "4050205718",
+   "name": "Малатия / Батикяна",
+   "distance": "330 м",
+   "distanceValue": 331.568,
+   "coordinates": [
+    44.458720078,
+    40.17421804
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1739543211",
+   "name": "Себастия / Малатия",
+   "distance": "440 м",
+   "distanceValue": 441.218,
+   "coordinates": [
+    44.457870942,
+    40.174655784
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1727401291",
+   "name": "Вега",
+   "distance": "530 м",
+   "distanceValue": 530.211,
+   "coordinates": [
+    44.457436973,
+    40.173272059
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1739550581",
+   "name": "Малатия рынок золота",
+   "distance": "630 м",
+   "distanceValue": 631.638,
+   "coordinates": [
+    44.456936567,
+    40.172635296
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 16,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6545454/2a0000018aff66731a4f11afe5ae49a5999f/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/6545454/2a0000018aff66731a4f11afe5ae49a5999f/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/18005133/2a00000199db9a81fb8ceab1588eb5c3fbd6/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10953738/2a0000018aff65a28c724ecceec19b3a39f4/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13071651/2a000001928f22fc285cad7be04e2e64159e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/16325379/2a00000199db9fa454145c57cf108fdad4bc/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10768923/2a0000018aff65a22443c9cee4c1c28f3690/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14067398/2a000001928e03a71a4d96a7c3db1e7f9e0e/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13052575/2a000001928f2807e56393109f57c578d2b2/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14244043/2a000001928f119db1b7e5d96a06a54364d2/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/17018388/2a0000019f398bbf23a450cde5c132d32f30/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.46231943,
+    40.17339472
+   ]
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEgnjE3hILTtGQBF72VXMMRZEQA,,"
+ },
+ "panorama": {
+  "id": "1338970495_813117503_23_1713784574",
+  "direction": [
+   -130.7,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.462421,
+    40.173456
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1338970495_813117503_23_1713784574&size=500%2C240&azimuth=-130.7&tilt=10&api_key=maps&signature=waQoPMe84Ng13BxKKsctHzDzyGRpo2fEkuViyNi0LQ0="
+ },
+ "shortTitle": "Srs Service",
+ "fullAddress": "Ереван, улица Малатия, 19",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 56,
+  "ratingValue": 5,
+  "reviewCount": 5
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "211814391477",
+   "name": "автодиагностика",
+   "class": "auto",
+   "seoname": "autodiagnostics",
+   "pluralName": "Диагностика автомобилей"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 91 604559",
+   "type": "phone",
+   "value": "+37491604559"
+  },
+  {
+   "number": "+374 94 997688",
+   "type": "phone",
+   "value": "+37494997688"
+  },
+  {
+   "number": "+374 95 202521",
+   "type": "phone",
+   "value": "+37495202521"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_brake_disc",
+     "name": "ремонт тормозной системы"
+    },
+    {
+     "id": "car_plastic_bumpers",
+     "name": "ремонт пластиковых бамперов"
+    },
+    {
+     "id": "car_oil_change",
+     "name": "замена масла"
+    },
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "running_gear",
+     "name": "ремонт ходовой части"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "noise_insulation",
+     "name": "шумоизоляция"
+    },
+    {
+     "id": "timing_belt_replacing",
+     "name": "замена ГРМ"
+    },
+    {
+     "id": "installing_additional_equipment",
+     "name": "установка дополнительного оборудования"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "body_repair",
+   "value": true,
+   "name": "кузовной ремонт",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "car_brand",
+   "value": [
+    {
+     "id": "korean_cars",
+     "name": "корейские"
+    },
+    {
+     "id": "japanese_cars",
+     "name": "японские"
+    },
+    {
+     "id": "hyundai_tagaz",
+     "name": "Hyundai ТагАЗ"
+    },
+    {
+     "id": "chevrolet",
+     "name": "Chevrolet"
+    },
+    {
+     "id": "infiniti",
+     "name": "Infiniti"
+    },
+    {
+     "id": "lexus",
+     "name": "Lexus"
+    },
+    {
+     "id": "kia",
+     "name": "Kia"
+    },
+    {
+     "id": "hyundai",
+     "name": "Hyundai"
+    },
+    {
+     "id": "mazda",
+     "name": "Mazda"
+    },
+    {
+     "id": "mitsubishi",
+     "name": "Mitsubishi"
+    },
+    {
+     "id": "nissan",
+     "name": "Nissan"
+    },
+    {
+     "id": "subaru",
+     "name": "Subaru"
+    },
+    {
+     "id": "suzuki",
+     "name": "Suzuki"
+    },
+    {
+     "id": "toyota",
+     "name": "Toyota"
+    }
+   ],
+   "name": "марка автомобиля",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "auto_service_malatia",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Малатия",
+  "house": "19"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 20:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 20:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 10:00–20:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 0
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "references": [
+  {
+   "id": "6071718079",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 95141865,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010826476220048648,
+   0.01456295606272318,
+   0.015949904259173007,
+   0.01632251720747296,
+   0.016840035191222895,
+   0.017481757491072815,
+   0.01744035605237282,
+   0.017119494902447862,
+   0.016550225120322934,
+   0.01311390570822336,
+   0,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010981731615173627,
+   0.01495626973037313,
+   0.015649743828598045,
+   0.0176059618071728,
+   0.01849609273922269,
+   0.018019976194172747,
+   0.017295451016922838,
+   0.018661698494022667,
+   0.01765771360554779,
+   0.013734927288723282,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.01071262226362366,
+   0.014542255343373181,
+   0.015204678362573098,
+   0.016933188428297885,
+   0.018661698494022667,
+   0.018258034466697718,
+   0.01776121720229778,
+   0.018661698494022667,
+   0.017191947420172854,
+   0.013093204988873362,
+   0,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010981731615173627,
+   0.014666459659473167,
+   0.016943538787972882,
+   0.019179216477772605,
+   0.018444340940847695,
+   0.01783366972002277,
+   0.018848004968172644,
+   0.019117114319722607,
+   0.01879625316979765,
+   0.015111525125498109,
+   0,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.0104021114733737,
+   0.014128240956373234,
+   0.014749262536873156,
+   0.01743000569269782,
+   0.018040676913522746,
+   0.01614656109299798,
+   0.01750245821042281,
+   0.019282720074522586,
+   0.017740516482947784,
+   0.013289861822698338,
+   0,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.008756404285048905,
+   0.0128033949179734,
+   0.014418051027273199,
+   0.016301816488122962,
+   0.016394969725197953,
+   0.01698494022667288,
+   0.017668063965222792,
+   0.01849609273922269,
+   0.01891010712622264,
+   0.01464575894012317,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "hasStories": true,
+ "houseEncodedCoordinates": "YE0YcgFiSkYGQFpqfX12cn9hZg==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/auto_service_malatia/4483259731/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Хорошие специалисты и честные ребята. Хорошо разбираются в Toyota, Hyundai, Kia  и не только. Не лезут туда, чего не понимают, а раз уж взялись, то отремонитируют на высшем уровне."
+  },
+  {
+   "rating": 5,
+   "text": "Все на высшем уровне!!! Мастера своего дела! Любую работу выполняют! Электрика, ходовая! Подушки безопасности! Все грамотно в идеале!! Ребята молодцы!"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сто\nРебята помогли и нашли причину\n"
+  },
+  {
+   "rating": 5,
+   "text": "Хороший сервис"
+  },
+  {
+   "rating": 5,
+   "text": "супер"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Մալաթիայի փողոց, 19",
+  "title": "Auto Service Malatia"
+ }
+}

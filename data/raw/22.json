@@ -1,0 +1,996 @@
+{
+ "type": "business",
+ "requestId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "index": 20,
+ "analyticsId": "20",
+ "title": "Автосервис, автотехцентр",
+ "description": "ул. Алабяна, 34/2",
+ "address": "ул. Алабяна, 34/2",
+ "coordinates": [
+  44.480275,
+  40.203271
+ ],
+ "displayCoordinates": [
+  44.480275,
+  40.203271
+ ],
+ "bounds": [
+  [
+   44.476219,
+   40.200109
+  ],
+  [
+   44.484429,
+   40.206404
+  ]
+ ],
+ "uri": "ymapsbm1://org?oid=156421100850",
+ "logId": "dHlwZT1iaXpmaW5kZXI7aWQ9MTU2NDIxMTAwODUw",
+ "requestSerpId": "1797251237108163-860891228-addrs-upper-yp-58",
+ "id": "156421100850",
+ "metro": [
+  {
+   "id": "1543190651",
+   "name": "Дружба",
+   "distance": "2,72 км",
+   "distanceValue": 2721.44,
+   "coordinates": [
+    44.49269936,
+    40.197492023
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  },
+  {
+   "id": "1543190495",
+   "name": "Маршал Баграмян",
+   "distance": "3,9 км",
+   "distanceValue": 3866.63,
+   "coordinates": [
+    44.505840423,
+    40.191853632
+   ],
+   "type": "metro",
+   "color": "#f23d30"
+  }
+ ],
+ "stops": [
+  {
+   "id": "2172376462",
+   "name": "Алабяна / Маргаряна",
+   "distance": "56 м",
+   "distanceValue": 56.4851,
+   "coordinates": [
+    44.480247812,
+    40.20371505
+   ],
+   "type": "common"
+  },
+  {
+   "id": "5182922816",
+   "name": "Парк Буэнос-Айрес",
+   "distance": "320 м",
+   "distanceValue": 317.073,
+   "coordinates": [
+    44.479334787,
+    40.205283334
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1755794386",
+   "name": "Улица Алабяна / Егвардское шоссе",
+   "distance": "630 м",
+   "distanceValue": 628.869,
+   "coordinates": [
+    44.480591884,
+    40.208589046
+   ],
+   "type": "common"
+  },
+  {
+   "id": "1713591740",
+   "name": "Джанибекяна / Шинарарнери",
+   "distance": "1,05 км",
+   "distanceValue": 1053.87,
+   "coordinates": [
+    44.473280379,
+    40.199368523
+   ],
+   "type": "common"
+  }
+ ],
+ "photos": {
+  "count": 62,
+  "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5296145/2a0000017ee369351676353dca9419504c31/%s",
+  "items": [
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5296145/2a0000017ee369351676353dca9419504c31/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/14264437/2a0000019390fe375e360cae42927a4e2381/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5517178/2a0000017cdc946ab5dd7488fb6f704928cc/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/4971637/2a0000017ceb869f057867a864a8702cf60b/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5493698/2a0000017ceb92572f207e2a659054ca7868/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/10963046/2a0000018c0d0b7ce3b3e0192188edf5157c/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5579175/2a0000017ceb8be8b1892f4f7dce2ef2ddc7/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5598654/2a0000017ce7567901e1480deade80bceae5/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/13063086/2a00000193a0f7e852647221485724f56352/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5484072/2a0000017ceb91e2478744560f8d31289f64/%s"
+   },
+   {
+    "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5585693/2a0000017ee3623006cf8a7576d600204838/%s"
+   }
+  ]
+ },
+ "entrances": [
+  {
+   "coordinates": [
+    44.48026268,
+    40.20327189
+   ],
+   "azimuth": 274.87349442458026,
+   "tilt": 0
+  }
+ ],
+ "routePoint": {
+  "context": "djJ8ChQKEglvC1w_eT1GQBGB3zPQBBpEQA,,"
+ },
+ "panorama": {
+  "id": "1339076050_812885320_23_1712924410",
+  "direction": [
+   106.5,
+   10
+  ],
+  "point": {
+   "type": "Point",
+   "coordinates": [
+    44.480116,
+    40.203307
+   ]
+  },
+  "preview": "https://static-pano.maps.yandex.ru/v1/?panoid=1339076050_812885320_23_1712924410&size=500%2C240&azimuth=106.5&tilt=10&api_key=maps&signature=TNuo_Rj-fkWnHQBUkPIHnGQMNMDmB0MnGP1hMt94doc="
+ },
+ "shortTitle": "Автосервис, автотехцентр",
+ "fullAddress": "Ереван, улица Алабяна, 34/2",
+ "country": "Армения",
+ "status": "open",
+ "businessLinks": [],
+ "ratingData": {
+  "ratingCount": 31,
+  "ratingValue": 5,
+  "reviewCount": 10
+ },
+ "sources": [
+  {
+   "id": "yandex",
+   "name": "Яндекс",
+   "href": "https://ya.ru/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "184105246",
+   "name": "Автосервис, автотехцентр",
+   "class": "auto",
+   "seoname": "car_service_auto_repair",
+   "pluralName": "Автосервисы"
+  },
+  {
+   "id": "141654206123",
+   "name": "запчасти для грузовых автомобилей",
+   "class": "auto",
+   "seoname": "truck_spare_parts",
+   "pluralName": "Запчасти для грузовых автомобилей"
+  },
+  {
+   "id": "6615355764",
+   "name": "пункт техосмотра",
+   "class": "auto",
+   "seoname": "vehicle_inspection_station",
+   "pluralName": "Пункты техосмотра"
+  },
+  {
+   "id": "184105320",
+   "name": "магазин автозапчастей и автотоваров",
+   "class": "auto",
+   "seoname": "auto_parts_and_auto_goods_store",
+   "pluralName": "Автомагазины"
+  }
+ ],
+ "phones": [
+  {
+   "number": "+374 77 261287",
+   "type": "phone",
+   "extraNumber": "041263047",
+   "value": "+37477261287,041263047"
+  },
+  {
+   "number": "+374 91 265544",
+   "type": "phone",
+   "value": "+37491265544"
+  },
+  {
+   "number": "+374 44 241287",
+   "type": "phone",
+   "value": "+37444241287"
+  },
+  {
+   "number": "+374 77 261287",
+   "type": "phone",
+   "value": "+37477261287"
+  }
+ ],
+ "features": [
+  {
+   "id": "car_repairs",
+   "value": [
+    {
+     "id": "car_parking_system",
+     "name": "установка парктроника"
+    },
+    {
+     "id": "computer_diagnostics_car",
+     "name": "компьютерная диагностика автомобиля"
+    },
+    {
+     "id": "car_electrician_repair",
+     "name": "ремонт автоэлектрики"
+    },
+    {
+     "id": "car_injector_nozzle",
+     "name": "чистка форсунок"
+    },
+    {
+     "id": "car_alarm",
+     "name": "сигнализация"
+    },
+    {
+     "id": "car_repair_generators",
+     "name": "ремонт генераторов"
+    },
+    {
+     "id": "repair_of_fuel_system",
+     "name": "ремонт топливной системы"
+    },
+    {
+     "id": "automotive electronics repair",
+     "name": "ремонт автоэлектроники"
+    },
+    {
+     "id": "repair_of_pneumatic_system",
+     "name": "ремонт пневмосистемы"
+    },
+    {
+     "id": "spare_parts_to_order",
+     "name": "запчасти и комплектующие под заказ"
+    }
+   ],
+   "name": "виды работ",
+   "type": "enum",
+   "important": true
+  },
+  {
+   "id": "payment_by_credit_card",
+   "value": true,
+   "name": "Оплата картой",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "basic_service",
+   "value": true,
+   "name": "базовое сервисное обслуживание",
+   "type": "bool",
+   "important": true
+  },
+  {
+   "id": "parking_disabled",
+   "value": true,
+   "name": "парковка для людей с инвалидностью",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "street_entrance",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessability",
+   "value": true,
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_accessible_vocabulary",
+   "value": [
+    {
+     "id": "wheelchair_accessible_a",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность помещения на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "petfriendly",
+   "value": [
+    {
+     "id": "allowed_with_all_animals",
+     "name": "разрешено со всеми животными"
+    }
+   ],
+   "name": "посещение с животными",
+   "type": "enum",
+   "important": false
+  },
+  {
+   "id": "wi_fi",
+   "value": true,
+   "name": "Wi-Fi",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "car_park",
+   "value": true,
+   "name": "парковка",
+   "type": "bool",
+   "important": false
+  },
+  {
+   "id": "wheelchair_access",
+   "value": [
+    {
+     "id": "full_access",
+     "name": "доступно"
+    }
+   ],
+   "name": "доступность входа на инвалидной коляске",
+   "type": "enum",
+   "important": false
+  }
+ ],
+ "mediaOrderTemplate": "p,v,p,v,v,p,v*,p*",
+ "featureGroups": [
+  {
+   "name": "Доступность",
+   "featureIds": [
+    "wheelchair_accessability",
+    "wheelchair_access",
+    "parking_disabled",
+    "wheelchair_accessible_vocabulary"
+   ]
+  }
+ ],
+ "businessProperties": {
+  "has_verified_owner": false,
+  "geoproduct_poi_color": "#9C89FA",
+  "unusual_hours": [
+   "2026-12-31",
+   "2027-01-01",
+   "2027-01-02"
+  ],
+  "geoproduct_poi_label_color": "#8477E5"
+ },
+ "seoname": "avtotekhspasarkum",
+ "geoId": 10262,
+ "compositeAddress": {
+  "country": "Армения",
+  "locality": "Ереван",
+  "street": "улица Алабяна",
+  "house": "34/2"
+ },
+ "modularCard": {
+  "showClaimOrganization": true,
+  "showTaxiButton": true,
+  "showFeedbackButton": true,
+  "showReviews": true,
+  "showAddPhotoButton": true,
+  "showCompetitors": true,
+  "showDirectBanner": true,
+  "showAdditionalAds": true,
+  "showWorkHours": true,
+  "showContacts": true,
+  "showFriendsLiked": false,
+  "showVisualPricesTab": false,
+  "showHotelEnrichment": false,
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showCourierButton": false,
+  "hotelReviewsStubType": 0
+ },
+ "modularPin": {
+  "subtitleHints": [
+   {
+    "text": "5",
+    "type": "RATING",
+    "properties": null
+   },
+   {
+    "text": "Открыто до 20:00",
+    "type": "WORKING_HOURS",
+    "properties": {
+     "workingHours": {
+      "shortText": "До 20:00",
+      "isOpen": true
+     }
+    }
+   }
+  ],
+  "allowMultilineSubtitle": false
+ },
+ "modularSnippet": {
+  "showNeurosummary": true,
+  "showMentionedOnSite": false,
+  "showTitle": "SHORT_TITLE",
+  "showAddress": "SHORT_ADDRESS",
+  "showCategory": "SINGLE_CATEGORY",
+  "showRating": "FIVE_STAR_RATING",
+  "showPhoto": "GALLERY",
+  "showWorkHours": true,
+  "showVerified": false,
+  "showDistanceFromTransit": false,
+  "showBookmark": true,
+  "showEta": true,
+  "showGeoproductOffer": true,
+  "subtitleHint": [],
+  "galleryButton": [],
+  "shownGoodsNumber": 3,
+  "showDescription": false,
+  "showCollectionBadge": true,
+  "showFriendsLiked": false,
+  "showCourierButton": false,
+  "showYandexEatsOrderButton": false,
+  "infoBlock": [],
+  "serpActionButtons": [
+   1,
+   3,
+   5,
+   0
+  ],
+  "awards": [],
+  "promoBadgeFeature": [],
+  "offerBadgeId": [],
+  "showHotelEnrichment": false
+ },
+ "tzOffset": 14400,
+ "workingTimeText": "пн-сб 10:30–20:00",
+ "workingTime": [
+  null,
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 30
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 30
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 30
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 30
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 30
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ],
+  [
+   {
+    "from": {
+     "hours": 10,
+     "minutes": 30
+    },
+    "to": {
+     "hours": 20,
+     "minutes": 0
+    }
+   }
+  ]
+ ],
+ "currentWorkingStatus": {
+  "isOpenNow": true,
+  "text": "Открыто до 20:00",
+  "shortText": "До 20:00",
+  "tag": []
+ },
+ "socialLinks": [
+  {
+   "type": "viber",
+   "href": "https://viber.click/+37477261287",
+   "readableHref": "viber.click/+37477261287"
+  },
+  {
+   "type": "instagram",
+   "href": "https://www.instagram.com/pnevmopuchik.am",
+   "readableHref": "@pnevmopuchik.am"
+  },
+  {
+   "type": "whatsapp",
+   "href": "https://wa.me/+37477261287",
+   "readableHref": "++37477261287"
+  },
+  {
+   "type": "facebook",
+   "href": "https://www.facebook.com/pnevmo.yerevan.puchik",
+   "readableHref": "www.facebook.com/pnevmo.yerevan.puchik"
+  }
+ ],
+ "urls": [
+  "https://taplink.cc/pnevmopuchik"
+ ],
+ "businessImages": {
+  "logo": {
+   "urlTemplate": "https://avatars.mds.yandex.net/get-altay/5587131/2a0000017cdcb829443a5eb4ff14c3c6cc50/%s",
+   "id": "7YYNJaHQOvr1RU-Qy4X7TKR2h6TO12cA_"
+  }
+ },
+ "references": [
+  {
+   "id": "1541617667",
+   "scope": "nyak"
+  }
+ ],
+ "subtitleItems": [
+  {
+   "type": "working_hours",
+   "text": "До 20:00",
+   "property": [
+    {
+     "key": "is_open",
+     "value": "1"
+    },
+    {
+     "key": "short_text",
+     "value": "До 20:00"
+    },
+    {
+     "key": "text",
+     "value": "Открыто до 20:00"
+    }
+   ]
+  },
+  {
+   "type": "rating",
+   "text": "10",
+   "property": [
+    {
+     "key": "value",
+     "value": "10"
+    },
+    {
+     "key": "value_5",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "metrika": {
+  "counter": 99288530,
+  "goals": {
+   "call": "make-call",
+   "cta": "cta-button",
+   "route": "make-route",
+   "site": "site",
+   "whatsapp": "whatsapp",
+   "telegram": "telegram",
+   "viber": "viber",
+   "vkontakte": "vkontakte",
+   "youtube": "social-youtube",
+   "odnoklassniki": "social-odnoklassniki",
+   "stories": "stories-button",
+   "taxi": "call-taxi",
+   "booking": "booking",
+   "subscribe": "subscribe",
+   "send-to-phone": "send-to-phone",
+   "booking-open": "booking-open",
+   "share": "share",
+   "booking-confirmed": "booking-confirmed",
+   "booking-visited": "booking-visited",
+   "start-route": "start-route",
+   "visited-organization": "visited-organization",
+   "open-panorama": "open-panorama",
+   "geoproduct-offer-open": "geoproduct-offer-open",
+   "show-entrances": "show-entrances"
+  }
+ },
+ "routeToChoose": [
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/yandex_logo.c2cc5125.png",
+   "label": "Яндекс Карты",
+   "route-types": {
+    "auto": "auto",
+    "bus": "mt",
+    "walking": "pd"
+   },
+   "route-url-template": "https://maps.yandex.ru/?mode=routes&rtext={fromParam}~{toParam}&rtt={routeTypeParam}&source=wizbiz_new_map_single&utm_source=yandex&utm_medium=wizbiz_map&utm_campaign=route",
+   "search-text-url-template": "https://yandex.ru/maps/?mode=search&text={encodedText}",
+   "service": "yandex_maps"
+  },
+  {
+   "icon-url": "https://yastatic.net/s3/web4static/_/v2/static/media/twoGis_logo.f6efe2e1.png",
+   "label": "2ГИС",
+   "route-types": {
+    "auto": "car",
+    "bus": "bus",
+    "walking": "pedestrian"
+   },
+   "route-url-template": "https://2gis.ru/directions/tab/{routeTypeParam}/points/{fromParam}|{toParam}?utm_from=route",
+   "search-text-url-template": "https://2gis.ru/search/{encodedText}",
+   "service": "2gis"
+  }
+ ],
+ "parentRubrics": [
+  0,
+  0
+ ],
+ "histogramData": {
+  "wednesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010151347360649685,
+   0.011738648947951274,
+   0.012476928755998522,
+   0.013805832410483573,
+   0.015023994093761537,
+   0.013805832410483573,
+   0.014728682170542635,
+   0.01627906976744186,
+   0.016758951642672573,
+   0.013658176448874123,
+   0.007308970099667774,
+   0,
+   0,
+   0
+  ],
+  "sunday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "friday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.009376153562200073,
+   0.012033960871170174,
+   0.014728682170542635,
+   0.015577703949796972,
+   0.014581026208933185,
+   0.01539313399778516,
+   0.01568844592100406,
+   0.015282392026578072,
+   0.01602067183462532,
+   0.012772240679217423,
+   0.008564045773348098,
+   0,
+   0,
+   0
+  ],
+  "tuesday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.00933923957179771,
+   0.013399778516057587,
+   0.014211886304909561,
+   0.015171650055370986,
+   0.015393133997785162,
+   0.013695090439276487,
+   0.017201919527500924,
+   0.01967515688445921,
+   0.018567737172388334,
+   0.013695090439276485,
+   0.0076781100036914,
+   0,
+   0,
+   0
+  ],
+  "monday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.012403100775193798,
+   0.016168327796234772,
+   0.017386489479512733,
+   0.01893687707641196,
+   0.02026578073089701,
+   0.019453672942045037,
+   0.01775562938353636,
+   0.020155038759689922,
+   0.022849760059062384,
+   0.01602067183462532,
+   0.009634551495016613,
+   0,
+   0,
+   0
+  ],
+  "thursday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.00904392764857881,
+   0.012366186784791434,
+   0.013436692506459947,
+   0.014285714285714285,
+   0.01465485418973791,
+   0.017017349575489112,
+   0.01893687707641196,
+   0.019010705057216686,
+   0.020339608711701734,
+   0.013252122554448135,
+   0.006238464377999261,
+   0,
+   0,
+   0
+  ],
+  "saturday": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0.010741971207087487,
+   0.015023994093761537,
+   0.014544112218530823,
+   0.016315983757844224,
+   0.016795865633074936,
+   0.017386489479512737,
+   0.018752307124400146,
+   0.019010705057216686,
+   0.02041343669250646,
+   0.014728682170542635,
+   0.007567368032484312,
+   0,
+   0,
+   0
+  ]
+ },
+ "eventsPreviews": {
+  "count": 2,
+  "uri": "tycoon_events/1.x",
+  "items": []
+ },
+ "hasStories": false,
+ "houseEncodedCoordinates": "YE0Ycg9gSkcDQFpqfX5xcn5mYg==",
+ "needSimilarOrgsRequest": false,
+ "needCompetitorRequest": false,
+ "region": {
+  "id": 10262,
+  "type": 6,
+  "capitalId": 0,
+  "hierarchy": [
+   168,
+   10262
+  ],
+  "seoname": "yerevan",
+  "bounds": [
+   [
+    44.3830405,
+    40.089537374795725
+   ],
+   [
+    44.641997499999995,
+    40.26563237479572
+   ]
+  ],
+  "longitude": 44.512519,
+  "latitude": 40.177642,
+  "zoom": 10,
+  "names": {
+   "ablative": "",
+   "accusative": "Ереван",
+   "dative": "Еревану",
+   "directional": "",
+   "genitive": "Еревана",
+   "instrumental": "Ереваном",
+   "locative": "",
+   "nominative": "Ереван",
+   "preposition": "в",
+   "prepositional": "Ереване"
+  }
+ },
+ "breadcrumbs": [
+  {
+   "name": "Карты",
+   "type": "root",
+   "url": "https://yandex.com/maps/"
+  },
+  {
+   "name": "Ереван",
+   "type": "region",
+   "url": "https://yandex.com/maps/10262/yerevan/",
+   "region": {
+    "center": [
+     44.512519,
+     40.177642
+    ],
+    "zoom": 10
+   }
+  },
+  {
+   "category": {
+    "id": "184105246",
+    "name": "Автосервис, автотехцентр",
+    "class": "auto",
+    "seoname": "car_service_auto_repair",
+    "pluralName": "Автосервисы"
+   },
+   "name": "Автосервисы",
+   "type": "category",
+   "url": "https://yandex.com/maps/10262/yerevan/category/car_service_auto_repair/184105246/"
+  }
+ ],
+ "_url": "https://yandex.com/maps/org/avtotekhspasarkum/156421100850/",
+ "_reviews": [
+  {
+   "rating": 5,
+   "text": "Очень понравился сервис! Меняла здесь аккумулятор, заодно сделали диагностику ходовой. Всё быстро, чётко и без лишнего ожидания. Сам автосервис чистый и аккуратный.\n\nОтдельное спасибо менеджеру - был на связи со мной в мессенджере, вежливо отвечал на все вопросы и заранее предложил на выбор несколько хороших аккумуляторов. В итоге всё подобрали и заменили очень быстро. Остались только приятные впечатления, буду обращаться ещё 👍"
+  },
+  {
+   "rating": 5,
+   "text": "Огромное спасибо этому автосервису за отличный подход и радушие! С самого начала встретили очень доброжелательно, всё объяснили и без лишних разговоров качественно выполнили свою работу.\n\nНа моей машине заменили тормозные диски и колодки, масло в коробке и двигателе. Запчасти привёз Илья — всё подошло идеально, никаких заморочек и дополнительных проблем не возникло.\n\nРаботу выполнили действительно на 100%. Очень приятно, когда люди знают своё дело и относятся к клиенту по-человечески.\nОднозначно советую этот автосервис! Вернусь сюда ещё раз если буду в Армении. "
+  },
+  {
+   "rating": 5,
+   "text": "Я умудрился порвать патрубки охлаждения двигателя в горах и меня притащили на эвакуаторе. А еще я терял обороты стоя на холостом ходу. В сервисе продиагностировали и починили все что можно было. Отличное отношение, человеческое что-ли. На тебя не смотрят как на кошель с монетами, а действительно узнают чем помочь и решают проблему. Я улетал в командировку и мне надо было срочно оставлять машину, за ней присмотрели и починили. Отличные спецы, и продиагностировали, и детали заказали, и починили, и покормили даже перед дальней дорогой :D . Заезжайте к ним, у них чинят машины"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис , оказался проездом в Ереване , и надо было поменять ступичный подшипник , загудел , заехал к ребятам , все посмотрели , даже прокатились на машине вместе с Владимиром,  чтоб убедится , на месте день в день , заказали запчасти и в этот же день машина была готова , спасибо еще раз за то что выручили 🤝"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис, нашли причину, заказали деталь, очень все вежливо, на позитивной атмосфере. У меня маленький стаж вождения, поэтому в сервисах я очень нервничаю, а тут все понятным языком объяснили. Подсказали"
+  },
+  {
+   "rating": 5,
+   "text": "Отличный сервис. Уже не первый год обслуживаюсь. Большой плюс, что есть магазин автозапчастей. Делал заказ, пришло быстро и детали качественные. Работают на совесть, респект, рекомендую всем."
+  },
+  {
+   "rating": 5,
+   "text": "Один из лучших автосервисов в Ереване! Работают быстро и качественно. Рекомендую 👍"
+  },
+  {
+   "rating": 5,
+   "text": "Норм быстро и качественно"
+  },
+  {
+   "rating": 5,
+   "text": "Все отлично , доставили вовремя "
+  },
+  {
+   "rating": 5,
+   "text": "Որակյալ և շատ հարմար սպասարկում։\nԿարևորը ճիշտ և ժամանակին"
+  }
+ ],
+ "_prices": [],
+ "_hy": {
+  "address": "Երևան, Հալաբյան փողոց, 34/2",
+  "title": "Ավտոտեխսպասարկում"
+ }
+}

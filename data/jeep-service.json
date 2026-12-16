@@ -1,0 +1,98 @@
+{
+  "name": {
+    "hy": "Jeep Service",
+    "ru": "Jeep Service"
+  },
+  "headline": {
+    "hy": "Ջիպերի ավտոէլեկտրիկ",
+    "ru": "Автоэлектрик по джипам"
+  },
+  "lead": {
+    "hy": "Ախտորոշում և ավտոէլեկտրիկայի վերանորոգում Նորագավիթում։",
+    "ru": "Диагностика и ремонт автоэлектрики в Норагавите."
+  },
+  "phone": "+374 93 702723",
+  "address": {
+    "hy": "Երևան, Նորագավիթի 12-րդ փողոցի նրբանցք, 16",
+    "ru": "Ереван, переулок 12-й улицы Норагавита, 16"
+  },
+  "map_url": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/",
+  "hours": {
+    "mon": [
+      "09:00",
+      "13:00",
+      "14:00",
+      "18:00"
+    ],
+    "tue": [
+      "09:00",
+      "13:00",
+      "14:00",
+      "18:00"
+    ],
+    "wed": [
+      "09:00",
+      "13:00",
+      "14:00",
+      "18:00"
+    ],
+    "thu": [
+      "09:00",
+      "13:00",
+      "14:00",
+      "18:00"
+    ],
+    "fri": [
+      "09:00",
+      "13:00",
+      "14:00",
+      "18:00"
+    ],
+    "sat": [
+      "09:00",
+      "13:00",
+      "14:00",
+      "18:00"
+    ],
+    "sun": null
+  },
+  "services": [
+    {
+      "name": {
+        "hy": "Ավտոէլեկտրիկայի վերանորոգում",
+        "ru": "Ремонт автоэлектрики"
+      }
+    }
+  ],
+  "praise": [
+    {
+      "hy": "Ջիպերի էլեկտրիկայից լավ հասկացող վարպետ",
+      "ru": "Мастер хорошо разбирается в электрике джипов"
+    },
+    {
+      "hy": "Արագ են վերանորոգում",
+      "ru": "Быстро чинят"
+    },
+    {
+      "hy": "Իրենց գործի վարպետներ են",
+      "ru": "Мастера своего дела"
+    }
+  ],
+  "rating": {
+    "value": 5,
+    "count": 61,
+    "site": "Yandex Maps",
+    "url": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/"
+  },
+  "photos": [],
+  "theme": "ice",
+  "car": "#1f4f8f",
+  "dashboard": true,
+  "sources": {
+    "address": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/",
+    "hours": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/",
+    "services": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/",
+    "praise": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/",
+    "rating": "https://yandex.com/maps/org/jeep_service_diagnostika_avtoelektrik_jeep_service/133196121747/"
+  }
+}
